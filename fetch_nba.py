@@ -190,4 +190,162 @@ def fetch_teams_standings():
 
 def fetch_upcoming_games(teams_lookup, date_str):
     """抓指定日期 (YYYYMMDD) 的賽程並自動執行兩隊分析"""
-    url = f"
+    url = f"https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates={date_str}"
+    try:
+        resp = requests.get(url, headers=HEADERS, timeout=15)
+        resp.raise_for_status()
+        data = resp.json()
+
+        games = []
+        for event in data.get("events", []):
+            comp = event.get("competitions", [{}])[0]
+            competitors = comp.get("competitors", [])
+            if len(competitors) < 2:
+                continue
+
+            home = next((c for c in competitors if c.get("homeAway") == "home"), competitors[0])
+            away = next((c for c in competitors if c.get("homeAway") == "away"), competitors[1])
+
+            home_name = home.get("team", {}).get("displayName", "")
+            away_name = away.get("team", {}).get("displayName", "")
+            home_abbr = home.get("team", {}).get("abbreviation", "")
+            away_abbr = away.get("team", {}).get("abbreviation", "")
+
+            home_info = teams_lookup.get(home_abbr, {})
+            away_info = teams_lookup.get(away_abbr, {})
+
+            game_time_tw = event.get("date", "")
+            try:
+                dt_utc = datetime.fromisoformat(game_time_tw.replace("Z", "+00:00"))
+                game_time_tw = dt_utc.astimezone(TW_TZ).strftime("%Y-%m-%d %H:%M")
+            except ValueError:
+                pass
+
+            status_desc = event.get("status", {}).get("type", {}).get("shortDetail", "")
+            analysis = analyze_matchup(away_name, away_info, home_name, home_info)
+
+            games.append({
+                "date_tw": game_time_tw,
+                "matchup": f"{away_name} @ {home_name}",
+                "away_team": away_name,
+                "away_win_pct": away_info.get("win_pct", "N/A"),
+                "away_last10_pct": away_info.get("last_10_win_pct", "N/A"),
+                "away_streak": away_info.get("streak", "N/A"),
+                "away_road": away_info.get("road", "N/A"),
+                "away_rating": analysis["away_rating"],
+                "home_team": home_name,
+                "home_win_pct": home_info.get("win_pct", "N/A"),
+                "home_last10_pct": home_info.get("last_10_win_pct", "N/A"),
+                "home_streak": home_info.get("streak", "N/A"),
+                "home_home": home_info.get("home", "N/A"),
+                "home_rating": analysis["home_rating"],
+                "favored_team": analysis["favored_team"],
+                "confidence": analysis["confidence"],
+                "key_comparison": analysis["key_comparison"],
+                "analysis_result": analysis["analysis_result"],
+                "status": status_desc,
+            })
+        return games
+    except Exception as e:
+        print(f"警告：抓取賽程時發生錯誤 ({e})，將略過賽程繼續存檔。")
+        return []
+
+
+def fetch_nba_news(limit=20):
+    news_url = f"https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit={limit}"
+    try:
+        resp = requests.get(news_url, headers=HEADERS, timeout=15)
+        resp.raise_for_status()
+        data = resp.json()
+
+        news_list = []
+        for item in data.get("articles", [])[:limit]:
+            link = item.get("links", {}).get("web", {}).get("href", "")
+            news_list.append({
+                "title": item.get("headline", "").strip(),
+                "link": link,
+                "published": item.get("published", "").strip(),
+                "description": item.get("description", "").strip(),
+            })
+        return news_list
+    except Exception as e:
+        print(f"警告：抓取新聞時發生錯誤 ({e})，將略過新聞繼續存檔。")
+        return []
+
+
+def save_markdown_report(games, date_str):
+    """產出給手機與 Muse AI 讀取的 Markdown 分析報告"""
+    lines = [
+        f"# NBA 賽前重點分析報告（賽程日期：{date_str}）",
+        f"> 更新時間（台灣）：{NOW_STR}",
+        "",
+    ]
+    if not games:
+        lines.append("目前此日期沒有排定比賽。")
+    else:
+        for i, g in enumerate(games, 1):
+            lines.extend([
+                f"### {i}. {g['matchup']}",
+                f"- **開打時間（台灣）**：{g['date_tw']}（{g['status']}）",
+                f"- **數據評分**：客隊 {g['away_rating']} vs 主隊 {g['home_rating']}",
+                f"- **重點比較**：{g['key_comparison']}",
+                f"- **分析結果**：**{g['analysis_result']}**",
+                "",
+            ])
+    with open("data/nba_analysis.md", "w", encoding="utf-8") as f:
+        f.write("\n".join(lines))
+
+
+def main():
+    os.makedirs("data", exist_ok=True)
+
+    print("正在抓取 NBA 30 隊勝率與近況...")
+    teams = fetch_teams_standings()
+    teams_lookup = {t["abbreviation"]: t for t in teams}
+
+    print(f"正在抓取賽程（dates={TARGET_DATE_STR}）並執行對戰分析...")
+    games = fetch_upcoming_games(teams_lookup, TARGET_DATE_STR)
+
+    print("正在抓取 NBA 最新新聞與事件...")
+    news = fetch_nba_news(limit=20)
+
+    output_json = {
+        "updated_at_tw": NOW_STR,
+        "target_date_us": TARGET_DATE_STR,
+        "team_count": len(teams),
+        "games_count": len(games),
+        "games": games,
+        "teams": teams,
+        "latest_news": news,
+    }
+    with open("data/nba_latest.json", "w", encoding="utf-8") as f:
+        json.dump(output_json, f, ensure_ascii=False, indent=2)
+
+    csv_fields = [
+        "conference", "name", "abbreviation", "wins", "losses",
+        "win_pct", "last_10", "last_10_win_pct", "streak",
+        "home", "road", "updated_at",
+    ]
+    with open("data/nba_teams.csv", "w", encoding="utf-8-sig", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=csv_fields, extrasaction="ignore")
+        writer.writeheader()
+        writer.writerows(teams)
+
+    game_fields = [
+        "date_tw", "matchup", "away_rating", "home_rating",
+        "favored_team", "confidence", "key_comparison", "analysis_result",
+        "away_win_pct", "away_last10_pct", "away_streak", "away_road",
+        "home_win_pct", "home_last10_pct", "home_streak", "home_home", "status",
+    ]
+    with open("data/nba_today_games.csv", "w", encoding="utf-8-sig", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=game_fields, extrasaction="ignore")
+        writer.writeheader()
+        writer.writerows(games)
+
+    save_markdown_report(games, TARGET_DATE_STR)
+
+    print(f"完成！共更新 {len(teams)} 隊、{len(games)} 場賽事分析、{len(news)} 則新聞。")
+
+
+if __name__ == "__main__":
+    main()
