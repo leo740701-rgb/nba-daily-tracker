@@ -1,1 +1,1 @@
-﻿date_tw,matchup,away_rating,home_rating,favored_team,confidence,key_comparison,analysis_result,away_win_pct,away_last10_pct,away_streak,away_road,home_win_pct,home_last10_pct,home_streak,home_home,status
+﻿game_id,date_tw,matchup,away_rating,home_rating,rating_diff,favored_team,confidence,key_comparison,analysis_result,away_record,away_win_pct,away_last10,away_last10_pct,away_streak,away_road,away_net_ppg,away_rest,away_injuries,home_record,home_win_pct,home_last10,home_last10_pct,home_streak,home_home,home_net_ppg,home_rest,home_injuries,status

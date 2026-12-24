@@ -1,16 +1,45 @@
 {
-  "updated_at_tw": "2026-12-24 21:09:57",
+  "updated_at_tw": "2026-12-24 21:50:15",
   "target_date_us": "20261224",
+  "model_version": "v2.0",
   "team_count": 30,
   "games_count": 0,
+  "backtest_summary": {
+    "total_graded": 0,
+    "correct": 0,
+    "accuracy_pct": null,
+    "by_confidence": {
+      "大幅優勢": {
+        "total": 0,
+        "correct": 0,
+        "accuracy_pct": null
+      },
+      "小幅優勢": {
+        "total": 0,
+        "correct": 0,
+        "accuracy_pct": null
+      },
+      "五五波": {
+        "total": 0,
+        "correct": 0,
+        "accuracy_pct": null
+      }
+    },
+    "yesterday_results": [],
+    "newly_graded_count": 0
+  },
   "games": [],
   "teams": [
     {
+      "id": "2",
       "conference": "Eastern Conference",
       "name": "Boston Celtics",
+      "short_name": "Celtics",
+      "location": "Boston",
       "abbreviation": "BOS",
       "wins": "22",
       "losses": "8",
+      "record": "22-8",
       "win_pct": "73.3%",
       "win_pct_num": 0.733,
       "last_10": "10-0",
@@ -18,15 +47,26 @@
       "last_10_win_pct_num": 1.0,
       "streak": "W10",
       "home": "12-2",
+      "home_win_pct": "85.7%",
+      "home_win_pct_num": 0.8571428571428571,
       "road": "10-6",
-      "updated_at": "2026-12-24 21:09:57"
+      "road_win_pct": "62.5%",
+      "road_win_pct_num": 0.625,
+      "avg_pf": 113.6,
+      "avg_pa": 104.5,
+      "net_ppg": 9.1,
+      "updated_at": "2026-12-24 21:50:15"
     },
     {
+      "id": "24",
       "conference": "Western Conference",
       "name": "San Antonio Spurs",
+      "short_name": "Spurs",
+      "location": "San Antonio",
       "abbreviation": "SA",
       "wins": "26",
       "losses": "6",
+      "record": "26-6",
       "win_pct": "81.3%",
       "win_pct_num": 0.813,
       "last_10": "9-1",
@@ -34,15 +74,26 @@
       "last_10_win_pct_num": 0.9,
       "streak": "W3",
       "home": "12-4",
+      "home_win_pct": "75.0%",
+      "home_win_pct_num": 0.75,
       "road": "14-2",
-      "updated_at": "2026-12-24 21:09:57"
+      "road_win_pct": "87.5%",
+      "road_win_pct_num": 0.875,
+      "avg_pf": 115.6,
+      "avg_pa": 105.7,
+      "net_ppg": 9.9,
+      "updated_at": "2026-12-24 21:50:15"
     },
     {
+      "id": "13",
       "conference": "Western Conference",
       "name": "Los Angeles Lakers",
+      "short_name": "Lakers",
+      "location": "Los Angeles",
       "abbreviation": "LAL",
       "wins": "23",
       "losses": "7",
+      "record": "23-7",
       "win_pct": "76.7%",
       "win_pct_num": 0.767,
       "last_10": "7-3",
@@ -50,15 +101,26 @@
       "last_10_win_pct_num": 0.7,
       "streak": "L1",
       "home": "10-4",
+      "home_win_pct": "71.4%",
+      "home_win_pct_num": 0.7142857142857143,
       "road": "13-3",
-      "updated_at": "2026-12-24 21:09:57"
+      "road_win_pct": "81.2%",
+      "road_win_pct_num": 0.8125,
+      "avg_pf": 117.1,
+      "avg_pa": 112.4,
+      "net_ppg": 4.7,
+      "updated_at": "2026-12-24 21:50:15"
     },
     {
+      "id": "10",
       "conference": "Western Conference",
       "name": "Houston Rockets",
+      "short_name": "Rockets",
+      "location": "Houston",
       "abbreviation": "HOU",
       "wins": "22",
       "losses": "8",
+      "record": "22-8",
       "win_pct": "73.3%",
       "win_pct_num": 0.733,
       "last_10": "7-3",
@@ -66,15 +128,26 @@
       "last_10_win_pct_num": 0.7,
       "streak": "W1",
       "home": "14-2",
+      "home_win_pct": "87.5%",
+      "home_win_pct_num": 0.875,
       "road": "8-6",
-      "updated_at": "2026-12-24 21:09:57"
+      "road_win_pct": "57.1%",
+      "road_win_pct_num": 0.5714285714285714,
+      "avg_pf": 118.2,
+      "avg_pa": 109.0,
+      "net_ppg": 9.2,
+      "updated_at": "2026-12-24 21:50:15"
     },
     {
+      "id": "14",
       "conference": "Eastern Conference",
       "name": "Miami Heat",
+      "short_name": "Heat",
+      "location": "Miami",
       "abbreviation": "MIA",
       "wins": "20",
       "losses": "10",
+      "record": "20-10",
       "win_pct": "66.7%",
       "win_pct_num": 0.667,
       "last_10": "7-3",
@@ -82,15 +155,26 @@
       "last_10_win_pct_num": 0.7,
       "streak": "L1",
       "home": "13-4",
+      "home_win_pct": "76.5%",
+      "home_win_pct_num": 0.7647058823529411,
       "road": "7-6",
-      "updated_at": "2026-12-24 21:09:57"
+      "road_win_pct": "53.8%",
+      "road_win_pct_num": 0.5384615384615384,
+      "avg_pf": 118.5,
+      "avg_pa": 116.8,
+      "net_ppg": 1.7,
+      "updated_at": "2026-12-24 21:50:15"
     },
     {
+      "id": "11",
       "conference": "Eastern Conference",
       "name": "Indiana Pacers",
+      "short_name": "Pacers",
+      "location": "Indiana",
       "abbreviation": "IND",
       "wins": "13",
       "losses": "17",
+      "record": "13-17",
       "win_pct": "43.3%",
       "win_pct_num": 0.433,
       "last_10": "7-3",
@@ -98,15 +182,26 @@
       "last_10_win_pct_num": 0.7,
       "streak": "W1",
       "home": "6-7",
+      "home_win_pct": "46.2%",
+      "home_win_pct_num": 0.46153846153846156,
       "road": "7-9",
-      "updated_at": "2026-12-24 21:09:57"
+      "road_win_pct": "43.8%",
+      "road_win_pct_num": 0.4375,
+      "avg_pf": 113.8,
+      "avg_pa": 112.7,
+      "net_ppg": 1.1,
+      "updated_at": "2026-12-24 21:50:15"
     },
     {
+      "id": "16",
       "conference": "Western Conference",
       "name": "Minnesota Timberwolves",
+      "short_name": "Timberwolves",
+      "location": "Minnesota",
       "abbreviation": "MIN",
       "wins": "21",
       "losses": "10",
+      "record": "21-10",
       "win_pct": "67.7%",
       "win_pct_num": 0.677,
       "last_10": "6-4",
@@ -114,15 +209,26 @@
       "last_10_win_pct_num": 0.6,
       "streak": "W1",
       "home": "10-7",
+      "home_win_pct": "58.8%",
+      "home_win_pct_num": 0.5882352941176471,
       "road": "11-3",
-      "updated_at": "2026-12-24 21:09:57"
+      "road_win_pct": "78.6%",
+      "road_win_pct_num": 0.7857142857142857,
+      "avg_pf": 115.5,
+      "avg_pa": 108.5,
+      "net_ppg": 7.1,
+      "updated_at": "2026-12-24 21:50:15"
     },
     {
+      "id": "29",
       "conference": "Western Conference",
       "name": "Memphis Grizzlies",
+      "short_name": "Grizzlies",
+      "location": "Memphis",
       "abbreviation": "MEM",
       "wins": "21",
       "losses": "11",
+      "record": "21-11",
       "win_pct": "65.6%",
       "win_pct_num": 0.656,
       "last_10": "6-4",
@@ -130,15 +236,26 @@
       "last_10_win_pct_num": 0.6,
       "streak": "W2",
       "home": "9-8",
+      "home_win_pct": "52.9%",
+      "home_win_pct_num": 0.5294117647058824,
       "road": "12-3",
-      "updated_at": "2026-12-24 21:09:57"
+      "road_win_pct": "80.0%",
+      "road_win_pct_num": 0.8,
+      "avg_pf": 115.5,
+      "avg_pa": 108.8,
+      "net_ppg": 6.8,
+      "updated_at": "2026-12-24 21:50:15"
     },
     {
+      "id": "6",
       "conference": "Western Conference",
       "name": "Dallas Mavericks",
+      "short_name": "Mavericks",
+      "location": "Dallas",
       "abbreviation": "DAL",
       "wins": "18",
       "losses": "11",
+      "record": "18-11",
       "win_pct": "62.1%",
       "win_pct_num": 0.621,
       "last_10": "6-4",
@@ -146,15 +263,26 @@
       "last_10_win_pct_num": 0.6,
       "streak": "W3",
       "home": "10-5",
+      "home_win_pct": "66.7%",
+      "home_win_pct_num": 0.6666666666666666,
       "road": "8-6",
-      "updated_at": "2026-12-24 21:09:57"
+      "road_win_pct": "57.1%",
+      "road_win_pct_num": 0.5714285714285714,
+      "avg_pf": 114.3,
+      "avg_pa": 111.9,
+      "net_ppg": 2.5,
+      "updated_at": "2026-12-24 21:50:15"
     },
     {
+      "id": "25",
       "conference": "Western Conference",
       "name": "Oklahoma City Thunder",
+      "short_name": "Thunder",
+      "location": "Oklahoma City",
       "abbreviation": "OKC",
       "wins": "16",
       "losses": "14",
+      "record": "16-14",
       "win_pct": "53.3%",
       "win_pct_num": 0.533,
       "last_10": "6-4",
@@ -162,15 +290,26 @@
       "last_10_win_pct_num": 0.6,
       "streak": "W1",
       "home": "8-5",
+      "home_win_pct": "61.5%",
+      "home_win_pct_num": 0.6153846153846154,
       "road": "8-9",
-      "updated_at": "2026-12-24 21:09:57"
+      "road_win_pct": "47.1%",
+      "road_win_pct_num": 0.47058823529411764,
+      "avg_pf": 113.2,
+      "avg_pa": 110.8,
+      "net_ppg": 2.4,
+      "updated_at": "2026-12-24 21:50:15"
     },
     {
+      "id": "19",
       "conference": "Eastern Conference",
       "name": "Orlando Magic",
+      "short_name": "Magic",
+      "location": "Orlando",
       "abbreviation": "ORL",
       "wins": "15",
       "losses": "14",
+      "record": "15-14",
       "win_pct": "51.7%",
       "win_pct_num": 0.517,
       "last_10": "6-4",
@@ -178,15 +317,26 @@
       "last_10_win_pct_num": 0.6,
       "streak": "L1",
       "home": "3-9",
+      "home_win_pct": "25.0%",
+      "home_win_pct_num": 0.25,
       "road": "12-5",
-      "updated_at": "2026-12-24 21:09:57"
+      "road_win_pct": "70.6%",
+      "road_win_pct_num": 0.7058823529411765,
+      "avg_pf": 109.6,
+      "avg_pa": 109.2,
+      "net_ppg": 0.3,
+      "updated_at": "2026-12-24 21:50:15"
     },
     {
+      "id": "21",
       "conference": "Western Conference",
       "name": "Phoenix Suns",
+      "short_name": "Suns",
+      "location": "Phoenix",
       "abbreviation": "PHX",
       "wins": "15",
       "losses": "15",
+      "record": "15-15",
       "win_pct": "50.0%",
       "win_pct_num": 0.5,
       "last_10": "6-4",
@@ -194,15 +344,26 @@
       "last_10_win_pct_num": 0.6,
       "streak": "L1",
       "home": "7-9",
+      "home_win_pct": "43.8%",
+      "home_win_pct_num": 0.4375,
       "road": "8-6",
-      "updated_at": "2026-12-24 21:09:57"
+      "road_win_pct": "57.1%",
+      "road_win_pct_num": 0.5714285714285714,
+      "avg_pf": 112.0,
+      "avg_pa": 113.6,
+      "net_ppg": -1.6,
+      "updated_at": "2026-12-24 21:50:15"
     },
     {
+      "id": "30",
       "conference": "Eastern Conference",
       "name": "Charlotte Hornets",
+      "short_name": "Hornets",
+      "location": "Charlotte",
       "abbreviation": "CHA",
       "wins": "11",
       "losses": "18",
+      "record": "11-18",
       "win_pct": "37.9%",
       "win_pct_num": 0.379,
       "last_10": "6-4",
@@ -210,15 +371,26 @@
       "last_10_win_pct_num": 0.6,
       "streak": "W2",
       "home": "8-9",
+      "home_win_pct": "47.1%",
+      "home_win_pct_num": 0.47058823529411764,
       "road": "3-9",
-      "updated_at": "2026-12-24 21:09:57"
+      "road_win_pct": "25.0%",
+      "road_win_pct_num": 0.25,
+      "avg_pf": 104.8,
+      "avg_pa": 108.7,
+      "net_ppg": -3.9,
+      "updated_at": "2026-12-24 21:50:15"
     },
     {
+      "id": "17",
       "conference": "Eastern Conference",
       "name": "Brooklyn Nets",
+      "short_name": "Nets",
+      "location": "Brooklyn",
       "abbreviation": "BKN",
       "wins": "11",
       "losses": "19",
+      "record": "11-19",
       "win_pct": "36.7%",
       "win_pct_num": 0.367,
       "last_10": "6-4",
@@ -226,15 +398,26 @@
       "last_10_win_pct_num": 0.6,
       "streak": "L1",
       "home": "4-11",
+      "home_win_pct": "26.7%",
+      "home_win_pct_num": 0.26666666666666666,
       "road": "7-8",
-      "updated_at": "2026-12-24 21:09:57"
+      "road_win_pct": "46.7%",
+      "road_win_pct_num": 0.4666666666666667,
+      "avg_pf": 109.8,
+      "avg_pa": 114.2,
+      "net_ppg": -4.3,
+      "updated_at": "2026-12-24 21:50:15"
     },
     {
+      "id": "1",
       "conference": "Eastern Conference",
       "name": "Atlanta Hawks",
+      "short_name": "Hawks",
+      "location": "Atlanta",
       "abbreviation": "ATL",
       "wins": "18",
       "losses": "11",
+      "record": "18-11",
       "win_pct": "62.1%",
       "win_pct_num": 0.621,
       "last_10": "5-5",
@@ -242,15 +425,26 @@
       "last_10_win_pct_num": 0.5,
       "streak": "W1",
       "home": "8-6",
+      "home_win_pct": "57.1%",
+      "home_win_pct_num": 0.5714285714285714,
       "road": "10-5",
-      "updated_at": "2026-12-24 21:09:57"
+      "road_win_pct": "66.7%",
+      "road_win_pct_num": 0.6666666666666666,
+      "avg_pf": 114.2,
+      "avg_pa": 111.4,
+      "net_ppg": 2.8,
+      "updated_at": "2026-12-24 21:50:15"
     },
     {
+      "id": "7",
       "conference": "Western Conference",
       "name": "Denver Nuggets",
+      "short_name": "Nuggets",
+      "location": "Denver",
       "abbreviation": "DEN",
       "wins": "16",
       "losses": "12",
+      "record": "16-12",
       "win_pct": "57.1%",
       "win_pct_num": 0.571,
       "last_10": "5-5",
@@ -258,15 +452,26 @@
       "last_10_win_pct_num": 0.5,
       "streak": "W2",
       "home": "5-6",
+      "home_win_pct": "45.5%",
+      "home_win_pct_num": 0.45454545454545453,
       "road": "10-6",
-      "updated_at": "2026-12-24 21:09:57"
+      "road_win_pct": "62.5%",
+      "road_win_pct_num": 0.625,
+      "avg_pf": 116.1,
+      "avg_pa": 114.9,
+      "net_ppg": 1.2,
+      "updated_at": "2026-12-24 21:50:15"
     },
     {
+      "id": "5",
       "conference": "Eastern Conference",
       "name": "Cleveland Cavaliers",
+      "short_name": "Cavaliers",
+      "location": "Cleveland",
       "abbreviation": "CLE",
       "wins": "14",
       "losses": "17",
+      "record": "14-17",
       "win_pct": "45.2%",
       "win_pct_num": 0.452,
       "last_10": "5-5",
@@ -274,15 +479,26 @@
       "last_10_win_pct_num": 0.5,
       "streak": "W3",
       "home": "9-8",
+      "home_win_pct": "52.9%",
+      "home_win_pct_num": 0.5294117647058824,
       "road": "5-9",
-      "updated_at": "2026-12-24 21:09:57"
+      "road_win_pct": "35.7%",
+      "road_win_pct_num": 0.35714285714285715,
+      "avg_pf": 115.3,
+      "avg_pa": 116.8,
+      "net_ppg": -1.5,
+      "updated_at": "2026-12-24 21:50:15"
     },
     {
+      "id": "4",
       "conference": "Eastern Conference",
       "name": "Chicago Bulls",
+      "short_name": "Bulls",
+      "location": "Chicago",
       "abbreviation": "CHI",
       "wins": "13",
       "losses": "17",
+      "record": "13-17",
       "win_pct": "43.3%",
       "win_pct_num": 0.433,
       "last_10": "5-5",
@@ -290,15 +506,26 @@
       "last_10_win_pct_num": 0.5,
       "streak": "W1",
       "home": "6-9",
+      "home_win_pct": "40.0%",
+      "home_win_pct_num": 0.4,
       "road": "7-8",
-      "updated_at": "2026-12-24 21:09:57"
+      "road_win_pct": "46.7%",
+      "road_win_pct_num": 0.4666666666666667,
+      "avg_pf": 115.9,
+      "avg_pa": 118.9,
+      "net_ppg": -3.0,
+      "updated_at": "2026-12-24 21:50:15"
     },
     {
+      "id": "8",
       "conference": "Eastern Conference",
       "name": "Detroit Pistons",
+      "short_name": "Pistons",
+      "location": "Detroit",
       "abbreviation": "DET",
       "wins": "17",
       "losses": "13",
+      "record": "17-13",
       "win_pct": "56.7%",
       "win_pct_num": 0.567,
       "last_10": "4-6",
@@ -306,15 +533,26 @@
       "last_10_win_pct_num": 0.4,
       "streak": "L1",
       "home": "7-7",
+      "home_win_pct": "50.0%",
+      "home_win_pct_num": 0.5,
       "road": "10-6",
-      "updated_at": "2026-12-24 21:09:57"
+      "road_win_pct": "62.5%",
+      "road_win_pct_num": 0.625,
+      "avg_pf": 111.3,
+      "avg_pa": 108.3,
+      "net_ppg": 2.9,
+      "updated_at": "2026-12-24 21:50:15"
     },
     {
+      "id": "9",
       "conference": "Western Conference",
       "name": "Golden State Warriors",
+      "short_name": "Warriors",
+      "location": "Golden State",
       "abbreviation": "GS",
       "wins": "15",
       "losses": "15",
+      "record": "15-15",
       "win_pct": "50.0%",
       "win_pct_num": 0.5,
       "last_10": "4-6",
@@ -322,15 +560,26 @@
       "last_10_win_pct_num": 0.4,
       "streak": "L2",
       "home": "10-3",
+      "home_win_pct": "76.9%",
+      "home_win_pct_num": 0.7692307692307693,
       "road": "5-12",
-      "updated_at": "2026-12-24 21:09:57"
+      "road_win_pct": "29.4%",
+      "road_win_pct_num": 0.29411764705882354,
+      "avg_pf": 113.2,
+      "avg_pa": 113.7,
+      "net_ppg": -0.5,
+      "updated_at": "2026-12-24 21:50:15"
     },
     {
+      "id": "28",
       "conference": "Eastern Conference",
       "name": "Toronto Raptors",
+      "short_name": "Raptors",
+      "location": "Toronto",
       "abbreviation": "TOR",
       "wins": "12",
       "losses": "18",
+      "record": "12-18",
       "win_pct": "40.0%",
       "win_pct_num": 0.4,
       "last_10": "4-6",
@@ -338,15 +587,26 @@
       "last_10_win_pct_num": 0.4,
       "streak": "L2",
       "home": "7-8",
+      "home_win_pct": "46.7%",
+      "home_win_pct_num": 0.4666666666666667,
       "road": "5-10",
-      "updated_at": "2026-12-24 21:09:57"
+      "road_win_pct": "33.3%",
+      "road_win_pct_num": 0.3333333333333333,
+      "avg_pf": 111.3,
+      "avg_pa": 112.4,
+      "net_ppg": -1.1,
+      "updated_at": "2026-12-24 21:50:15"
     },
     {
+      "id": "27",
       "conference": "Eastern Conference",
       "name": "Washington Wizards",
+      "short_name": "Wizards",
+      "location": "Washington",
       "abbreviation": "WSH",
       "wins": "11",
       "losses": "20",
+      "record": "11-20",
       "win_pct": "35.5%",
       "win_pct_num": 0.355,
       "last_10": "4-6",
@@ -354,15 +614,26 @@
       "last_10_win_pct_num": 0.4,
       "streak": "L1",
       "home": "6-9",
+      "home_win_pct": "40.0%",
+      "home_win_pct_num": 0.4,
       "road": "5-11",
-      "updated_at": "2026-12-24 21:09:57"
+      "road_win_pct": "31.2%",
+      "road_win_pct_num": 0.3125,
+      "avg_pf": 108.9,
+      "avg_pa": 115.1,
+      "net_ppg": -6.2,
+      "updated_at": "2026-12-24 21:50:15"
     },
     {
+      "id": "26",
       "conference": "Western Conference",
       "name": "Utah Jazz",
+      "short_name": "Jazz",
+      "location": "Utah",
       "abbreviation": "UTAH",
       "wins": "8",
       "losses": "23",
+      "record": "8-23",
       "win_pct": "25.8%",
       "win_pct_num": 0.258,
       "last_10": "4-6",
@@ -370,15 +641,26 @@
       "last_10_win_pct_num": 0.4,
       "streak": "W1",
       "home": "3-12",
+      "home_win_pct": "20.0%",
+      "home_win_pct_num": 0.2,
       "road": "5-11",
-      "updated_at": "2026-12-24 21:09:57"
+      "road_win_pct": "31.2%",
+      "road_win_pct_num": 0.3125,
+      "avg_pf": 111.4,
+      "avg_pa": 117.3,
+      "net_ppg": -6.0,
+      "updated_at": "2026-12-24 21:50:15"
     },
     {
+      "id": "20",
       "conference": "Eastern Conference",
       "name": "Philadelphia 76ers",
+      "short_name": "76ers",
+      "location": "Philadelphia",
       "abbreviation": "PHI",
       "wins": "19",
       "losses": "11",
+      "record": "19-11",
       "win_pct": "63.3%",
       "win_pct_num": 0.633,
       "last_10": "3-7",
@@ -386,15 +668,26 @@
       "last_10_win_pct_num": 0.3,
       "streak": "L2",
       "home": "11-6",
+      "home_win_pct": "64.7%",
+      "home_win_pct_num": 0.6470588235294118,
       "road": "8-5",
-      "updated_at": "2026-12-24 21:09:57"
+      "road_win_pct": "61.5%",
+      "road_win_pct_num": 0.6153846153846154,
+      "avg_pf": 110.3,
+      "avg_pa": 112.4,
+      "net_ppg": -2.1,
+      "updated_at": "2026-12-24 21:50:15"
     },
     {
+      "id": "22",
       "conference": "Western Conference",
       "name": "Portland Trail Blazers",
+      "short_name": "Trail Blazers",
+      "location": "Portland",
       "abbreviation": "POR",
       "wins": "17",
       "losses": "13",
+      "record": "17-13",
       "win_pct": "56.7%",
       "win_pct_num": 0.567,
       "last_10": "3-7",
@@ -402,15 +695,26 @@
       "last_10_win_pct_num": 0.3,
       "streak": "L2",
       "home": "7-6",
+      "home_win_pct": "53.8%",
+      "home_win_pct_num": 0.5384615384615384,
       "road": "10-7",
-      "updated_at": "2026-12-24 21:09:57"
+      "road_win_pct": "58.8%",
+      "road_win_pct_num": 0.5882352941176471,
+      "avg_pf": 112.9,
+      "avg_pa": 110.4,
+      "net_ppg": 2.5,
+      "updated_at": "2026-12-24 21:50:15"
     },
     {
+      "id": "18",
       "conference": "Eastern Conference",
       "name": "New York Knicks",
+      "short_name": "Knicks",
+      "location": "New York",
       "abbreviation": "NY",
       "wins": "15",
       "losses": "15",
+      "record": "15-15",
       "win_pct": "50.0%",
       "win_pct_num": 0.5,
       "last_10": "3-7",
@@ -418,15 +722,26 @@
       "last_10_win_pct_num": 0.3,
       "streak": "L3",
       "home": "7-7",
+      "home_win_pct": "50.0%",
+      "home_win_pct_num": 0.5,
       "road": "8-8",
-      "updated_at": "2026-12-24 21:09:57"
+      "road_win_pct": "50.0%",
+      "road_win_pct_num": 0.5,
+      "avg_pf": 109.2,
+      "avg_pa": 107.3,
+      "net_ppg": 1.9,
+      "updated_at": "2026-12-24 21:50:15"
     },
     {
+      "id": "12",
       "conference": "Western Conference",
       "name": "LA Clippers",
+      "short_name": "Clippers",
+      "location": "LA",
       "abbreviation": "LAC",
       "wins": "6",
       "losses": "23",
+      "record": "6-23",
       "win_pct": "20.7%",
       "win_pct_num": 0.207,
       "last_10": "2-8",
@@ -434,15 +749,26 @@
       "last_10_win_pct_num": 0.2,
       "streak": "W1",
       "home": "5-9",
+      "home_win_pct": "35.7%",
+      "home_win_pct_num": 0.35714285714285715,
       "road": "1-14",
-      "updated_at": "2026-12-24 21:09:57"
+      "road_win_pct": "6.7%",
+      "road_win_pct_num": 0.06666666666666667,
+      "avg_pf": 108.3,
+      "avg_pa": 115.8,
+      "net_ppg": -7.5,
+      "updated_at": "2026-12-24 21:50:15"
     },
     {
+      "id": "23",
       "conference": "Western Conference",
       "name": "Sacramento Kings",
+      "short_name": "Kings",
+      "location": "Sacramento",
       "abbreviation": "SAC",
       "wins": "4",
       "losses": "25",
+      "record": "4-25",
       "win_pct": "13.8%",
       "win_pct_num": 0.138,
       "last_10": "2-8",
@@ -450,15 +776,26 @@
       "last_10_win_pct_num": 0.2,
       "streak": "L3",
       "home": "2-14",
+      "home_win_pct": "12.5%",
+      "home_win_pct_num": 0.125,
       "road": "2-11",
-      "updated_at": "2026-12-24 21:09:57"
+      "road_win_pct": "15.4%",
+      "road_win_pct_num": 0.15384615384615385,
+      "avg_pf": 106.8,
+      "avg_pa": 118.7,
+      "net_ppg": -11.9,
+      "updated_at": "2026-12-24 21:50:15"
     },
     {
+      "id": "3",
       "conference": "Western Conference",
       "name": "New Orleans Pelicans",
+      "short_name": "Pelicans",
+      "location": "New Orleans",
       "abbreviation": "NO",
       "wins": "8",
       "losses": "24",
+      "record": "8-24",
       "win_pct": "25.0%",
       "win_pct_num": 0.25,
       "last_10": "1-9",
@@ -466,15 +803,26 @@
       "last_10_win_pct_num": 0.1,
       "streak": "L6",
       "home": "4-15",
+      "home_win_pct": "21.1%",
+      "home_win_pct_num": 0.21052631578947367,
       "road": "4-9",
-      "updated_at": "2026-12-24 21:09:57"
+      "road_win_pct": "30.8%",
+      "road_win_pct_num": 0.3076923076923077,
+      "avg_pf": 112.3,
+      "avg_pa": 118.6,
+      "net_ppg": -6.3,
+      "updated_at": "2026-12-24 21:50:15"
     },
     {
+      "id": "15",
       "conference": "Eastern Conference",
       "name": "Milwaukee Bucks",
+      "short_name": "Bucks",
+      "location": "Milwaukee",
       "abbreviation": "MIL",
       "wins": "5",
       "losses": "27",
+      "record": "5-27",
       "win_pct": "15.6%",
       "win_pct_num": 0.156,
       "last_10": "1-9",
@@ -482,130 +830,261 @@
       "last_10_win_pct_num": 0.1,
       "streak": "L9",
       "home": "4-13",
+      "home_win_pct": "23.5%",
+      "home_win_pct_num": 0.23529411764705882,
       "road": "1-14",
-      "updated_at": "2026-12-24 21:09:57"
+      "road_win_pct": "6.7%",
+      "road_win_pct_num": 0.06666666666666667,
+      "avg_pf": 109.2,
+      "avg_pa": 119.9,
+      "net_ppg": -10.7,
+      "updated_at": "2026-12-24 21:50:15"
     }
   ],
   "latest_news": [
     {
+      "title": "NBA on Christmas Day: 2026 schedule, where to watch",
+      "link": "https://www.espn.com/nba/story/_/id/50869310/nba-christmas-day-2026-schedule-where-watch",
+      "published": "2026-12-24T13:15:42Z",
+      "description": "Marquee NBA games are taking place on Christmas Day.",
+      "team_ids": []
+    },
+    {
       "title": "Stephen Curry plays through elbow injury as Warriors lose to Clippers",
       "link": "https://www.espn.com/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose",
       "published": "2026-12-24T13:02:16Z",
-      "description": "Stephen Curry returned with 32 points but was clearly hampered by a \"mysterious\" injury to his shooting elbow in the Warriors' loss to the Clippers."
+      "description": "Stephen Curry returned with 32 points but was clearly hampered by a \"mysterious\" injury to his shooting elbow in the Warriors' loss to the Clippers.",
+      "team_ids": [
+        "9",
+        "12"
+      ]
     },
     {
       "title": "NBA on Christmas day: Key storylines, bold predictions, fantasy stats and more",
       "link": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
       "published": "2026-12-24T11:52:11Z",
-      "description": "Here's everything you need to know about the five key NBA matchups on Christmas day, starting with Spurs-Knicks and ending with Nuggets-Warriors."
+      "description": "Here's everything you need to know about the five key NBA matchups on Christmas day, starting with Spurs-Knicks and ending with Nuggets-Warriors.",
+      "team_ids": [
+        "24",
+        "18",
+        "14",
+        "2",
+        "20",
+        "25",
+        "16",
+        "7",
+        "9"
+      ]
     },
     {
       "title": "Donte DiVincenzo and one of the fastest Achilles recoveries in NBA history",
       "link": "https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba",
-      "published": "2026-12-24T12:57:35Z",
-      "description": "Wolves guard Donte DiVincenzo is set to return only eight months after crumbling to the court because of a torn Achilles. This is the story of how he fast-tracked his recovery -- and just in time."
+      "published": "2026-12-24T13:44:45Z",
+      "description": "Wolves guard Donte DiVincenzo is set to return only eight months after crumbling to the court because of a torn Achilles. This is the story of how he fast-tracked his recovery -- and just in time.",
+      "team_ids": [
+        "16"
+      ]
     },
     {
       "title": "Sources: Timberwolves' Donte DiVincenzo to return on Christmas from torn Achilles",
       "link": "https://www.espn.com/nba/story/_/id/50872471/wolves-divincenzo-make-season-debut-christmas",
-      "published": "2026-12-24T13:03:58Z",
-      "description": "Donte DiVincenzo will return to the Timberwolves' lineup against the Thunder on Christmas Day, eight months after suffering a torn Achilles, sources told ESPN."
+      "published": "2026-12-24T13:43:52Z",
+      "description": "Donte DiVincenzo will return to the Timberwolves' lineup against the Thunder on Christmas Day, eight months after suffering a torn Achilles, sources told ESPN.",
+      "team_ids": [
+        "16"
+      ]
     },
     {
       "title": "Josh Hart calls for Knicks to reflect as New York falls to .500",
       "link": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500",
       "published": "2026-12-24T08:08:43Z",
-      "description": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day."
+      "description": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day.",
+      "team_ids": [
+        "18"
+      ]
     },
     {
       "title": "Timberwolves host the Thunder for Christmas day matchup",
       "link": "http://www.espn.com/nba/preview?gameId=401909100",
       "published": "2026-12-24T07:03:34Z",
-      "description": "Oklahoma City Thunder (16-14, ninth in the Western Conference) vs. Minnesota Timberwolves (21-10, fourth in the Western Conference)"
+      "description": "Oklahoma City Thunder (16-14, ninth in the Western Conference) vs. Minnesota Timberwolves (21-10, fourth in the Western Conference)",
+      "team_ids": [
+        "16",
+        "25"
+      ]
     },
     {
       "title": "Lakers host the 76ers for Christmas day matchup",
       "link": "http://www.espn.com/nba/preview?gameId=401909099",
       "published": "2026-12-24T07:03:33Z",
-      "description": "Philadelphia 76ers (19-11, third in the Eastern Conference) vs. Los Angeles Lakers (23-7, second in the Western Conference)"
+      "description": "Philadelphia 76ers (19-11, third in the Eastern Conference) vs. Los Angeles Lakers (23-7, second in the Western Conference)",
+      "team_ids": [
+        "13",
+        "20"
+      ]
     },
     {
       "title": "Knicks host the Spurs in Christmas day action",
       "link": "http://www.espn.com/nba/preview?gameId=401909097",
       "published": "2026-12-24T07:03:32Z",
-      "description": "San Antonio Spurs (26-6, first in the Western Conference) vs. New York Knicks (15-15, seventh in the Eastern Conference)"
+      "description": "San Antonio Spurs (26-6, first in the Western Conference) vs. New York Knicks (15-15, seventh in the Eastern Conference)",
+      "team_ids": [
+        "18",
+        "24"
+      ]
     },
     {
       "title": "Boston hosts Miami in Christmas day action",
       "link": "http://www.espn.com/nba/preview?gameId=401909098",
       "published": "2026-12-24T07:02:45Z",
-      "description": "Miami Heat (20-10, second in the Eastern Conference) vs. Boston Celtics (22-8, first in the Eastern Conference)"
+      "description": "Miami Heat (20-10, second in the Eastern Conference) vs. Boston Celtics (22-8, first in the Eastern Conference)",
+      "team_ids": [
+        "2",
+        "14"
+      ]
     },
     {
       "title": "Warriors host the Nuggets in Christmas day action",
       "link": "http://www.espn.com/nba/preview?gameId=401909101",
       "published": "2026-12-24T07:02:44Z",
-      "description": "Denver Nuggets (16-12, seventh in the Western Conference) vs. Golden State Warriors (15-14, 10th in the Western Conference)"
+      "description": "Denver Nuggets (16-12, seventh in the Western Conference) vs. Golden State Warriors (15-14, 10th in the Western Conference)",
+      "team_ids": [
+        "9",
+        "7"
+      ]
     },
     {
       "title": "Tyrese Maxey puzzled as 76ers blown out again by Rockets",
       "link": "https://www.espn.com/nba/story/_/id/50871531/tyrese-maxey-puzzled-76ers-blown-again-rockets",
-      "published": "2026-12-24T07:09:00Z",
-      "description": "The Sixers have lost six of their past seven games, and the most surprising part for Tyrese Maxey has been the way in which they are losing."
+      "published": "2026-12-24T13:32:09Z",
+      "description": "The Sixers have lost six of their past seven games, and the most surprising part for Tyrese Maxey has been the way in which they are losing.",
+      "team_ids": [
+        "20"
+      ]
     },
     {
       "title": "Golden State Warriors vs. LA Clippers: Game Highlights",
       "link": "https://www.espn.com/video/clip/_/id/50871498/game-highlights",
       "published": "2026-12-24T06:23:58Z",
-      "description": "Golden State Warriors vs. LA Clippers: Game Highlights"
+      "description": "Golden State Warriors vs. LA Clippers: Game Highlights",
+      "team_ids": [
+        "9",
+        "12"
+      ]
     },
     {
       "title": "Lawsuit asks judge to rule Charter has 'no obligation or liability' under Lakers' TV deal",
       "link": "https://www.espn.com/nba/story/_/id/50871492/lakers-sued-charter-spectrum-sportsnet-2-others-tv-rights",
       "published": "2026-12-24T08:20:31Z",
-      "description": "Charter Communications, Spectrum SportsNet and two affiliated companies sued the Lakers in federal court Wednesday."
+      "description": "Charter Communications, Spectrum SportsNet and two affiliated companies sued the Lakers in federal court Wednesday.",
+      "team_ids": [
+        "13"
+      ]
     },
     {
       "title": "Clippers spoil Stephen Curry's milestone night for their 6th victory of the season",
       "link": "http://www.espn.com/nba/recap?gameId=401910186",
       "published": "2026-12-24T06:14:32Z",
-      "description": "— Aaron Gordon scored 19 points in his second game for Los Angeles and the Clippers spoiled Stephen Curry's milestone night for their sixth victory of the season, beating the Golden State Warriors 114-109 on Wednesday."
+      "description": "— Aaron Gordon scored 19 points in his second game for Los Angeles and the Clippers spoiled Stephen Curry's milestone night for their sixth victory of the season, beating the Golden State Warriors 114-109 on Wednesday.",
+      "team_ids": [
+        "12",
+        "9"
+      ]
     },
     {
       "title": "Cooper Flagg's 39 points, career-high 15 assists help Mavericks escape with 117-111 win over Kings",
       "link": "http://www.espn.com/nba/recap?gameId=401910185",
       "published": "2026-12-24T06:11:42Z",
-      "description": "— Cooper Flagg put up 39 points, 15 assists and seven rebounds and Caleb Martin had 26 points as the Dallas Mavericks defeated the Sacramento Kings 117-111 on Wednesday."
+      "description": "— Cooper Flagg put up 39 points, 15 assists and seven rebounds and Caleb Martin had 26 points as the Dallas Mavericks defeated the Sacramento Kings 117-111 on Wednesday.",
+      "team_ids": [
+        "23",
+        "6"
+      ]
     },
     {
       "title": "Dallas Mavericks vs. Sacramento Kings: Game Highlights",
       "link": "https://www.espn.com/video/clip/_/id/50871433/game-highlights",
       "published": "2026-12-24T05:55:00Z",
-      "description": "Dallas Mavericks vs. Sacramento Kings: Game Highlights"
+      "description": "Dallas Mavericks vs. Sacramento Kings: Game Highlights",
+      "team_ids": [
+        "6"
+      ]
     },
     {
       "title": "Denver Nuggets vs. Los Angeles Lakers: Game Highlights",
       "link": "https://www.espn.com/video/clip/_/id/50871422/game-highlights",
       "published": "2026-12-24T05:48:56Z",
-      "description": "Denver Nuggets vs. Los Angeles Lakers: Game Highlights"
+      "description": "Denver Nuggets vs. Los Angeles Lakers: Game Highlights",
+      "team_ids": [
+        "13",
+        "7"
+      ]
     },
     {
       "title": "Lakers' Luka Doncic injures right quad against Nuggets",
       "link": "https://www.espn.com/nba/story/_/id/50871337/lakers-luka-doncic-injures-right-quad-nuggets",
       "published": "2026-12-24T07:11:23Z",
-      "description": "Lakers star Luka Doncic sustained a right quad contusion against the Nuggets that ended his night prematurely Wednesday, the team said."
+      "description": "Lakers star Luka Doncic sustained a right quad contusion against the Nuggets that ended his night prematurely Wednesday, the team said.",
+      "team_ids": [
+        "13"
+      ]
     },
     {
       "title": "Heat say dancer awake and alert after medical emergency during halftime performance",
       "link": "https://www.espn.com/nba/story/_/id/50871216/heat-dancer-taken-stretcher-suffering-medical-emergency",
       "published": "2026-12-24T05:17:46Z",
-      "description": "A Miami Heat dancer suffered a medical emergency during Wednesday's halftime performance. She is awake and alert and under evaluation, according to the team."
+      "description": "A Miami Heat dancer suffered a medical emergency during Wednesday's halftime performance. She is awake and alert and under evaluation, according to the team.",
+      "team_ids": [
+        "14"
+      ]
     },
     {
       "title": "Indiana Pacers vs. Phoenix Suns: Game Highlights",
       "link": "https://www.espn.com/video/clip/_/id/50871167/game-highlights",
       "published": "2026-12-24T04:36:25Z",
-      "description": "Indiana Pacers vs. Phoenix Suns: Game Highlights"
+      "description": "Indiana Pacers vs. Phoenix Suns: Game Highlights",
+      "team_ids": [
+        "21",
+        "11"
+      ]
+    },
+    {
+      "title": "Pacers beat Phoenix 111-82 to end the Suns' winning streak at 5 games",
+      "link": "http://www.espn.com/nba/recap?gameId=401910183",
+      "published": "2026-12-24T04:27:33Z",
+      "description": "— Obi Toppin scored 25 points and the Indiana Pacers beat Phoenix 111-82 on Wednesday night to end the Suns' winning streak at five games.",
+      "team_ids": [
+        "21",
+        "11"
+      ]
+    },
+    {
+      "title": "Kevin Durant says his 'heart is with Nike at all times,' days after it terminated his deal",
+      "link": "https://www.espn.com/nba/story/_/id/50871145/kevin-durant-says-heart-nike-all-s-days-terminated-deal",
+      "published": "2026-12-24T13:01:15Z",
+      "description": "Kevin Durant expressed a desire Wednesday to work toward a reconciliation with Nike after it terminated its partnership with him.",
+      "team_ids": [
+        "10"
+      ]
+    },
+    {
+      "title": "Cedric Coward scores 24, Cam Spencer adds 21 as Grizzlies dominate Raptors for 141-104 victory",
+      "link": "http://www.espn.com/nba/recap?gameId=401910180",
+      "published": "2026-12-24T04:35:32Z",
+      "description": "— Cedric Coward scored 24 points, Cam Spencer added 21 points and 11 assists as the Memphis Grizzlies dominated Toronto from start to finish for a 141-104 victory over the Raptors on Wednesday night.",
+      "team_ids": [
+        "29",
+        "28"
+      ]
+    },
+    {
+      "title": "Minnesota Timberwolves vs. Milwaukee Bucks: Game Highlights",
+      "link": "https://www.espn.com/video/clip/_/id/50870909/game-highlights",
+      "published": "2026-12-24T03:50:43Z",
+      "description": "Minnesota Timberwolves vs. Milwaukee Bucks: Game Highlights",
+      "team_ids": [
+        "16"
+      ]
     }
   ]
 }
