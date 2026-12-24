@@ -1,7 +1,6 @@
 import csv
 import json
 import os
-import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 import requests
 
@@ -42,21 +41,26 @@ def fetch_teams_standings():
 
 
 def fetch_nba_news(limit=20):
-    """從 ESPN NBA RSS 取得最新事件與新聞"""
-    rss_url = "https://www.espn.com/espn/rss/nba/news"
-    resp = requests.get(rss_url, headers=HEADERS, timeout=15)
-    resp.raise_for_status()
+    """改用更穩定的 ESPN JSON News API 取得最新事件與新聞"""
+    news_url = f"https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit={limit}"
+    try:
+        resp = requests.get(news_url, headers=HEADERS, timeout=15)
+        resp.raise_for_status()
+        data = resp.json()
 
-    root = ET.fromstring(resp.content)
-    news_list = []
-    for item in root.findall("./channel/item")[:limit]:
-        news_list.append({
-            "title": item.findtext("title", "").strip(),
-            "link": item.findtext("link", "").strip(),
-            "published": item.findtext("pubDate", "").strip(),
-            "description": item.findtext("description", "").strip(),
-        })
-    return news_list
+        news_list = []
+        for item in data.get("articles", [])[:limit]:
+            link = item.get("links", {}).get("web", {}).get("href", "")
+            news_list.append({
+                "title": item.get("headline", "").strip(),
+                "link": link,
+                "published": item.get("published", "").strip(),
+                "description": item.get("description", "").strip(),
+            })
+        return news_list
+    except Exception as e:
+        print(f"警告：抓取新聞時發生錯誤 ({e})，將略過新聞繼續存檔。")
+        return []
 
 
 def main():
