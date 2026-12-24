@@ -1,6 +1,234 @@
 {
-  "updated_at_tw": "2026-12-24 19:22:08",
+  "updated_at_tw": "2026-12-24 19:30:49",
   "team_count": 30,
+  "today_games_count": 15,
+  "today_games": [
+    {
+      "date_tw": "2026-12-24 08:00",
+      "matchup": "Detroit Pistons @ Atlanta Hawks",
+      "away_team": "Detroit Pistons",
+      "away_win_pct": "56.7%",
+      "away_last10_pct": "40.0%",
+      "away_streak": "L1",
+      "home_team": "Atlanta Hawks",
+      "home_win_pct": "62.1%",
+      "home_last10_pct": "50.0%",
+      "home_streak": "W1",
+      "status": "Final",
+      "away_score": "102",
+      "home_score": "129"
+    },
+    {
+      "date_tw": "2026-12-24 08:00",
+      "matchup": "Charlotte Hornets @ Orlando Magic",
+      "away_team": "Charlotte Hornets",
+      "away_win_pct": "37.9%",
+      "away_last10_pct": "60.0%",
+      "away_streak": "W2",
+      "home_team": "Orlando Magic",
+      "home_win_pct": "51.7%",
+      "home_last10_pct": "60.0%",
+      "home_streak": "L1",
+      "status": "Final",
+      "away_score": "129",
+      "home_score": "114"
+    },
+    {
+      "date_tw": "2026-12-24 08:00",
+      "matchup": "Cleveland Cavaliers @ Washington Wizards",
+      "away_team": "Cleveland Cavaliers",
+      "away_win_pct": "45.2%",
+      "away_last10_pct": "50.0%",
+      "away_streak": "W3",
+      "home_team": "Washington Wizards",
+      "home_win_pct": "35.5%",
+      "home_last10_pct": "40.0%",
+      "home_streak": "L1",
+      "status": "Final",
+      "away_score": "125",
+      "home_score": "112"
+    },
+    {
+      "date_tw": "2026-12-24 08:30",
+      "matchup": "Portland Trail Blazers @ Boston Celtics",
+      "away_team": "Portland Trail Blazers",
+      "away_win_pct": "56.7%",
+      "away_last10_pct": "30.0%",
+      "away_streak": "L2",
+      "home_team": "Boston Celtics",
+      "home_win_pct": "73.3%",
+      "home_last10_pct": "100.0%",
+      "home_streak": "W10",
+      "status": "Final/OT",
+      "away_score": "104",
+      "home_score": "107"
+    },
+    {
+      "date_tw": "2026-12-24 08:30",
+      "matchup": "San Antonio Spurs @ Brooklyn Nets",
+      "away_team": "San Antonio Spurs",
+      "away_win_pct": "81.3%",
+      "away_last10_pct": "90.0%",
+      "away_streak": "W3",
+      "home_team": "Brooklyn Nets",
+      "home_win_pct": "36.7%",
+      "home_last10_pct": "60.0%",
+      "home_streak": "L1",
+      "status": "Final",
+      "away_score": "94",
+      "home_score": "90"
+    },
+    {
+      "date_tw": "2026-12-24 08:30",
+      "matchup": "Chicago Bulls @ Miami Heat",
+      "away_team": "Chicago Bulls",
+      "away_win_pct": "43.3%",
+      "away_last10_pct": "50.0%",
+      "away_streak": "W1",
+      "home_team": "Miami Heat",
+      "home_win_pct": "66.7%",
+      "home_last10_pct": "70.0%",
+      "home_streak": "L1",
+      "status": "Final",
+      "away_score": "143",
+      "home_score": "110"
+    },
+    {
+      "date_tw": "2026-12-24 08:30",
+      "matchup": "Utah Jazz @ New York Knicks",
+      "away_team": "Utah Jazz",
+      "away_win_pct": "25.8%",
+      "away_last10_pct": "40.0%",
+      "away_streak": "W1",
+      "home_team": "New York Knicks",
+      "home_win_pct": "50.0%",
+      "home_last10_pct": "30.0%",
+      "home_streak": "L3",
+      "status": "Final",
+      "away_score": "127",
+      "home_score": "114"
+    },
+    {
+      "date_tw": "2026-12-24 08:30",
+      "matchup": "Houston Rockets @ Philadelphia 76ers",
+      "away_team": "Houston Rockets",
+      "away_win_pct": "73.3%",
+      "away_last10_pct": "70.0%",
+      "away_streak": "W1",
+      "home_team": "Philadelphia 76ers",
+      "home_win_pct": "63.3%",
+      "home_last10_pct": "30.0%",
+      "home_streak": "L2",
+      "status": "Final",
+      "away_score": "124",
+      "home_score": "97"
+    },
+    {
+      "date_tw": "2026-12-24 09:00",
+      "matchup": "Toronto Raptors @ Memphis Grizzlies",
+      "away_team": "Toronto Raptors",
+      "away_win_pct": "40.0%",
+      "away_last10_pct": "40.0%",
+      "away_streak": "L2",
+      "home_team": "Memphis Grizzlies",
+      "home_win_pct": "65.6%",
+      "home_last10_pct": "60.0%",
+      "home_streak": "W2",
+      "status": "Final",
+      "away_score": "104",
+      "home_score": "141"
+    },
+    {
+      "date_tw": "2026-12-24 09:00",
+      "matchup": "Minnesota Timberwolves @ Milwaukee Bucks",
+      "away_team": "Minnesota Timberwolves",
+      "away_win_pct": "67.7%",
+      "away_last10_pct": "60.0%",
+      "away_streak": "W1",
+      "home_team": "Milwaukee Bucks",
+      "home_win_pct": "15.6%",
+      "home_last10_pct": "10.0%",
+      "home_streak": "L9",
+      "status": "Final",
+      "away_score": "104",
+      "home_score": "96"
+    },
+    {
+      "date_tw": "2026-12-24 09:00",
+      "matchup": "Oklahoma City Thunder @ New Orleans Pelicans",
+      "away_team": "Oklahoma City Thunder",
+      "away_win_pct": "53.3%",
+      "away_last10_pct": "60.0%",
+      "away_streak": "W1",
+      "home_team": "New Orleans Pelicans",
+      "home_win_pct": "25.0%",
+      "home_last10_pct": "10.0%",
+      "home_streak": "L6",
+      "status": "Final",
+      "away_score": "108",
+      "home_score": "98"
+    },
+    {
+      "date_tw": "2026-12-24 10:00",
+      "matchup": "Indiana Pacers @ Phoenix Suns",
+      "away_team": "Indiana Pacers",
+      "away_win_pct": "43.3%",
+      "away_last10_pct": "70.0%",
+      "away_streak": "W1",
+      "home_team": "Phoenix Suns",
+      "home_win_pct": "50.0%",
+      "home_last10_pct": "60.0%",
+      "home_streak": "L1",
+      "status": "Final",
+      "away_score": "111",
+      "home_score": "82"
+    },
+    {
+      "date_tw": "2026-12-24 11:00",
+      "matchup": "Denver Nuggets @ Los Angeles Lakers",
+      "away_team": "Denver Nuggets",
+      "away_win_pct": "57.1%",
+      "away_last10_pct": "50.0%",
+      "away_streak": "W2",
+      "home_team": "Los Angeles Lakers",
+      "home_win_pct": "76.7%",
+      "home_last10_pct": "70.0%",
+      "home_streak": "L1",
+      "status": "Final",
+      "away_score": "132",
+      "home_score": "110"
+    },
+    {
+      "date_tw": "2026-12-24 11:00",
+      "matchup": "Dallas Mavericks @ Sacramento Kings",
+      "away_team": "Dallas Mavericks",
+      "away_win_pct": "62.1%",
+      "away_last10_pct": "60.0%",
+      "away_streak": "W3",
+      "home_team": "Sacramento Kings",
+      "home_win_pct": "13.8%",
+      "home_last10_pct": "20.0%",
+      "home_streak": "L3",
+      "status": "Final",
+      "away_score": "117",
+      "home_score": "111"
+    },
+    {
+      "date_tw": "2026-12-24 11:30",
+      "matchup": "Golden State Warriors @ LA Clippers",
+      "away_team": "Golden State Warriors",
+      "away_win_pct": "50.0%",
+      "away_last10_pct": "40.0%",
+      "away_streak": "L2",
+      "home_team": "LA Clippers",
+      "home_win_pct": "20.7%",
+      "home_last10_pct": "20.0%",
+      "home_streak": "W1",
+      "status": "Final",
+      "away_score": "109",
+      "home_score": "114"
+    }
+  ],
   "teams": [
     {
       "conference": "Eastern Conference",
@@ -16,7 +244,7 @@
       "streak": "W10",
       "home": "12-2",
       "road": "10-6",
-      "updated_at": "2026-12-24 19:22:08"
+      "updated_at": "2026-12-24 19:30:49"
     },
     {
       "conference": "Western Conference",
@@ -32,7 +260,7 @@
       "streak": "W3",
       "home": "12-4",
       "road": "14-2",
-      "updated_at": "2026-12-24 19:22:08"
+      "updated_at": "2026-12-24 19:30:49"
     },
     {
       "conference": "Western Conference",
@@ -48,7 +276,7 @@
       "streak": "L1",
       "home": "10-4",
       "road": "13-3",
-      "updated_at": "2026-12-24 19:22:08"
+      "updated_at": "2026-12-24 19:30:49"
     },
     {
       "conference": "Western Conference",
@@ -64,7 +292,7 @@
       "streak": "W1",
       "home": "14-2",
       "road": "8-6",
-      "updated_at": "2026-12-24 19:22:08"
+      "updated_at": "2026-12-24 19:30:49"
     },
     {
       "conference": "Eastern Conference",
@@ -80,7 +308,7 @@
       "streak": "L1",
       "home": "13-4",
       "road": "7-6",
-      "updated_at": "2026-12-24 19:22:08"
+      "updated_at": "2026-12-24 19:30:49"
     },
     {
       "conference": "Eastern Conference",
@@ -96,7 +324,7 @@
       "streak": "W1",
       "home": "6-7",
       "road": "7-9",
-      "updated_at": "2026-12-24 19:22:08"
+      "updated_at": "2026-12-24 19:30:49"
     },
     {
       "conference": "Western Conference",
@@ -112,7 +340,7 @@
       "streak": "W1",
       "home": "10-7",
       "road": "11-3",
-      "updated_at": "2026-12-24 19:22:08"
+      "updated_at": "2026-12-24 19:30:49"
     },
     {
       "conference": "Western Conference",
@@ -128,7 +356,7 @@
       "streak": "W2",
       "home": "9-8",
       "road": "12-3",
-      "updated_at": "2026-12-24 19:22:08"
+      "updated_at": "2026-12-24 19:30:49"
     },
     {
       "conference": "Western Conference",
@@ -144,7 +372,7 @@
       "streak": "W3",
       "home": "10-5",
       "road": "8-6",
-      "updated_at": "2026-12-24 19:22:08"
+      "updated_at": "2026-12-24 19:30:49"
     },
     {
       "conference": "Western Conference",
@@ -160,7 +388,7 @@
       "streak": "W1",
       "home": "8-5",
       "road": "8-9",
-      "updated_at": "2026-12-24 19:22:08"
+      "updated_at": "2026-12-24 19:30:49"
     },
     {
       "conference": "Eastern Conference",
@@ -176,7 +404,7 @@
       "streak": "L1",
       "home": "3-9",
       "road": "12-5",
-      "updated_at": "2026-12-24 19:22:08"
+      "updated_at": "2026-12-24 19:30:49"
     },
     {
       "conference": "Western Conference",
@@ -192,7 +420,7 @@
       "streak": "L1",
       "home": "7-9",
       "road": "8-6",
-      "updated_at": "2026-12-24 19:22:08"
+      "updated_at": "2026-12-24 19:30:49"
     },
     {
       "conference": "Eastern Conference",
@@ -208,7 +436,7 @@
       "streak": "W2",
       "home": "8-9",
       "road": "3-9",
-      "updated_at": "2026-12-24 19:22:08"
+      "updated_at": "2026-12-24 19:30:49"
     },
     {
       "conference": "Eastern Conference",
@@ -224,7 +452,7 @@
       "streak": "L1",
       "home": "4-11",
       "road": "7-8",
-      "updated_at": "2026-12-24 19:22:08"
+      "updated_at": "2026-12-24 19:30:49"
     },
     {
       "conference": "Eastern Conference",
@@ -240,7 +468,7 @@
       "streak": "W1",
       "home": "8-6",
       "road": "10-5",
-      "updated_at": "2026-12-24 19:22:08"
+      "updated_at": "2026-12-24 19:30:49"
     },
     {
       "conference": "Western Conference",
@@ -256,7 +484,7 @@
       "streak": "W2",
       "home": "5-6",
       "road": "10-6",
-      "updated_at": "2026-12-24 19:22:08"
+      "updated_at": "2026-12-24 19:30:49"
     },
     {
       "conference": "Eastern Conference",
@@ -272,7 +500,7 @@
       "streak": "W3",
       "home": "9-8",
       "road": "5-9",
-      "updated_at": "2026-12-24 19:22:08"
+      "updated_at": "2026-12-24 19:30:49"
     },
     {
       "conference": "Eastern Conference",
@@ -288,7 +516,7 @@
       "streak": "W1",
       "home": "6-9",
       "road": "7-8",
-      "updated_at": "2026-12-24 19:22:08"
+      "updated_at": "2026-12-24 19:30:49"
     },
     {
       "conference": "Eastern Conference",
@@ -304,7 +532,7 @@
       "streak": "L1",
       "home": "7-7",
       "road": "10-6",
-      "updated_at": "2026-12-24 19:22:08"
+      "updated_at": "2026-12-24 19:30:49"
     },
     {
       "conference": "Western Conference",
@@ -320,7 +548,7 @@
       "streak": "L2",
       "home": "10-3",
       "road": "5-12",
-      "updated_at": "2026-12-24 19:22:08"
+      "updated_at": "2026-12-24 19:30:49"
     },
     {
       "conference": "Eastern Conference",
@@ -336,7 +564,7 @@
       "streak": "L2",
       "home": "7-8",
       "road": "5-10",
-      "updated_at": "2026-12-24 19:22:08"
+      "updated_at": "2026-12-24 19:30:49"
     },
     {
       "conference": "Eastern Conference",
@@ -352,7 +580,7 @@
       "streak": "L1",
       "home": "6-9",
       "road": "5-11",
-      "updated_at": "2026-12-24 19:22:08"
+      "updated_at": "2026-12-24 19:30:49"
     },
     {
       "conference": "Western Conference",
@@ -368,7 +596,7 @@
       "streak": "W1",
       "home": "3-12",
       "road": "5-11",
-      "updated_at": "2026-12-24 19:22:08"
+      "updated_at": "2026-12-24 19:30:49"
     },
     {
       "conference": "Eastern Conference",
@@ -384,7 +612,7 @@
       "streak": "L2",
       "home": "11-6",
       "road": "8-5",
-      "updated_at": "2026-12-24 19:22:08"
+      "updated_at": "2026-12-24 19:30:49"
     },
     {
       "conference": "Western Conference",
@@ -400,7 +628,7 @@
       "streak": "L2",
       "home": "7-6",
       "road": "10-7",
-      "updated_at": "2026-12-24 19:22:08"
+      "updated_at": "2026-12-24 19:30:49"
     },
     {
       "conference": "Eastern Conference",
@@ -416,7 +644,7 @@
       "streak": "L3",
       "home": "7-7",
       "road": "8-8",
-      "updated_at": "2026-12-24 19:22:08"
+      "updated_at": "2026-12-24 19:30:49"
     },
     {
       "conference": "Western Conference",
@@ -432,7 +660,7 @@
       "streak": "W1",
       "home": "5-9",
       "road": "1-14",
-      "updated_at": "2026-12-24 19:22:08"
+      "updated_at": "2026-12-24 19:30:49"
     },
     {
       "conference": "Western Conference",
@@ -448,7 +676,7 @@
       "streak": "L3",
       "home": "2-14",
       "road": "2-11",
-      "updated_at": "2026-12-24 19:22:08"
+      "updated_at": "2026-12-24 19:30:49"
     },
     {
       "conference": "Western Conference",
@@ -464,7 +692,7 @@
       "streak": "L6",
       "home": "4-15",
       "road": "4-9",
-      "updated_at": "2026-12-24 19:22:08"
+      "updated_at": "2026-12-24 19:30:49"
     },
     {
       "conference": "Eastern Conference",
@@ -480,7 +708,7 @@
       "streak": "L9",
       "home": "4-13",
       "road": "1-14",
-      "updated_at": "2026-12-24 19:22:08"
+      "updated_at": "2026-12-24 19:30:49"
     }
   ],
   "latest_news": [
