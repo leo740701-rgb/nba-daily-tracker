@@ -7,6 +7,7 @@ import requests
 # 台灣時間 (UTC+8)
 TW_TZ = timezone(timedelta(hours=8))
 NOW_STR = datetime.now(TW_TZ).strftime("%Y-%m-%d %H:%M:%S")
+TODAY_STR = datetime.now(TW_TZ).strftime("%Y-%m-%d")
 
 HEADERS = {
     "User-Agent": (
@@ -60,7 +61,6 @@ def fetch_teams_standings():
             home_rec = stats_map.get("Home", "")
             road_rec = stats_map.get("Road", "")
 
-            # 本季整體勝率
             win_pct_str = win_pct_raw
             win_pct_num = 0.0
             try:
@@ -70,7 +70,6 @@ def fetch_teams_standings():
             except ValueError:
                 pass
 
-            # 計算近 10 場勝率
             last_10_pct_str, last_10_pct_num = calc_win_pct_from_record(last_ten)
 
             teams.append({
@@ -90,12 +89,65 @@ def fetch_teams_standings():
                 "updated_at": NOW_STR,
             })
 
-    # 依照「近 10 場勝率」由高到低排序（相同時再看整體勝率）
     teams.sort(
         key=lambda x: (x["last_10_win_pct_num"], x["win_pct_num"]),
         reverse=True,
     )
     return teams
+
+
+def fetch_today_games(teams_lookup):
+    """從 ESPN Scoreboard API 抓取當日對戰組合，並自動帶入兩隊勝率與近況"""
+    url = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard"
+    try:
+        resp = requests.get(url, headers=HEADERS, timeout=15)
+        resp.raise_for_status()
+        data = resp.json()
+
+        games = []
+        for event in data.get("events", []):
+            comp = event.get("competitions", [{}])[0]
+            competitors = comp.get("competitors", [])
+            if len(competitors) < 2:
+                continue
+
+            home = next((c for c in competitors if c.get("homeAway") == "home"), competitors[0])
+            away = next((c for c in competitors if c.get("homeAway") == "away"), competitors[1])
+
+            home_abbr = home.get("team", {}).get("abbreviation", "")
+            away_abbr = away.get("team", {}).get("abbreviation", "")
+            home_info = teams_lookup.get(home_abbr, {})
+            away_info = teams_lookup.get(away_abbr, {})
+
+            # 轉成台灣時間
+            game_time_tw = event.get("date", "")
+            try:
+                dt_utc = datetime.fromisoformat(game_time_tw.replace("Z", "+00:00"))
+                game_time_tw = dt_utc.astimezone(TW_TZ).strftime("%Y-%m-%d %H:%M")
+            except ValueError:
+                pass
+
+            status_desc = event.get("status", {}).get("type", {}).get("shortDetail", "")
+
+            games.append({
+                "date_tw": game_time_tw,
+                "matchup": f"{away.get('team', {}).get('displayName', '')} @ {home.get('team', {}).get('displayName', '')}",
+                "away_team": away.get("team", {}).get("displayName", ""),
+                "away_win_pct": away_info.get("win_pct", "N/A"),
+                "away_last10_pct": away_info.get("last_10_win_pct", "N/A"),
+                "away_streak": away_info.get("streak", "N/A"),
+                "home_team": home.get("team", {}).get("displayName", ""),
+                "home_win_pct": home_info.get("win_pct", "N/A"),
+                "home_last10_pct": home_info.get("last_10_win_pct", "N/A"),
+                "home_streak": home_info.get("streak", "N/A"),
+                "status": status_desc,
+                "away_score": away.get("score", ""),
+                "home_score": home.get("score", ""),
+            })
+        return games
+    except Exception as e:
+        print(f"警告：抓取今日賽程時發生錯誤 ({e})，將略過賽程繼續存檔。")
+        return []
 
 
 def fetch_nba_news(limit=20):
@@ -126,6 +178,10 @@ def main():
 
     print("正在抓取 NBA 30 隊勝率與近 10 場勝率...")
     teams = fetch_teams_standings()
+    teams_lookup = {t["abbreviation"]: t for t in teams}
+
+    print("正在抓取今日對戰組合...")
+    today_games = fetch_today_games(teams_lookup)
 
     print("正在抓取 NBA 最新新聞與事件...")
     news = fetch_nba_news(limit=20)
@@ -133,26 +189,3 @@ def main():
     # 1. 儲存完整 JSON
     output_json = {
         "updated_at_tw": NOW_STR,
-        "team_count": len(teams),
-        "teams": teams,
-        "latest_news": news,
-    }
-    with open("data/nba_latest.json", "w", encoding="utf-8") as f:
-        json.dump(output_json, f, ensure_ascii=False, indent=2)
-
-    # 2. 儲存 CSV（已依「近 10 場勝率」由高到低排好）
-    csv_fields = [
-        "conference", "name", "abbreviation", "wins", "losses",
-        "win_pct", "last_10", "last_10_win_pct", "streak",
-        "home", "road", "updated_at",
-    ]
-    with open("data/nba_teams.csv", "w", encoding="utf-8-sig", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=csv_fields, extrasaction="ignore")
-        writer.writeheader()
-        writer.writerows(teams)
-
-    print(f"完成！共更新 {len(teams)} 隊近況與勝率、{len(news)} 則新聞。")
-
-
-if __name__ == "__main__":
-    main()
