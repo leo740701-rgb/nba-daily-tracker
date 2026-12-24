@@ -1,16 +1,1 @@
-﻿date_tw,matchup,away_team,away_win_pct,away_last10_pct,away_streak,home_team,home_win_pct,home_last10_pct,home_streak,status,away_score,home_score
-2026-12-24 08:00,Detroit Pistons @ Atlanta Hawks,Detroit Pistons,56.7%,40.0%,L1,Atlanta Hawks,62.1%,50.0%,W1,Final,102,129
-2026-12-24 08:00,Charlotte Hornets @ Orlando Magic,Charlotte Hornets,37.9%,60.0%,W2,Orlando Magic,51.7%,60.0%,L1,Final,129,114
-2026-12-24 08:00,Cleveland Cavaliers @ Washington Wizards,Cleveland Cavaliers,45.2%,50.0%,W3,Washington Wizards,35.5%,40.0%,L1,Final,125,112
-2026-12-24 08:30,Portland Trail Blazers @ Boston Celtics,Portland Trail Blazers,56.7%,30.0%,L2,Boston Celtics,73.3%,100.0%,W10,Final/OT,104,107
-2026-12-24 08:30,San Antonio Spurs @ Brooklyn Nets,San Antonio Spurs,81.3%,90.0%,W3,Brooklyn Nets,36.7%,60.0%,L1,Final,94,90
-2026-12-24 08:30,Chicago Bulls @ Miami Heat,Chicago Bulls,43.3%,50.0%,W1,Miami Heat,66.7%,70.0%,L1,Final,143,110
-2026-12-24 08:30,Utah Jazz @ New York Knicks,Utah Jazz,25.8%,40.0%,W1,New York Knicks,50.0%,30.0%,L3,Final,127,114
-2026-12-24 08:30,Houston Rockets @ Philadelphia 76ers,Houston Rockets,73.3%,70.0%,W1,Philadelphia 76ers,63.3%,30.0%,L2,Final,124,97
-2026-12-24 09:00,Toronto Raptors @ Memphis Grizzlies,Toronto Raptors,40.0%,40.0%,L2,Memphis Grizzlies,65.6%,60.0%,W2,Final,104,141
-2026-12-24 09:00,Minnesota Timberwolves @ Milwaukee Bucks,Minnesota Timberwolves,67.7%,60.0%,W1,Milwaukee Bucks,15.6%,10.0%,L9,Final,104,96
-2026-12-24 09:00,Oklahoma City Thunder @ New Orleans Pelicans,Oklahoma City Thunder,53.3%,60.0%,W1,New Orleans Pelicans,25.0%,10.0%,L6,Final,108,98
-2026-12-24 10:00,Indiana Pacers @ Phoenix Suns,Indiana Pacers,43.3%,70.0%,W1,Phoenix Suns,50.0%,60.0%,L1,Final,111,82
-2026-12-24 11:00,Denver Nuggets @ Los Angeles Lakers,Denver Nuggets,57.1%,50.0%,W2,Los Angeles Lakers,76.7%,70.0%,L1,Final,132,110
-2026-12-24 11:00,Dallas Mavericks @ Sacramento Kings,Dallas Mavericks,62.1%,60.0%,W3,Sacramento Kings,13.8%,20.0%,L3,Final,117,111
-2026-12-24 11:30,Golden State Warriors @ LA Clippers,Golden State Warriors,50.0%,40.0%,L2,LA Clippers,20.7%,20.0%,W1,Final,109,114
+﻿date_tw,matchup,away_rating,home_rating,favored_team,confidence,key_comparison,analysis_result,away_win_pct,away_last10_pct,away_streak,away_road,home_win_pct,home_last10_pct,home_streak,home_home,status
