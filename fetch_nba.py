@@ -17,21 +17,36 @@ HEADERS = {
 }
 
 
+def calc_win_pct_from_record(record_str):
+    """將 '8-2' 這類戰績字串計算成勝率百分比，例如 '80.0%'"""
+    if not record_str or "-" not in record_str:
+        return "N/A", 0.0
+    try:
+        w, l = record_str.strip().split("-", 1)
+        wins = int(w)
+        losses = int(l)
+        total = wins + losses
+        if total == 0:
+            return "0.0%", 0.0
+        pct = wins / total
+        return f"{pct * 100:.1f}%", pct
+    except ValueError:
+        return "N/A", 0.0
+
+
 def fetch_teams_standings():
-    """從 ESPN 公開 Standings API 取得 30 支球隊完整戰績、勝率與近況"""
+    """從 ESPN 公開 Standings API 取得 30 支球隊完整戰績、整體勝率與近 10 場勝率"""
     url = "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings"
     resp = requests.get(url, headers=HEADERS, timeout=15)
     resp.raise_for_status()
     data = resp.json()
 
     teams = []
-    # 走訪東西區 (Eastern / Western Conference)
     for conference in data.get("children", []):
         conf_name = conference.get("name", "")
         entries = conference.get("standings", {}).get("entries", [])
         for entry in entries:
             team = entry.get("team", {})
-            # 把所有統計指標轉成字典，方便直接取值
             stats_map = {
                 s.get("name"): s.get("displayValue", "")
                 for s in entry.get("stats", [])
@@ -45,13 +60,18 @@ def fetch_teams_standings():
             home_rec = stats_map.get("Home", "")
             road_rec = stats_map.get("Road", "")
 
-            # 把 0.650 轉成更好讀的 65.0%
+            # 本季整體勝率
             win_pct_str = win_pct_raw
+            win_pct_num = 0.0
             try:
                 if win_pct_raw:
-                    win_pct_str = f"{float(win_pct_raw) * 100:.1f}%"
+                    win_pct_num = float(win_pct_raw)
+                    win_pct_str = f"{win_pct_num * 100:.1f}%"
             except ValueError:
                 pass
+
+            # 計算近 10 場勝率
+            last_10_pct_str, last_10_pct_num = calc_win_pct_from_record(last_ten)
 
             teams.append({
                 "conference": conf_name,
@@ -60,16 +80,21 @@ def fetch_teams_standings():
                 "wins": wins,
                 "losses": losses,
                 "win_pct": win_pct_str,
-                "win_pct_num": float(win_pct_raw) if win_pct_raw else 0.0,
+                "win_pct_num": win_pct_num,
                 "last_10": last_ten,
+                "last_10_win_pct": last_10_pct_str,
+                "last_10_win_pct_num": last_10_pct_num,
                 "streak": streak,
                 "home": home_rec,
                 "road": road_rec,
                 "updated_at": NOW_STR,
             })
 
-    # 依照勝率由高到低排序
-    teams.sort(key=lambda x: x["win_pct_num"], reverse=True)
+    # 依照「近 10 場勝率」由高到低排序（相同時再看整體勝率）
+    teams.sort(
+        key=lambda x: (x["last_10_win_pct_num"], x["win_pct_num"]),
+        reverse=True,
+    )
     return teams
 
 
@@ -99,7 +124,7 @@ def fetch_nba_news(limit=20):
 def main():
     os.makedirs("data", exist_ok=True)
 
-    print("正在抓取 NBA 30 隊勝率與近況...")
+    print("正在抓取 NBA 30 隊勝率與近 10 場勝率...")
     teams = fetch_teams_standings()
 
     print("正在抓取 NBA 最新新聞與事件...")
@@ -115,17 +140,18 @@ def main():
     with open("data/nba_latest.json", "w", encoding="utf-8") as f:
         json.dump(output_json, f, ensure_ascii=False, indent=2)
 
-    # 2. 儲存 CSV（Excel 打開就是排好順序的勝率表！）
+    # 2. 儲存 CSV（已依「近 10 場勝率」由高到低排好）
     csv_fields = [
         "conference", "name", "abbreviation", "wins", "losses",
-        "win_pct", "last_10", "streak", "home", "road", "updated_at"
+        "win_pct", "last_10", "last_10_win_pct", "streak",
+        "home", "road", "updated_at",
     ]
     with open("data/nba_teams.csv", "w", encoding="utf-8-sig", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=csv_fields, extrasaction="ignore")
         writer.writeheader()
         writer.writerows(teams)
 
-    print(f"完成！共更新 {len(teams)} 隊勝率與近況、{len(news)} 則新聞。")
+    print(f"完成！共更新 {len(teams)} 隊近況與勝率、{len(news)} 則新聞。")
 
 
 if __name__ == "__main__":
