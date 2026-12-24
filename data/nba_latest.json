@@ -1,0 +1,338 @@
+{
+  "updated_at_tw": "2026-12-24 19:17:15",
+  "team_count": 30,
+  "teams": [
+    {
+      "id": "1",
+      "name": "Atlanta Hawks",
+      "abbreviation": "ATL",
+      "record": "N/A",
+      "updated_at": "2026-12-24 19:17:15"
+    },
+    {
+      "id": "2",
+      "name": "Boston Celtics",
+      "abbreviation": "BOS",
+      "record": "N/A",
+      "updated_at": "2026-12-24 19:17:15"
+    },
+    {
+      "id": "17",
+      "name": "Brooklyn Nets",
+      "abbreviation": "BKN",
+      "record": "N/A",
+      "updated_at": "2026-12-24 19:17:15"
+    },
+    {
+      "id": "30",
+      "name": "Charlotte Hornets",
+      "abbreviation": "CHA",
+      "record": "N/A",
+      "updated_at": "2026-12-24 19:17:15"
+    },
+    {
+      "id": "4",
+      "name": "Chicago Bulls",
+      "abbreviation": "CHI",
+      "record": "N/A",
+      "updated_at": "2026-12-24 19:17:15"
+    },
+    {
+      "id": "5",
+      "name": "Cleveland Cavaliers",
+      "abbreviation": "CLE",
+      "record": "N/A",
+      "updated_at": "2026-12-24 19:17:15"
+    },
+    {
+      "id": "6",
+      "name": "Dallas Mavericks",
+      "abbreviation": "DAL",
+      "record": "N/A",
+      "updated_at": "2026-12-24 19:17:15"
+    },
+    {
+      "id": "7",
+      "name": "Denver Nuggets",
+      "abbreviation": "DEN",
+      "record": "N/A",
+      "updated_at": "2026-12-24 19:17:15"
+    },
+    {
+      "id": "8",
+      "name": "Detroit Pistons",
+      "abbreviation": "DET",
+      "record": "N/A",
+      "updated_at": "2026-12-24 19:17:15"
+    },
+    {
+      "id": "9",
+      "name": "Golden State Warriors",
+      "abbreviation": "GS",
+      "record": "N/A",
+      "updated_at": "2026-12-24 19:17:15"
+    },
+    {
+      "id": "10",
+      "name": "Houston Rockets",
+      "abbreviation": "HOU",
+      "record": "N/A",
+      "updated_at": "2026-12-24 19:17:15"
+    },
+    {
+      "id": "11",
+      "name": "Indiana Pacers",
+      "abbreviation": "IND",
+      "record": "N/A",
+      "updated_at": "2026-12-24 19:17:15"
+    },
+    {
+      "id": "12",
+      "name": "LA Clippers",
+      "abbreviation": "LAC",
+      "record": "N/A",
+      "updated_at": "2026-12-24 19:17:15"
+    },
+    {
+      "id": "13",
+      "name": "Los Angeles Lakers",
+      "abbreviation": "LAL",
+      "record": "N/A",
+      "updated_at": "2026-12-24 19:17:15"
+    },
+    {
+      "id": "29",
+      "name": "Memphis Grizzlies",
+      "abbreviation": "MEM",
+      "record": "N/A",
+      "updated_at": "2026-12-24 19:17:15"
+    },
+    {
+      "id": "14",
+      "name": "Miami Heat",
+      "abbreviation": "MIA",
+      "record": "N/A",
+      "updated_at": "2026-12-24 19:17:15"
+    },
+    {
+      "id": "15",
+      "name": "Milwaukee Bucks",
+      "abbreviation": "MIL",
+      "record": "N/A",
+      "updated_at": "2026-12-24 19:17:15"
+    },
+    {
+      "id": "16",
+      "name": "Minnesota Timberwolves",
+      "abbreviation": "MIN",
+      "record": "N/A",
+      "updated_at": "2026-12-24 19:17:15"
+    },
+    {
+      "id": "3",
+      "name": "New Orleans Pelicans",
+      "abbreviation": "NO",
+      "record": "N/A",
+      "updated_at": "2026-12-24 19:17:15"
+    },
+    {
+      "id": "18",
+      "name": "New York Knicks",
+      "abbreviation": "NY",
+      "record": "N/A",
+      "updated_at": "2026-12-24 19:17:15"
+    },
+    {
+      "id": "25",
+      "name": "Oklahoma City Thunder",
+      "abbreviation": "OKC",
+      "record": "N/A",
+      "updated_at": "2026-12-24 19:17:15"
+    },
+    {
+      "id": "19",
+      "name": "Orlando Magic",
+      "abbreviation": "ORL",
+      "record": "N/A",
+      "updated_at": "2026-12-24 19:17:15"
+    },
+    {
+      "id": "20",
+      "name": "Philadelphia 76ers",
+      "abbreviation": "PHI",
+      "record": "N/A",
+      "updated_at": "2026-12-24 19:17:15"
+    },
+    {
+      "id": "21",
+      "name": "Phoenix Suns",
+      "abbreviation": "PHX",
+      "record": "N/A",
+      "updated_at": "2026-12-24 19:17:15"
+    },
+    {
+      "id": "22",
+      "name": "Portland Trail Blazers",
+      "abbreviation": "POR",
+      "record": "N/A",
+      "updated_at": "2026-12-24 19:17:15"
+    },
+    {
+      "id": "23",
+      "name": "Sacramento Kings",
+      "abbreviation": "SAC",
+      "record": "N/A",
+      "updated_at": "2026-12-24 19:17:15"
+    },
+    {
+      "id": "24",
+      "name": "San Antonio Spurs",
+      "abbreviation": "SA",
+      "record": "N/A",
+      "updated_at": "2026-12-24 19:17:15"
+    },
+    {
+      "id": "28",
+      "name": "Toronto Raptors",
+      "abbreviation": "TOR",
+      "record": "N/A",
+      "updated_at": "2026-12-24 19:17:15"
+    },
+    {
+      "id": "26",
+      "name": "Utah Jazz",
+      "abbreviation": "UTAH",
+      "record": "N/A",
+      "updated_at": "2026-12-24 19:17:15"
+    },
+    {
+      "id": "27",
+      "name": "Washington Wizards",
+      "abbreviation": "WSH",
+      "record": "N/A",
+      "updated_at": "2026-12-24 19:17:15"
+    }
+  ],
+  "latest_news": [
+    {
+      "title": "Josh Hart calls for Knicks to reflect as New York falls to .500",
+      "link": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500",
+      "published": "2026-12-24T08:08:43Z",
+      "description": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day."
+    },
+    {
+      "title": "Timberwolves host the Thunder for Christmas day matchup",
+      "link": "http://www.espn.com/nba/preview?gameId=401909100",
+      "published": "2026-12-24T07:03:34Z",
+      "description": "Oklahoma City Thunder (16-14, ninth in the Western Conference) vs. Minnesota Timberwolves (21-10, fourth in the Western Conference)"
+    },
+    {
+      "title": "Lakers host the 76ers for Christmas day matchup",
+      "link": "http://www.espn.com/nba/preview?gameId=401909099",
+      "published": "2026-12-24T07:03:33Z",
+      "description": "Philadelphia 76ers (19-11, third in the Eastern Conference) vs. Los Angeles Lakers (23-7, second in the Western Conference)"
+    },
+    {
+      "title": "Knicks host the Spurs in Christmas day action",
+      "link": "http://www.espn.com/nba/preview?gameId=401909097",
+      "published": "2026-12-24T07:03:32Z",
+      "description": "San Antonio Spurs (26-6, first in the Western Conference) vs. New York Knicks (15-15, seventh in the Eastern Conference)"
+    },
+    {
+      "title": "Boston hosts Miami in Christmas day action",
+      "link": "http://www.espn.com/nba/preview?gameId=401909098",
+      "published": "2026-12-24T07:02:45Z",
+      "description": "Miami Heat (20-10, second in the Eastern Conference) vs. Boston Celtics (22-8, first in the Eastern Conference)"
+    },
+    {
+      "title": "Warriors host the Nuggets in Christmas day action",
+      "link": "http://www.espn.com/nba/preview?gameId=401909101",
+      "published": "2026-12-24T07:02:44Z",
+      "description": "Denver Nuggets (16-12, seventh in the Western Conference) vs. Golden State Warriors (15-14, 10th in the Western Conference)"
+    },
+    {
+      "title": "Tyrese Maxey puzzled as 76ers blown out again by Rockets",
+      "link": "https://www.espn.com/nba/story/_/id/50871531/tyrese-maxey-puzzled-76ers-blown-again-rockets",
+      "published": "2026-12-24T07:09:00Z",
+      "description": "The Sixers have lost six of their past seven games, and the most surprising part for Tyrese Maxey has been the way in which they are losing."
+    },
+    {
+      "title": "Golden State Warriors vs. LA Clippers: Game Highlights",
+      "link": "https://www.espn.com/video/clip/_/id/50871498/game-highlights",
+      "published": "2026-12-24T06:23:58Z",
+      "description": "Golden State Warriors vs. LA Clippers: Game Highlights"
+    },
+    {
+      "title": "Lawsuit asks judge to rule Charter has 'no obligation or liability' under Lakers' TV deal",
+      "link": "https://www.espn.com/nba/story/_/id/50871492/lakers-sued-charter-spectrum-sportsnet-2-others-tv-rights",
+      "published": "2026-12-24T08:20:31Z",
+      "description": "Charter Communications, Spectrum SportsNet and two affiliated companies sued the Lakers in federal court Wednesday."
+    },
+    {
+      "title": "Clippers spoil Stephen Curry's milestone night for their 6th victory of the season",
+      "link": "http://www.espn.com/nba/recap?gameId=401910186",
+      "published": "2026-12-24T06:14:32Z",
+      "description": "— Aaron Gordon scored 19 points in his second game for Los Angeles and the Clippers spoiled Stephen Curry's milestone night for their sixth victory of the season, beating the Golden State Warriors 114-109 on Wednesday."
+    },
+    {
+      "title": "Cooper Flagg's 39 points, career-high 15 assists help Mavericks escape with 117-111 win over Kings",
+      "link": "http://www.espn.com/nba/recap?gameId=401910185",
+      "published": "2026-12-24T06:11:42Z",
+      "description": "— Cooper Flagg put up 39 points, 15 assists and seven rebounds and Caleb Martin had 26 points as the Dallas Mavericks defeated the Sacramento Kings 117-111 on Wednesday."
+    },
+    {
+      "title": "Dallas Mavericks vs. Sacramento Kings: Game Highlights",
+      "link": "https://www.espn.com/video/clip/_/id/50871433/game-highlights",
+      "published": "2026-12-24T05:55:00Z",
+      "description": "Dallas Mavericks vs. Sacramento Kings: Game Highlights"
+    },
+    {
+      "title": "Denver Nuggets vs. Los Angeles Lakers: Game Highlights",
+      "link": "https://www.espn.com/video/clip/_/id/50871422/game-highlights",
+      "published": "2026-12-24T05:48:56Z",
+      "description": "Denver Nuggets vs. Los Angeles Lakers: Game Highlights"
+    },
+    {
+      "title": "Lakers' Luka Doncic injures right quad against Nuggets",
+      "link": "https://www.espn.com/nba/story/_/id/50871337/lakers-luka-doncic-injures-right-quad-nuggets",
+      "published": "2026-12-24T07:11:23Z",
+      "description": "Lakers star Luka Doncic sustained a right quad contusion against the Nuggets that ended his night prematurely Wednesday, the team said."
+    },
+    {
+      "title": "Heat say dancer awake and alert after medical emergency during halftime performance",
+      "link": "https://www.espn.com/nba/story/_/id/50871216/heat-dancer-taken-stretcher-suffering-medical-emergency",
+      "published": "2026-12-24T05:17:46Z",
+      "description": "A Miami Heat dancer suffered a medical emergency during Wednesday's halftime performance. She is awake and alert and under evaluation, according to the team."
+    },
+    {
+      "title": "Indiana Pacers vs. Phoenix Suns: Game Highlights",
+      "link": "https://www.espn.com/video/clip/_/id/50871167/game-highlights",
+      "published": "2026-12-24T04:36:25Z",
+      "description": "Indiana Pacers vs. Phoenix Suns: Game Highlights"
+    },
+    {
+      "title": "Pacers beat Phoenix 111-82 to end the Suns' winning streak at 5 games",
+      "link": "http://www.espn.com/nba/recap?gameId=401910183",
+      "published": "2026-12-24T04:27:33Z",
+      "description": "— Obi Toppin scored 25 points and the Indiana Pacers beat Phoenix 111-82 on Wednesday night to end the Suns' winning streak at five games."
+    },
+    {
+      "title": "Kevin Durant says his 'heart is with Nike at all times,' days after it terminated his deal",
+      "link": "https://www.espn.com/nba/story/_/id/50871145/kevin-durant-says-heart-nike-all-s-days-terminated-deal",
+      "published": "2026-12-24T05:26:17Z",
+      "description": "Kevin Durant expressed a desire Wednesday to work toward a reconciliation with Nike after it terminated its partnership with him."
+    },
+    {
+      "title": "Cedric Coward scores 24, Cam Spencer adds 21 as Grizzlies dominate Raptors for 141-104 victory",
+      "link": "http://www.espn.com/nba/recap?gameId=401910180",
+      "published": "2026-12-24T04:35:32Z",
+      "description": "— Cedric Coward scored 24 points, Cam Spencer added 21 points and 11 assists as the Memphis Grizzlies dominated Toronto from start to finish for a 141-104 victory over the Raptors on Wednesday night."
+    },
+    {
+      "title": "Minnesota Timberwolves vs. Milwaukee Bucks: Game Highlights",
+      "link": "https://www.espn.com/video/clip/_/id/50870909/game-highlights",
+      "published": "2026-12-24T03:50:43Z",
+      "description": "Minnesota Timberwolves vs. Milwaukee Bucks: Game Highlights"
+    }
+  ]
+}
