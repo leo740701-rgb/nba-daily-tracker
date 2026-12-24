@@ -7,7 +7,6 @@ import requests
 # 台灣時間 (UTC+8)
 TW_TZ = timezone(timedelta(hours=8))
 NOW_STR = datetime.now(TW_TZ).strftime("%Y-%m-%d %H:%M:%S")
-TODAY_STR = datetime.now(TW_TZ).strftime("%Y-%m-%d")
 
 HEADERS = {
     "User-Agent": (
@@ -19,7 +18,6 @@ HEADERS = {
 
 
 def calc_win_pct_from_record(record_str):
-    """將 '8-2' 這類戰績字串計算成勝率百分比，例如 '80.0%'"""
     if not record_str or "-" not in record_str:
         return "N/A", 0.0
     try:
@@ -36,7 +34,6 @@ def calc_win_pct_from_record(record_str):
 
 
 def fetch_teams_standings():
-    """從 ESPN 公開 Standings API 取得 30 支球隊完整戰績、整體勝率與近 10 場勝率"""
     url = "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings"
     resp = requests.get(url, headers=HEADERS, timeout=15)
     resp.raise_for_status()
@@ -97,7 +94,6 @@ def fetch_teams_standings():
 
 
 def fetch_today_games(teams_lookup):
-    """從 ESPN Scoreboard API 抓取當日對戰組合，並自動帶入兩隊勝率與近況"""
     url = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard"
     try:
         resp = requests.get(url, headers=HEADERS, timeout=15)
@@ -119,7 +115,6 @@ def fetch_today_games(teams_lookup):
             home_info = teams_lookup.get(home_abbr, {})
             away_info = teams_lookup.get(away_abbr, {})
 
-            # 轉成台灣時間
             game_time_tw = event.get("date", "")
             try:
                 dt_utc = datetime.fromisoformat(game_time_tw.replace("Z", "+00:00"))
@@ -151,7 +146,6 @@ def fetch_today_games(teams_lookup):
 
 
 def fetch_nba_news(limit=20):
-    """從 ESPN JSON News API 取得最新事件與新聞"""
     news_url = f"https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit={limit}"
     try:
         resp = requests.get(news_url, headers=HEADERS, timeout=15)
@@ -186,6 +180,39 @@ def main():
     print("正在抓取 NBA 最新新聞與事件...")
     news = fetch_nba_news(limit=20)
 
-    # 1. 儲存完整 JSON
     output_json = {
         "updated_at_tw": NOW_STR,
+        "team_count": len(teams),
+        "today_games_count": len(today_games),
+        "today_games": today_games,
+        "teams": teams,
+        "latest_news": news,
+    }
+    with open("data/nba_latest.json", "w", encoding="utf-8") as f:
+        json.dump(output_json, f, ensure_ascii=False, indent=2)
+
+    csv_fields = [
+        "conference", "name", "abbreviation", "wins", "losses",
+        "win_pct", "last_10", "last_10_win_pct", "streak",
+        "home", "road", "updated_at",
+    ]
+    with open("data/nba_teams.csv", "w", encoding="utf-8-sig", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=csv_fields, extrasaction="ignore")
+        writer.writeheader()
+        writer.writerows(teams)
+
+    game_fields = [
+        "date_tw", "matchup", "away_team", "away_win_pct", "away_last10_pct",
+        "away_streak", "home_team", "home_win_pct", "home_last10_pct",
+        "home_streak", "status", "away_score", "home_score",
+    ]
+    with open("data/nba_today_games.csv", "w", encoding="utf-8-sig", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=game_fields, extrasaction="ignore")
+        writer.writeheader()
+        writer.writerows(today_games)
+
+    print(f"完成！共更新 {len(teams)} 隊、{len(today_games)} 場今日賽事、{len(news)} 則新聞。")
+
+
+if __name__ == "__main__":
+    main()
