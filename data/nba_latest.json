@@ -1,9 +1,9 @@
 {
-  "updated_at_tw": "2026-12-24 21:50:15",
-  "target_date_us": "20261224",
+  "updated_at_tw": "2026-12-25 22:37:38",
+  "target_date_us": "20261225",
   "model_version": "v2.0",
   "team_count": 30,
-  "games_count": 0,
+  "games_count": 5,
   "backtest_summary": {
     "total_graded": 0,
     "correct": 0,
@@ -28,7 +28,286 @@
     "yesterday_results": [],
     "newly_graded_count": 0
   },
-  "games": [],
+  "games": [
+    {
+      "game_id": "401909097",
+      "date_tw": "2026-12-26 01:00",
+      "matchup": "San Antonio Spurs @ New York Knicks",
+      "away_id": "24",
+      "away_team": "San Antonio Spurs",
+      "away_record": "26-6",
+      "away_win_pct": "81.3%",
+      "away_last10": "9-1",
+      "away_last10_pct": "90.0%",
+      "away_streak": "W3",
+      "away_road": "14-2",
+      "away_road_pct": "87.5%",
+      "away_avg_pf": 115.6,
+      "away_avg_pa": 105.7,
+      "away_net_ppg": 9.9,
+      "away_rest": "休 1 天",
+      "away_rest_adj": 0.0,
+      "away_rating": 84.4,
+      "away_injuries": "De'Aaron Fox(G) [Out]：Hamstring - Strain；Jayden Quaintance(F) [Out]：Knee - Surgery；Keldon Johnson(F) [Out]：Hamstring - Strain；Maliq Brown(F) [Day-To-Day]：Lower Leg",
+      "home_id": "18",
+      "home_team": "New York Knicks",
+      "home_record": "15-15",
+      "home_win_pct": "50.0%",
+      "home_last10": "3-7",
+      "home_last10_pct": "30.0%",
+      "home_streak": "L3",
+      "home_home": "7-7",
+      "home_home_pct": "50.0%",
+      "home_avg_pf": 109.2,
+      "home_avg_pa": 107.3,
+      "home_net_ppg": 1.9,
+      "home_rest": "休 1 天",
+      "home_rest_adj": 0.0,
+      "home_rating": 46.0,
+      "home_injuries": "Jordan Clarkson(G) [Out]：Foot - Plantar Fasciitis；Landry Shamet(G) [Out]：Calf；Miles McBride(G) [Out]：Groin；Mohamed Diawara(F) [Out]：Calf - Strain",
+      "rating_diff": -38.4,
+      "favored_id": "24",
+      "favored_team": "San Antonio Spurs",
+      "confidence": "大幅優勢",
+      "key_comparison": "整體戰績San Antonio Spurs佔優(81.3% vs 50.0%)；近況San Antonio Spurs更佳(近10場 9-1 vs 3-7)；淨勝分San Antonio Spurs明顯領先(+9.9 vs +1.9)；含主場保底 +2.0",
+      "analysis_result": "看好客隊【San Antonio Spurs】（大幅優勢，評分差 +38.4）",
+      "related_news": [
+        {
+          "title": "Why did KAT's Knicks extension come together now?",
+          "link": "https://www.espn.com/video/clip/_/id/50878224/why-did-kat-knicks-extension-come-together-now"
+        },
+        {
+          "title": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
+          "link": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension"
+        },
+        {
+          "title": "Vincent Goodwill: 'The vibes have been bad' for Knicks",
+          "link": "https://www.espn.com/video/clip/_/id/50873371/vibes-bad-knicks"
+        }
+      ],
+      "status_state": "pre",
+      "status": "12/25 - 12:00 PM EST"
+    },
+    {
+      "game_id": "401909098",
+      "date_tw": "2026-12-26 03:30",
+      "matchup": "Miami Heat @ Boston Celtics",
+      "away_id": "14",
+      "away_team": "Miami Heat",
+      "away_record": "20-10",
+      "away_win_pct": "66.7%",
+      "away_last10": "7-3",
+      "away_last10_pct": "70.0%",
+      "away_streak": "L1",
+      "away_road": "7-6",
+      "away_road_pct": "53.8%",
+      "away_avg_pf": 118.5,
+      "away_avg_pa": 116.8,
+      "away_net_ppg": 1.7,
+      "away_rest": "休 1 天",
+      "away_rest_adj": 0.0,
+      "away_rating": 62.2,
+      "away_injuries": "無傷兵通報",
+      "home_id": "2",
+      "home_team": "Boston Celtics",
+      "home_record": "22-8",
+      "home_win_pct": "73.3%",
+      "home_last10": "10-0",
+      "home_last10_pct": "100.0%",
+      "home_streak": "W10",
+      "home_home": "12-2",
+      "home_home_pct": "85.7%",
+      "home_avg_pf": 113.6,
+      "home_avg_pa": 104.5,
+      "home_net_ppg": 9.1,
+      "home_rest": "休 1 天",
+      "home_rest_adj": 0.0,
+      "home_rating": 87.0,
+      "home_injuries": "Amari Williams(F) [Out]：Teeth - Surgery",
+      "rating_diff": 24.8,
+      "favored_id": "2",
+      "favored_team": "Boston Celtics",
+      "confidence": "大幅優勢",
+      "key_comparison": "整體戰績Boston Celtics佔優(73.3% vs 66.7%)；近況Boston Celtics更佳(近10場 10-0 vs 7-3)；淨勝分Boston Celtics明顯領先(+9.1 vs +1.7)；含主場保底 +2.0",
+      "analysis_result": "看好主隊【Boston Celtics】（大幅優勢，評分差 +24.8）",
+      "related_news": [],
+      "status_state": "pre",
+      "status": "12/25 - 2:30 PM EST"
+    },
+    {
+      "game_id": "401909099",
+      "date_tw": "2026-12-26 06:00",
+      "matchup": "Philadelphia 76ers @ Los Angeles Lakers",
+      "away_id": "20",
+      "away_team": "Philadelphia 76ers",
+      "away_record": "19-11",
+      "away_win_pct": "63.3%",
+      "away_last10": "3-7",
+      "away_last10_pct": "30.0%",
+      "away_streak": "L2",
+      "away_road": "8-5",
+      "away_road_pct": "61.5%",
+      "away_avg_pf": 110.3,
+      "away_avg_pa": 112.4,
+      "away_net_ppg": -2.1,
+      "away_rest": "休 1 天",
+      "away_rest_adj": 0.0,
+      "away_rating": 47.6,
+      "away_injuries": "Ariel Hukporti(C) [Out]：Achilles - Surgery；Joel Embiid(C) [Out]：Ankle - Sprain；Adem Bona(C) [Day-To-Day]：Hamstring - Soreness；LeBron James(F) [Day-To-Day]：Back",
+      "home_id": "13",
+      "home_team": "Los Angeles Lakers",
+      "home_record": "23-7",
+      "home_win_pct": "76.7%",
+      "home_last10": "7-3",
+      "home_last10_pct": "70.0%",
+      "home_streak": "L1",
+      "home_home": "10-4",
+      "home_home_pct": "71.4%",
+      "home_avg_pf": 117.1,
+      "home_avg_pa": 112.4,
+      "home_net_ppg": 4.7,
+      "home_rest": "休 1 天",
+      "home_rest_adj": 0.0,
+      "home_rating": 71.8,
+      "home_injuries": "Luka Doncic(G) [Out]：Quadriceps",
+      "rating_diff": 24.2,
+      "favored_id": "13",
+      "favored_team": "Los Angeles Lakers",
+      "confidence": "大幅優勢",
+      "key_comparison": "整體戰績Los Angeles Lakers佔優(76.7% vs 63.3%)；近況Los Angeles Lakers更佳(近10場 7-3 vs 3-7)；淨勝分Los Angeles Lakers明顯領先(+4.7 vs -2.1)；含主場保底 +2.0",
+      "analysis_result": "看好主隊【Los Angeles Lakers】（大幅優勢，評分差 +24.2）",
+      "related_news": [
+        {
+          "title": "How sustainable is Lakers' early-season success?",
+          "link": "https://www.espn.com/video/clip/_/id/50878316/how-sustainable-lakers-early-season-success"
+        },
+        {
+          "title": "Lakers' Luka Doncic out with quad injury for Christmas Day clash with Sixers",
+          "link": "https://www.espn.com/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers"
+        },
+        {
+          "title": "Sources: 76ers' Jaylen Brown partners with ANTA to power 741",
+          "link": "https://www.espn.com/nba/story/_/id/50874352/sources-76ers-jaylen-brown-partners-anta-power-741"
+        }
+      ],
+      "status_state": "pre",
+      "status": "12/25 - 5:00 PM EST"
+    },
+    {
+      "game_id": "401909100",
+      "date_tw": "2026-12-26 09:00",
+      "matchup": "Oklahoma City Thunder @ Minnesota Timberwolves",
+      "away_id": "25",
+      "away_team": "Oklahoma City Thunder",
+      "away_record": "16-14",
+      "away_win_pct": "53.3%",
+      "away_last10": "6-4",
+      "away_last10_pct": "60.0%",
+      "away_streak": "W1",
+      "away_road": "8-9",
+      "away_road_pct": "47.1%",
+      "away_avg_pf": 113.2,
+      "away_avg_pa": 110.8,
+      "away_net_ppg": 2.4,
+      "away_rest": "休 1 天",
+      "away_rest_adj": 0.0,
+      "away_rating": 55.4,
+      "away_injuries": "Ajay Mitchell(G) [Out]：Knee；Cason Wallace(G) [Out]：Shoulder - Surgery；Chet Holmgren(C) [Out]：Knee；Jalen Williams(G) [Out]：Leg - Fracture；Jaylin Williams(F) [Out]：Illness；Thomas Sorber(C) [Out]：Knee",
+      "home_id": "16",
+      "home_team": "Minnesota Timberwolves",
+      "home_record": "21-10",
+      "home_win_pct": "67.7%",
+      "home_last10": "6-4",
+      "home_last10_pct": "60.0%",
+      "home_streak": "W1",
+      "home_home": "10-7",
+      "home_home_pct": "58.8%",
+      "home_avg_pf": 115.5,
+      "home_avg_pa": 108.5,
+      "home_net_ppg": 7.1,
+      "home_rest": "休 1 天",
+      "home_rest_adj": 0.0,
+      "home_rating": 66.5,
+      "home_injuries": "Anthony Edwards(G) [Out]：Knee - Surgery；Bones Hyland(G) [Out]：Ankle - Sprain；Donte DiVincenzo(G) [Out]：Achilles - Surgery；Joan Beringer(F) [Out]：Knee - Sprain；Terrence Shannon Jr.(G) [Out]：Wrist - Bruise；Jonathan Kuminga(F) [Day-To-Day]：Foot",
+      "rating_diff": 11.1,
+      "favored_id": "16",
+      "favored_team": "Minnesota Timberwolves",
+      "confidence": "大幅優勢",
+      "key_comparison": "整體戰績Minnesota Timberwolves佔優(67.7% vs 53.3%)；淨勝分Minnesota Timberwolves明顯領先(+7.1 vs +2.4)；含主場保底 +2.0",
+      "analysis_result": "看好主隊【Minnesota Timberwolves】（大幅優勢，評分差 +11.1）",
+      "related_news": [
+        {
+          "title": "Timberwolves' Anthony Edwards starts on-court workouts, targeting January return",
+          "link": "https://www.espn.com/nba/story/_/id/50874652/timberwolves-anthony-edwards-knee-targeting-january-return"
+        },
+        {
+          "title": "Shams: Donte DiVincenzo will make his return on Christmas Day",
+          "link": "https://www.espn.com/video/clip/_/id/50874523/donte-divincenzo-make-return-christmas-day"
+        }
+      ],
+      "status_state": "pre",
+      "status": "12/25 - 8:00 PM EST"
+    },
+    {
+      "game_id": "401909101",
+      "date_tw": "2026-12-26 11:30",
+      "matchup": "Denver Nuggets @ Golden State Warriors",
+      "away_id": "7",
+      "away_team": "Denver Nuggets",
+      "away_record": "16-12",
+      "away_win_pct": "57.1%",
+      "away_last10": "5-5",
+      "away_last10_pct": "50.0%",
+      "away_streak": "W2",
+      "away_road": "10-6",
+      "away_road_pct": "62.5%",
+      "away_avg_pf": 116.1,
+      "away_avg_pa": 114.9,
+      "away_net_ppg": 1.2,
+      "away_rest": "休 1 天",
+      "away_rest_adj": 0.0,
+      "away_rating": 55.6,
+      "away_injuries": "DeMar DeRozan(G) [Out]：Personal；Spencer Jones(F) [Out]：Thumb - Sprain；Trevon Brazile(F) [Out]：Thumb - Sprain",
+      "home_id": "9",
+      "home_team": "Golden State Warriors",
+      "home_record": "15-15",
+      "home_win_pct": "50.0%",
+      "home_last10": "4-6",
+      "home_last10_pct": "40.0%",
+      "home_streak": "L2",
+      "home_home": "10-3",
+      "home_home_pct": "76.9%",
+      "home_avg_pf": 113.2,
+      "home_avg_pa": 113.7,
+      "home_net_ppg": -0.5,
+      "home_rest": "休 1 天",
+      "home_rest_adj": 0.0,
+      "home_rating": 51.9,
+      "home_injuries": "De'Anthony Melton(G) [Out]：Knee - Soreness；Draymond Green(F) [Out]：Abdomen；Jimmy Butler III(F) [Out]：Knee - Surgery；Kristaps Porzingis(C) [Out]：Illness；Moses Moody(G) [Out]：Knee - Surgery；Stephen Curry(G) [Day-To-Day]：Elbow",
+      "rating_diff": -3.7,
+      "favored_id": "7",
+      "favored_team": "Denver Nuggets",
+      "confidence": "小幅優勢",
+      "key_comparison": "整體戰績Denver Nuggets佔優(57.1% vs 50.0%)；含主場保底 +2.0",
+      "analysis_result": "看好客隊【Denver Nuggets】（小幅優勢，評分差 +3.7）",
+      "related_news": [
+        {
+          "title": "Lakers' Luka Doncic out with quad injury for Christmas Day clash with Sixers",
+          "link": "https://www.espn.com/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers"
+        },
+        {
+          "title": "Sources: DeMar DeRozan, Nuggets exploring split amid frustration over his role",
+          "link": "https://www.espn.com/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role"
+        },
+        {
+          "title": "Stephen Curry plays through elbow injury as Warriors lose to Clippers",
+          "link": "https://www.espn.com/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose"
+        }
+      ],
+      "status_state": "pre",
+      "status": "12/25 - 10:30 PM EST"
+    }
+  ],
   "teams": [
     {
       "id": "2",
@@ -55,7 +334,7 @@
       "avg_pf": 113.6,
       "avg_pa": 104.5,
       "net_ppg": 9.1,
-      "updated_at": "2026-12-24 21:50:15"
+      "updated_at": "2026-12-25 22:37:38"
     },
     {
       "id": "24",
@@ -82,7 +361,7 @@
       "avg_pf": 115.6,
       "avg_pa": 105.7,
       "net_ppg": 9.9,
-      "updated_at": "2026-12-24 21:50:15"
+      "updated_at": "2026-12-25 22:37:38"
     },
     {
       "id": "13",
@@ -109,7 +388,7 @@
       "avg_pf": 117.1,
       "avg_pa": 112.4,
       "net_ppg": 4.7,
-      "updated_at": "2026-12-24 21:50:15"
+      "updated_at": "2026-12-25 22:37:38"
     },
     {
       "id": "10",
@@ -136,7 +415,7 @@
       "avg_pf": 118.2,
       "avg_pa": 109.0,
       "net_ppg": 9.2,
-      "updated_at": "2026-12-24 21:50:15"
+      "updated_at": "2026-12-25 22:37:38"
     },
     {
       "id": "14",
@@ -163,7 +442,7 @@
       "avg_pf": 118.5,
       "avg_pa": 116.8,
       "net_ppg": 1.7,
-      "updated_at": "2026-12-24 21:50:15"
+      "updated_at": "2026-12-25 22:37:38"
     },
     {
       "id": "11",
@@ -190,7 +469,7 @@
       "avg_pf": 113.8,
       "avg_pa": 112.7,
       "net_ppg": 1.1,
-      "updated_at": "2026-12-24 21:50:15"
+      "updated_at": "2026-12-25 22:37:38"
     },
     {
       "id": "16",
@@ -217,7 +496,7 @@
       "avg_pf": 115.5,
       "avg_pa": 108.5,
       "net_ppg": 7.1,
-      "updated_at": "2026-12-24 21:50:15"
+      "updated_at": "2026-12-25 22:37:38"
     },
     {
       "id": "29",
@@ -244,7 +523,7 @@
       "avg_pf": 115.5,
       "avg_pa": 108.8,
       "net_ppg": 6.8,
-      "updated_at": "2026-12-24 21:50:15"
+      "updated_at": "2026-12-25 22:37:38"
     },
     {
       "id": "6",
@@ -271,7 +550,7 @@
       "avg_pf": 114.3,
       "avg_pa": 111.9,
       "net_ppg": 2.5,
-      "updated_at": "2026-12-24 21:50:15"
+      "updated_at": "2026-12-25 22:37:38"
     },
     {
       "id": "25",
@@ -298,7 +577,7 @@
       "avg_pf": 113.2,
       "avg_pa": 110.8,
       "net_ppg": 2.4,
-      "updated_at": "2026-12-24 21:50:15"
+      "updated_at": "2026-12-25 22:37:38"
     },
     {
       "id": "19",
@@ -325,7 +604,7 @@
       "avg_pf": 109.6,
       "avg_pa": 109.2,
       "net_ppg": 0.3,
-      "updated_at": "2026-12-24 21:50:15"
+      "updated_at": "2026-12-25 22:37:38"
     },
     {
       "id": "21",
@@ -352,7 +631,7 @@
       "avg_pf": 112.0,
       "avg_pa": 113.6,
       "net_ppg": -1.6,
-      "updated_at": "2026-12-24 21:50:15"
+      "updated_at": "2026-12-25 22:37:38"
     },
     {
       "id": "30",
@@ -379,7 +658,7 @@
       "avg_pf": 104.8,
       "avg_pa": 108.7,
       "net_ppg": -3.9,
-      "updated_at": "2026-12-24 21:50:15"
+      "updated_at": "2026-12-25 22:37:38"
     },
     {
       "id": "17",
@@ -406,7 +685,7 @@
       "avg_pf": 109.8,
       "avg_pa": 114.2,
       "net_ppg": -4.3,
-      "updated_at": "2026-12-24 21:50:15"
+      "updated_at": "2026-12-25 22:37:38"
     },
     {
       "id": "1",
@@ -433,7 +712,7 @@
       "avg_pf": 114.2,
       "avg_pa": 111.4,
       "net_ppg": 2.8,
-      "updated_at": "2026-12-24 21:50:15"
+      "updated_at": "2026-12-25 22:37:38"
     },
     {
       "id": "7",
@@ -460,7 +739,7 @@
       "avg_pf": 116.1,
       "avg_pa": 114.9,
       "net_ppg": 1.2,
-      "updated_at": "2026-12-24 21:50:15"
+      "updated_at": "2026-12-25 22:37:38"
     },
     {
       "id": "5",
@@ -487,7 +766,7 @@
       "avg_pf": 115.3,
       "avg_pa": 116.8,
       "net_ppg": -1.5,
-      "updated_at": "2026-12-24 21:50:15"
+      "updated_at": "2026-12-25 22:37:38"
     },
     {
       "id": "4",
@@ -514,7 +793,7 @@
       "avg_pf": 115.9,
       "avg_pa": 118.9,
       "net_ppg": -3.0,
-      "updated_at": "2026-12-24 21:50:15"
+      "updated_at": "2026-12-25 22:37:38"
     },
     {
       "id": "8",
@@ -541,7 +820,7 @@
       "avg_pf": 111.3,
       "avg_pa": 108.3,
       "net_ppg": 2.9,
-      "updated_at": "2026-12-24 21:50:15"
+      "updated_at": "2026-12-25 22:37:38"
     },
     {
       "id": "9",
@@ -568,7 +847,7 @@
       "avg_pf": 113.2,
       "avg_pa": 113.7,
       "net_ppg": -0.5,
-      "updated_at": "2026-12-24 21:50:15"
+      "updated_at": "2026-12-25 22:37:38"
     },
     {
       "id": "28",
@@ -595,7 +874,7 @@
       "avg_pf": 111.3,
       "avg_pa": 112.4,
       "net_ppg": -1.1,
-      "updated_at": "2026-12-24 21:50:15"
+      "updated_at": "2026-12-25 22:37:38"
     },
     {
       "id": "27",
@@ -622,7 +901,7 @@
       "avg_pf": 108.9,
       "avg_pa": 115.1,
       "net_ppg": -6.2,
-      "updated_at": "2026-12-24 21:50:15"
+      "updated_at": "2026-12-25 22:37:38"
     },
     {
       "id": "26",
@@ -649,7 +928,7 @@
       "avg_pf": 111.4,
       "avg_pa": 117.3,
       "net_ppg": -6.0,
-      "updated_at": "2026-12-24 21:50:15"
+      "updated_at": "2026-12-25 22:37:38"
     },
     {
       "id": "20",
@@ -676,7 +955,7 @@
       "avg_pf": 110.3,
       "avg_pa": 112.4,
       "net_ppg": -2.1,
-      "updated_at": "2026-12-24 21:50:15"
+      "updated_at": "2026-12-25 22:37:38"
     },
     {
       "id": "22",
@@ -703,7 +982,7 @@
       "avg_pf": 112.9,
       "avg_pa": 110.4,
       "net_ppg": 2.5,
-      "updated_at": "2026-12-24 21:50:15"
+      "updated_at": "2026-12-25 22:37:38"
     },
     {
       "id": "18",
@@ -730,7 +1009,7 @@
       "avg_pf": 109.2,
       "avg_pa": 107.3,
       "net_ppg": 1.9,
-      "updated_at": "2026-12-24 21:50:15"
+      "updated_at": "2026-12-25 22:37:38"
     },
     {
       "id": "12",
@@ -757,7 +1036,7 @@
       "avg_pf": 108.3,
       "avg_pa": 115.8,
       "net_ppg": -7.5,
-      "updated_at": "2026-12-24 21:50:15"
+      "updated_at": "2026-12-25 22:37:38"
     },
     {
       "id": "23",
@@ -784,7 +1063,7 @@
       "avg_pf": 106.8,
       "avg_pa": 118.7,
       "net_ppg": -11.9,
-      "updated_at": "2026-12-24 21:50:15"
+      "updated_at": "2026-12-25 22:37:38"
     },
     {
       "id": "3",
@@ -811,7 +1090,7 @@
       "avg_pf": 112.3,
       "avg_pa": 118.6,
       "net_ppg": -6.3,
-      "updated_at": "2026-12-24 21:50:15"
+      "updated_at": "2026-12-25 22:37:38"
     },
     {
       "id": "15",
@@ -838,10 +1117,217 @@
       "avg_pf": 109.2,
       "avg_pa": 119.9,
       "net_ppg": -10.7,
-      "updated_at": "2026-12-24 21:50:15"
+      "updated_at": "2026-12-25 22:37:38"
     }
   ],
   "latest_news": [
+    {
+      "title": "How sustainable is Lakers' early-season success?",
+      "link": "https://www.espn.com/video/clip/_/id/50878316/how-sustainable-lakers-early-season-success",
+      "published": "2026-12-25T14:23:27Z",
+      "description": "How sustainable is Lakers' early-season success?",
+      "team_ids": [
+        "13"
+      ]
+    },
+    {
+      "title": "Why did KAT's Knicks extension come together now?",
+      "link": "https://www.espn.com/video/clip/_/id/50878224/why-did-kat-knicks-extension-come-together-now",
+      "published": "2026-12-25T13:56:03Z",
+      "description": "Why did KAT's Knicks extension come together now?",
+      "team_ids": [
+        "18"
+      ]
+    },
+    {
+      "title": "NBA awards watch: The latest on the MVP, Rookie of the Year and other races",
+      "link": "https://www.espn.com/espn/betting/story/_/id/50868971/nba-awards-watch-mvp-rookie-year-2026-2027",
+      "published": "2026-12-25T12:40:28Z",
+      "description": "Andre Snellings looks at the updated odds and explains which bets to make and which to avoid.",
+      "team_ids": []
+    },
+    {
+      "title": "New Orleans faces Brooklyn, seeks to end 6-game slide",
+      "link": "http://www.espn.com/nba/preview?gameId=401910190",
+      "published": "2026-12-25T07:03:39Z",
+      "description": "New Orleans Pelicans (8-24, 13th in the Western Conference) vs. Brooklyn Nets (11-19, 13th in the Eastern Conference)",
+      "team_ids": [
+        "17",
+        "3"
+      ]
+    },
+    {
+      "title": "Dallas faces Phoenix, looks for 4th straight win",
+      "link": "http://www.espn.com/nba/preview?gameId=401910193",
+      "published": "2026-12-25T07:03:38Z",
+      "description": "Phoenix Suns (15-15, 11th in the Western Conference) vs. Dallas Mavericks (18-11, sixth in the Western Conference)",
+      "team_ids": [
+        "6",
+        "21"
+      ]
+    },
+    {
+      "title": "Thompson, Pistons to visit Giddey, Bulls",
+      "link": "http://www.espn.com/nba/preview?gameId=401910192",
+      "published": "2026-12-25T07:03:37Z",
+      "description": "Detroit Pistons (17-13, fifth in the Eastern Conference) vs. Chicago Bulls (13-17, ninth in the Eastern Conference)",
+      "team_ids": [
+        "4",
+        "8"
+      ]
+    },
+    {
+      "title": "Toronto faces Orlando, looks to end road slide",
+      "link": "http://www.espn.com/nba/preview?gameId=401910191",
+      "published": "2026-12-25T07:03:36Z",
+      "description": "Toronto Raptors (12-18, 11th in the Eastern Conference) vs. Orlando Magic (15-14, sixth in the Eastern Conference)",
+      "team_ids": [
+        "19",
+        "28"
+      ]
+    },
+    {
+      "title": "Daniels, Hawks host the Hornets",
+      "link": "http://www.espn.com/nba/preview?gameId=401910188",
+      "published": "2026-12-25T07:03:34Z",
+      "description": "Charlotte Hornets (11-18, 12th in the Eastern Conference) vs. Atlanta Hawks (18-11, fourth in the Eastern Conference)",
+      "team_ids": [
+        "1",
+        "30"
+      ]
+    },
+    {
+      "title": "Coward and the Grizzlies visit conference foe Los Angeles",
+      "link": "http://www.espn.com/nba/preview?gameId=401910194",
+      "published": "2026-12-25T07:03:33Z",
+      "description": "Memphis Grizzlies (21-11, fifth in the Western Conference) vs. Los Angeles Clippers (6-23, 14th in the Western Conference)",
+      "team_ids": [
+        "12",
+        "29"
+      ]
+    },
+    {
+      "title": "Washington plays Portland in non-conference matchup",
+      "link": "http://www.espn.com/nba/preview?gameId=401910187",
+      "published": "2026-12-25T07:03:32Z",
+      "description": "Portland Trail Blazers (17-13, eighth in the Western Conference) vs. Washington Wizards (11-20, 14th in the Eastern Conference)",
+      "team_ids": [
+        "27",
+        "22"
+      ]
+    },
+    {
+      "title": "Jazz host the Pacers in non-conference play",
+      "link": "http://www.espn.com/nba/preview?gameId=401910189",
+      "published": "2026-12-25T07:02:46Z",
+      "description": "Indiana Pacers (13-17, 10th in the Eastern Conference) vs. Utah Jazz (8-23, 12th in the Western Conference)",
+      "team_ids": [
+        "26",
+        "11"
+      ]
+    },
+    {
+      "title": "Lakers' Luka Doncic out with quad injury for Christmas Day clash with Sixers",
+      "link": "https://www.espn.com/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers",
+      "published": "2026-12-25T05:29:51Z",
+      "description": "Lakers star Luka Doncic, who suffered a right quad contusion in Wednesday's loss to Denver, will sit out on Christmas Day against the Sixers.",
+      "team_ids": [
+        "13"
+      ]
+    },
+    {
+      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+      "link": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+      "published": "2026-12-25T00:41:20Z",
+      "description": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
+      "team_ids": []
+    },
+    {
+      "title": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
+      "link": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension",
+      "published": "2026-12-25T13:56:34Z",
+      "description": "The reigning NBA champion Knicks and Karl-Anthony Towns agreed on a four-year, $220 million extension, securing one of the team's cornerstones through the 2030-31 season.",
+      "team_ids": [
+        "18"
+      ]
+    },
+    {
+      "title": "Sources: DeMar DeRozan, Nuggets exploring split amid frustration over his role",
+      "link": "https://www.espn.com/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role",
+      "published": "2026-12-25T01:56:03Z",
+      "description": "Frustrated by his diminishing role, DeMar DeRozan isn't expected to rejoin the Nuggets in the near future while either a trade or release is explored, sources told ESPN.",
+      "team_ids": [
+        "7"
+      ]
+    },
+    {
+      "title": "Shams: Anthony Edwards aiming to return by mid-to-late January",
+      "link": "https://www.espn.com/video/clip/_/id/50874758/anthony-edwards-aiming-return-mid-late-january",
+      "published": "2026-12-24T20:38:58Z",
+      "description": "Shams: Anthony Edwards aiming to return by mid-to-late January",
+      "team_ids": []
+    },
+    {
+      "title": "Timberwolves' Anthony Edwards starts on-court workouts, targeting January return",
+      "link": "https://www.espn.com/nba/story/_/id/50874652/timberwolves-anthony-edwards-knee-targeting-january-return",
+      "published": "2026-12-24T20:21:45Z",
+      "description": "Timberwolves star guard Anthony Edwards has begun on-court workouts and is targeting a mid-to-late January return, according to ESPN's Shams Charania.",
+      "team_ids": [
+        "16"
+      ]
+    },
+    {
+      "title": "Shams: Donte DiVincenzo will make his return on Christmas Day",
+      "link": "https://www.espn.com/video/clip/_/id/50874523/donte-divincenzo-make-return-christmas-day",
+      "published": "2026-12-24T19:11:25Z",
+      "description": "Shams: Donte DiVincenzo will make his return on Christmas Day",
+      "team_ids": [
+        "16"
+      ]
+    },
+    {
+      "title": "Sources: 76ers' Jaylen Brown partners with ANTA to power 741",
+      "link": "https://www.espn.com/nba/story/_/id/50874352/sources-76ers-jaylen-brown-partners-anta-power-741",
+      "published": "2026-12-24T18:00:01Z",
+      "description": "Sixers star Jaylen Brown partnered with Chinese company ANTA to power his independently owned brand, 741 Performance, globally, sources told ESPN.",
+      "team_ids": [
+        "20"
+      ]
+    },
+    {
+      "title": "David Dennis Jr.: 'Joel Embiid looks like a shell of himself'",
+      "link": "https://www.espn.com/video/clip/_/id/50874247/joel-embiid-looks-shell-himself",
+      "published": "2026-12-24T18:24:27Z",
+      "description": "David Dennis Jr.: 'Joel Embiid looks like a shell of himself'",
+      "team_ids": [
+        "20"
+      ]
+    },
+    {
+      "title": "Monica McNutt: Kevin Durant 'deserved a lot better' from Nike",
+      "link": "https://www.espn.com/video/clip/_/id/50874003/kevin-durant-deserved-lot-better-nike",
+      "published": "2026-12-24T16:37:00Z",
+      "description": "Monica McNutt: Kevin Durant 'deserved a lot better' from Nike",
+      "team_ids": [
+        "10"
+      ]
+    },
+    {
+      "title": "Vincent Goodwill: 'The vibes have been bad' for Knicks",
+      "link": "https://www.espn.com/video/clip/_/id/50873371/vibes-bad-knicks",
+      "published": "2026-12-24T16:25:41Z",
+      "description": "Vincent Goodwill: 'The vibes have been bad' for Knicks",
+      "team_ids": [
+        "18"
+      ]
+    },
+    {
+      "title": "Kevin Durant: 'My heart is with Nike at all times'",
+      "link": "https://www.espn.com/video/clip/_/id/50872922/my-heart-nike-all-s",
+      "published": "2026-12-24T14:25:47Z",
+      "description": "Kevin Durant: 'My heart is with Nike at all times'",
+      "team_ids": []
+    },
     {
       "title": "NBA on Christmas Day: 2026 schedule, where to watch",
       "link": "https://www.espn.com/nba/story/_/id/50869310/nba-christmas-day-2026-schedule-where-watch",
@@ -857,233 +1343,6 @@
       "team_ids": [
         "9",
         "12"
-      ]
-    },
-    {
-      "title": "NBA on Christmas day: Key storylines, bold predictions, fantasy stats and more",
-      "link": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
-      "published": "2026-12-24T11:52:11Z",
-      "description": "Here's everything you need to know about the five key NBA matchups on Christmas day, starting with Spurs-Knicks and ending with Nuggets-Warriors.",
-      "team_ids": [
-        "24",
-        "18",
-        "14",
-        "2",
-        "20",
-        "25",
-        "16",
-        "7",
-        "9"
-      ]
-    },
-    {
-      "title": "Donte DiVincenzo and one of the fastest Achilles recoveries in NBA history",
-      "link": "https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba",
-      "published": "2026-12-24T13:44:45Z",
-      "description": "Wolves guard Donte DiVincenzo is set to return only eight months after crumbling to the court because of a torn Achilles. This is the story of how he fast-tracked his recovery -- and just in time.",
-      "team_ids": [
-        "16"
-      ]
-    },
-    {
-      "title": "Sources: Timberwolves' Donte DiVincenzo to return on Christmas from torn Achilles",
-      "link": "https://www.espn.com/nba/story/_/id/50872471/wolves-divincenzo-make-season-debut-christmas",
-      "published": "2026-12-24T13:43:52Z",
-      "description": "Donte DiVincenzo will return to the Timberwolves' lineup against the Thunder on Christmas Day, eight months after suffering a torn Achilles, sources told ESPN.",
-      "team_ids": [
-        "16"
-      ]
-    },
-    {
-      "title": "Josh Hart calls for Knicks to reflect as New York falls to .500",
-      "link": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500",
-      "published": "2026-12-24T08:08:43Z",
-      "description": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day.",
-      "team_ids": [
-        "18"
-      ]
-    },
-    {
-      "title": "Timberwolves host the Thunder for Christmas day matchup",
-      "link": "http://www.espn.com/nba/preview?gameId=401909100",
-      "published": "2026-12-24T07:03:34Z",
-      "description": "Oklahoma City Thunder (16-14, ninth in the Western Conference) vs. Minnesota Timberwolves (21-10, fourth in the Western Conference)",
-      "team_ids": [
-        "16",
-        "25"
-      ]
-    },
-    {
-      "title": "Lakers host the 76ers for Christmas day matchup",
-      "link": "http://www.espn.com/nba/preview?gameId=401909099",
-      "published": "2026-12-24T07:03:33Z",
-      "description": "Philadelphia 76ers (19-11, third in the Eastern Conference) vs. Los Angeles Lakers (23-7, second in the Western Conference)",
-      "team_ids": [
-        "13",
-        "20"
-      ]
-    },
-    {
-      "title": "Knicks host the Spurs in Christmas day action",
-      "link": "http://www.espn.com/nba/preview?gameId=401909097",
-      "published": "2026-12-24T07:03:32Z",
-      "description": "San Antonio Spurs (26-6, first in the Western Conference) vs. New York Knicks (15-15, seventh in the Eastern Conference)",
-      "team_ids": [
-        "18",
-        "24"
-      ]
-    },
-    {
-      "title": "Boston hosts Miami in Christmas day action",
-      "link": "http://www.espn.com/nba/preview?gameId=401909098",
-      "published": "2026-12-24T07:02:45Z",
-      "description": "Miami Heat (20-10, second in the Eastern Conference) vs. Boston Celtics (22-8, first in the Eastern Conference)",
-      "team_ids": [
-        "2",
-        "14"
-      ]
-    },
-    {
-      "title": "Warriors host the Nuggets in Christmas day action",
-      "link": "http://www.espn.com/nba/preview?gameId=401909101",
-      "published": "2026-12-24T07:02:44Z",
-      "description": "Denver Nuggets (16-12, seventh in the Western Conference) vs. Golden State Warriors (15-14, 10th in the Western Conference)",
-      "team_ids": [
-        "9",
-        "7"
-      ]
-    },
-    {
-      "title": "Tyrese Maxey puzzled as 76ers blown out again by Rockets",
-      "link": "https://www.espn.com/nba/story/_/id/50871531/tyrese-maxey-puzzled-76ers-blown-again-rockets",
-      "published": "2026-12-24T13:32:09Z",
-      "description": "The Sixers have lost six of their past seven games, and the most surprising part for Tyrese Maxey has been the way in which they are losing.",
-      "team_ids": [
-        "20"
-      ]
-    },
-    {
-      "title": "Golden State Warriors vs. LA Clippers: Game Highlights",
-      "link": "https://www.espn.com/video/clip/_/id/50871498/game-highlights",
-      "published": "2026-12-24T06:23:58Z",
-      "description": "Golden State Warriors vs. LA Clippers: Game Highlights",
-      "team_ids": [
-        "9",
-        "12"
-      ]
-    },
-    {
-      "title": "Lawsuit asks judge to rule Charter has 'no obligation or liability' under Lakers' TV deal",
-      "link": "https://www.espn.com/nba/story/_/id/50871492/lakers-sued-charter-spectrum-sportsnet-2-others-tv-rights",
-      "published": "2026-12-24T08:20:31Z",
-      "description": "Charter Communications, Spectrum SportsNet and two affiliated companies sued the Lakers in federal court Wednesday.",
-      "team_ids": [
-        "13"
-      ]
-    },
-    {
-      "title": "Clippers spoil Stephen Curry's milestone night for their 6th victory of the season",
-      "link": "http://www.espn.com/nba/recap?gameId=401910186",
-      "published": "2026-12-24T06:14:32Z",
-      "description": "— Aaron Gordon scored 19 points in his second game for Los Angeles and the Clippers spoiled Stephen Curry's milestone night for their sixth victory of the season, beating the Golden State Warriors 114-109 on Wednesday.",
-      "team_ids": [
-        "12",
-        "9"
-      ]
-    },
-    {
-      "title": "Cooper Flagg's 39 points, career-high 15 assists help Mavericks escape with 117-111 win over Kings",
-      "link": "http://www.espn.com/nba/recap?gameId=401910185",
-      "published": "2026-12-24T06:11:42Z",
-      "description": "— Cooper Flagg put up 39 points, 15 assists and seven rebounds and Caleb Martin had 26 points as the Dallas Mavericks defeated the Sacramento Kings 117-111 on Wednesday.",
-      "team_ids": [
-        "23",
-        "6"
-      ]
-    },
-    {
-      "title": "Dallas Mavericks vs. Sacramento Kings: Game Highlights",
-      "link": "https://www.espn.com/video/clip/_/id/50871433/game-highlights",
-      "published": "2026-12-24T05:55:00Z",
-      "description": "Dallas Mavericks vs. Sacramento Kings: Game Highlights",
-      "team_ids": [
-        "6"
-      ]
-    },
-    {
-      "title": "Denver Nuggets vs. Los Angeles Lakers: Game Highlights",
-      "link": "https://www.espn.com/video/clip/_/id/50871422/game-highlights",
-      "published": "2026-12-24T05:48:56Z",
-      "description": "Denver Nuggets vs. Los Angeles Lakers: Game Highlights",
-      "team_ids": [
-        "13",
-        "7"
-      ]
-    },
-    {
-      "title": "Lakers' Luka Doncic injures right quad against Nuggets",
-      "link": "https://www.espn.com/nba/story/_/id/50871337/lakers-luka-doncic-injures-right-quad-nuggets",
-      "published": "2026-12-24T07:11:23Z",
-      "description": "Lakers star Luka Doncic sustained a right quad contusion against the Nuggets that ended his night prematurely Wednesday, the team said.",
-      "team_ids": [
-        "13"
-      ]
-    },
-    {
-      "title": "Heat say dancer awake and alert after medical emergency during halftime performance",
-      "link": "https://www.espn.com/nba/story/_/id/50871216/heat-dancer-taken-stretcher-suffering-medical-emergency",
-      "published": "2026-12-24T05:17:46Z",
-      "description": "A Miami Heat dancer suffered a medical emergency during Wednesday's halftime performance. She is awake and alert and under evaluation, according to the team.",
-      "team_ids": [
-        "14"
-      ]
-    },
-    {
-      "title": "Indiana Pacers vs. Phoenix Suns: Game Highlights",
-      "link": "https://www.espn.com/video/clip/_/id/50871167/game-highlights",
-      "published": "2026-12-24T04:36:25Z",
-      "description": "Indiana Pacers vs. Phoenix Suns: Game Highlights",
-      "team_ids": [
-        "21",
-        "11"
-      ]
-    },
-    {
-      "title": "Pacers beat Phoenix 111-82 to end the Suns' winning streak at 5 games",
-      "link": "http://www.espn.com/nba/recap?gameId=401910183",
-      "published": "2026-12-24T04:27:33Z",
-      "description": "— Obi Toppin scored 25 points and the Indiana Pacers beat Phoenix 111-82 on Wednesday night to end the Suns' winning streak at five games.",
-      "team_ids": [
-        "21",
-        "11"
-      ]
-    },
-    {
-      "title": "Kevin Durant says his 'heart is with Nike at all times,' days after it terminated his deal",
-      "link": "https://www.espn.com/nba/story/_/id/50871145/kevin-durant-says-heart-nike-all-s-days-terminated-deal",
-      "published": "2026-12-24T13:01:15Z",
-      "description": "Kevin Durant expressed a desire Wednesday to work toward a reconciliation with Nike after it terminated its partnership with him.",
-      "team_ids": [
-        "10"
-      ]
-    },
-    {
-      "title": "Cedric Coward scores 24, Cam Spencer adds 21 as Grizzlies dominate Raptors for 141-104 victory",
-      "link": "http://www.espn.com/nba/recap?gameId=401910180",
-      "published": "2026-12-24T04:35:32Z",
-      "description": "— Cedric Coward scored 24 points, Cam Spencer added 21 points and 11 assists as the Memphis Grizzlies dominated Toronto from start to finish for a 141-104 victory over the Raptors on Wednesday night.",
-      "team_ids": [
-        "29",
-        "28"
-      ]
-    },
-    {
-      "title": "Minnesota Timberwolves vs. Milwaukee Bucks: Game Highlights",
-      "link": "https://www.espn.com/video/clip/_/id/50870909/game-highlights",
-      "published": "2026-12-24T03:50:43Z",
-      "description": "Minnesota Timberwolves vs. Milwaukee Bucks: Game Highlights",
-      "team_ids": [
-        "16"
       ]
     }
   ]
