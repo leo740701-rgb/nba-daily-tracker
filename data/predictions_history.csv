@@ -1,6 +1,14 @@
 ﻿game_id,target_date_us,date_tw,matchup,away_id,away_team,home_id,home_team,away_rating,home_rating,rating_diff,favored_id,favored_team,confidence,model_version,predicted_at_tw,status,away_score,home_score,actual_winner_id,actual_winner,is_correct
-401909101,20261225,2026-12-26 11:30,Denver Nuggets @ Golden State Warriors,7,Denver Nuggets,9,Golden State Warriors,55.6,51.9,-3.7,7,Denver Nuggets,小幅優勢,v2.0,2026-12-25 22:37:38,12/25 - 10:30 PM EST,,,,,
-401909100,20261225,2026-12-26 09:00,Oklahoma City Thunder @ Minnesota Timberwolves,25,Oklahoma City Thunder,16,Minnesota Timberwolves,55.4,66.5,11.1,16,Minnesota Timberwolves,大幅優勢,v2.0,2026-12-25 22:37:38,12/25 - 8:00 PM EST,,,,,
-401909099,20261225,2026-12-26 06:00,Philadelphia 76ers @ Los Angeles Lakers,20,Philadelphia 76ers,13,Los Angeles Lakers,47.6,71.8,24.2,13,Los Angeles Lakers,大幅優勢,v2.0,2026-12-25 22:37:38,12/25 - 5:00 PM EST,,,,,
-401909098,20261225,2026-12-26 03:30,Miami Heat @ Boston Celtics,14,Miami Heat,2,Boston Celtics,62.2,87.0,24.8,2,Boston Celtics,大幅優勢,v2.0,2026-12-25 22:37:38,12/25 - 2:30 PM EST,,,,,
-401909097,20261225,2026-12-26 01:00,San Antonio Spurs @ New York Knicks,24,San Antonio Spurs,18,New York Knicks,84.4,46.0,-38.4,24,San Antonio Spurs,大幅優勢,v2.0,2026-12-25 22:37:38,12/25 - 12:00 PM EST,,,,,
+401910194,20261226,2026-12-27 11:30,Memphis Grizzlies @ LA Clippers,29,Memphis Grizzlies,12,LA Clippers,67.2,27.8,-39.4,29,Memphis Grizzlies,大幅優勢,v2.0,2026-12-26 22:01:50,12/26 - 10:30 PM EST,,,,,
+401910193,20261226,2026-12-27 09:00,Phoenix Suns @ Dallas Mavericks,21,Phoenix Suns,6,Dallas Mavericks,52.7,63.9,11.2,6,Dallas Mavericks,大幅優勢,v2.0,2026-12-26 22:01:50,12/26 - 8:00 PM EST,,,,,
+401910192,20261226,2026-12-27 09:00,Detroit Pistons @ Chicago Bulls,8,Detroit Pistons,4,Chicago Bulls,52.3,47.0,-5.3,8,Detroit Pistons,小幅優勢,v2.0,2026-12-26 22:01:50,12/26 - 8:00 PM EST,,,,,
+401910191,20261226,2026-12-27 08:00,Toronto Raptors @ Orlando Magic,28,Toronto Raptors,19,Orlando Magic,40.0,51.5,11.5,19,Orlando Magic,大幅優勢,v2.0,2026-12-26 22:01:50,12/26 - 7:00 PM EST,,,,,
+401910190,20261226,2026-12-27 07:00,New Orleans Pelicans @ Brooklyn Nets,3,New Orleans Pelicans,17,Brooklyn Nets,21.7,44.4,22.7,17,Brooklyn Nets,大幅優勢,v2.0,2026-12-26 22:01:50,12/26 - 6:00 PM EST,,,,,
+401910189,20261226,2026-12-27 06:00,Indiana Pacers @ Utah Jazz,11,Indiana Pacers,26,Utah Jazz,54.1,33.9,-20.2,11,Indiana Pacers,大幅優勢,v2.0,2026-12-26 22:01:50,12/26 - 5:00 PM EST,,,,,
+401910188,20261226,2026-12-27 04:30,Charlotte Hornets @ Atlanta Hawks,30,Charlotte Hornets,1,Atlanta Hawks,44.0,58.9,14.9,1,Atlanta Hawks,大幅優勢,v2.0,2026-12-26 22:01:50,12/26 - 3:30 PM EST,,,,,
+401910187,20261226,2026-12-27 02:00,Portland Trail Blazers @ Washington Wizards,22,Portland Trail Blazers,27,Washington Wizards,48.1,38.9,-9.2,22,Portland Trail Blazers,大幅優勢,v2.0,2026-12-26 22:01:50,12/26 - 1:00 PM EST,,,,,
+401909101,20261225,2026-12-26 11:30,Denver Nuggets @ Golden State Warriors,7,Denver Nuggets,9,Golden State Warriors,55.6,51.9,-3.7,7,Denver Nuggets,小幅優勢,v2.0,2026-12-25 22:37:38,Final,116,108,7,Denver Nuggets,1
+401909100,20261225,2026-12-26 09:00,Oklahoma City Thunder @ Minnesota Timberwolves,25,Oklahoma City Thunder,16,Minnesota Timberwolves,55.4,66.5,11.1,16,Minnesota Timberwolves,大幅優勢,v2.0,2026-12-25 22:37:38,Final,114,107,25,Oklahoma City Thunder,0
+401909099,20261225,2026-12-26 06:00,Philadelphia 76ers @ Los Angeles Lakers,20,Philadelphia 76ers,13,Los Angeles Lakers,47.6,71.8,24.2,13,Los Angeles Lakers,大幅優勢,v2.0,2026-12-25 22:37:38,Final,126,104,20,Philadelphia 76ers,0
+401909098,20261225,2026-12-26 03:30,Miami Heat @ Boston Celtics,14,Miami Heat,2,Boston Celtics,62.2,87.0,24.8,2,Boston Celtics,大幅優勢,v2.0,2026-12-25 22:37:38,Final,85,131,2,Boston Celtics,1
+401909097,20261225,2026-12-26 01:00,San Antonio Spurs @ New York Knicks,24,San Antonio Spurs,18,New York Knicks,84.4,46.0,-38.4,24,San Antonio Spurs,大幅優勢,v2.0,2026-12-25 22:37:38,Final,93,91,24,San Antonio Spurs,1
