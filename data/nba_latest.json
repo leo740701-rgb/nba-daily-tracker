@@ -1,23 +1,23 @@
 {
-  "updated_at_tw": "2026-12-29 01:36:50",
-  "target_date_us": "20261228",
+  "updated_at_tw": "2026-12-29 23:41:48",
+  "target_date_us": "20261229",
   "model_version": "v2.0",
   "team_count": 30,
-  "games_count": 4,
+  "games_count": 9,
   "backtest_summary": {
-    "total_graded": 25,
-    "correct": 18,
-    "accuracy_pct": 72.0,
+    "total_graded": 29,
+    "correct": 21,
+    "accuracy_pct": 72.4,
     "by_confidence": {
       "大幅優勢": {
-        "total": 19,
-        "correct": 12,
-        "accuracy_pct": 63.2
+        "total": 22,
+        "correct": 15,
+        "accuracy_pct": 68.2
       },
       "小幅優勢": {
-        "total": 4,
+        "total": 5,
         "correct": 4,
-        "accuracy_pct": 100.0
+        "accuracy_pct": 80.0
       },
       "五五波": {
         "total": 2,
@@ -27,512 +27,578 @@
     },
     "yesterday_results": [
       {
-        "game_id": "401910195",
-        "target_date_us": "20261227",
-        "date_tw": "2026-12-28 04:30",
-        "matchup": "Oklahoma City Thunder @ Houston Rockets",
-        "away_id": "25",
-        "away_team": "Oklahoma City Thunder",
-        "home_id": "10",
-        "home_team": "Houston Rockets",
-        "away_rating": "56.8",
-        "home_rating": "76.8",
-        "rating_diff": "20.0",
-        "favored_id": "10",
-        "favored_team": "Houston Rockets",
+        "game_id": "401910207",
+        "target_date_us": "20261228",
+        "date_tw": "2026-12-29 08:30",
+        "matchup": "New Orleans Pelicans @ Toronto Raptors",
+        "away_id": "3",
+        "away_team": "New Orleans Pelicans",
+        "home_id": "28",
+        "home_team": "Toronto Raptors",
+        "away_rating": "21.2",
+        "home_rating": "43.0",
+        "rating_diff": "21.8",
+        "favored_id": "28",
+        "favored_team": "Toronto Raptors",
         "confidence": "大幅優勢",
         "model_version": "v2.0",
-        "predicted_at_tw": "2026-12-27 22:20:33",
+        "predicted_at_tw": "2026-12-29 01:36:50",
         "status": "Final",
-        "away_score": "119",
-        "home_score": "102",
-        "actual_winner_id": "25",
-        "actual_winner": "Oklahoma City Thunder",
-        "is_correct": "0"
-      },
-      {
-        "game_id": "401910200",
-        "target_date_us": "20261227",
-        "date_tw": "2026-12-28 07:00",
-        "matchup": "Utah Jazz @ Sacramento Kings",
-        "away_id": "26",
-        "away_team": "Utah Jazz",
-        "home_id": "23",
-        "home_team": "Sacramento Kings",
-        "away_rating": "25.6",
-        "home_rating": "17.9",
-        "rating_diff": "-7.7",
-        "favored_id": "26",
-        "favored_team": "Utah Jazz",
-        "confidence": "小幅優勢",
-        "model_version": "v2.0",
-        "predicted_at_tw": "2026-12-27 22:20:33",
-        "status": "Final",
-        "away_score": "122",
-        "home_score": "117",
-        "actual_winner_id": "26",
-        "actual_winner": "Utah Jazz",
+        "away_score": "95",
+        "home_score": "108",
+        "actual_winner_id": "28",
+        "actual_winner": "Toronto Raptors",
         "is_correct": "1"
       },
       {
-        "game_id": "401910199",
-        "target_date_us": "20261227",
-        "date_tw": "2026-12-28 07:00",
-        "matchup": "Milwaukee Bucks @ Orlando Magic",
-        "away_id": "15",
-        "away_team": "Milwaukee Bucks",
-        "home_id": "19",
-        "home_team": "Orlando Magic",
-        "away_rating": "12.5",
-        "home_rating": "50.9",
-        "rating_diff": "38.4",
-        "favored_id": "19",
-        "favored_team": "Orlando Magic",
+        "game_id": "401910208",
+        "target_date_us": "20261228",
+        "date_tw": "2026-12-29 09:00",
+        "matchup": "Cleveland Cavaliers @ Boston Celtics",
+        "away_id": "5",
+        "away_team": "Cleveland Cavaliers",
+        "home_id": "2",
+        "home_team": "Boston Celtics",
+        "away_rating": "44.0",
+        "home_rating": "88.2",
+        "rating_diff": "44.2",
+        "favored_id": "2",
+        "favored_team": "Boston Celtics",
         "confidence": "大幅優勢",
         "model_version": "v2.0",
-        "predicted_at_tw": "2026-12-27 22:20:33",
+        "predicted_at_tw": "2026-12-29 01:36:50",
         "status": "Final",
-        "away_score": "92",
-        "home_score": "113",
-        "actual_winner_id": "19",
-        "actual_winner": "Orlando Magic",
+        "away_score": "120",
+        "home_score": "134",
+        "actual_winner_id": "2",
+        "actual_winner": "Boston Celtics",
         "is_correct": "1"
       },
       {
-        "game_id": "401910198",
-        "target_date_us": "20261227",
-        "date_tw": "2026-12-28 07:00",
-        "matchup": "Brooklyn Nets @ New York Knicks",
-        "away_id": "17",
-        "away_team": "Brooklyn Nets",
-        "home_id": "18",
-        "home_team": "New York Knicks",
-        "away_rating": "42.9",
-        "home_rating": "44.5",
-        "rating_diff": "1.6",
-        "favored_id": "18",
-        "favored_team": "New York Knicks",
-        "confidence": "五五波",
+        "game_id": "401910209",
+        "target_date_us": "20261228",
+        "date_tw": "2026-12-29 10:00",
+        "matchup": "Golden State Warriors @ Phoenix Suns",
+        "away_id": "9",
+        "away_team": "Golden State Warriors",
+        "home_id": "21",
+        "home_team": "Phoenix Suns",
+        "away_rating": "39.9",
+        "home_rating": "48.7",
+        "rating_diff": "8.8",
+        "favored_id": "21",
+        "favored_team": "Phoenix Suns",
+        "confidence": "大幅優勢",
         "model_version": "v2.0",
-        "predicted_at_tw": "2026-12-27 22:20:33",
+        "predicted_at_tw": "2026-12-29 01:36:50",
         "status": "Final",
-        "away_score": "106",
-        "home_score": "115",
-        "actual_winner_id": "18",
-        "actual_winner": "New York Knicks",
+        "away_score": "107",
+        "home_score": "110",
+        "actual_winner_id": "21",
+        "actual_winner": "Phoenix Suns",
         "is_correct": "1"
       },
       {
-        "game_id": "401910197",
-        "target_date_us": "20261227",
-        "date_tw": "2026-12-28 07:00",
-        "matchup": "Charlotte Hornets @ Miami Heat",
-        "away_id": "30",
-        "away_team": "Charlotte Hornets",
-        "home_id": "14",
-        "home_team": "Miami Heat",
-        "away_rating": "45.1",
-        "home_rating": "62.6",
-        "rating_diff": "17.5",
-        "favored_id": "14",
-        "favored_team": "Miami Heat",
-        "confidence": "大幅優勢",
-        "model_version": "v2.0",
-        "predicted_at_tw": "2026-12-27 22:20:33",
-        "status": "Final",
-        "away_score": "129",
-        "home_score": "123",
-        "actual_winner_id": "30",
-        "actual_winner": "Charlotte Hornets",
-        "is_correct": "0"
-      },
-      {
-        "game_id": "401910196",
-        "target_date_us": "20261227",
-        "date_tw": "2026-12-28 07:00",
-        "matchup": "Washington Wizards @ Cleveland Cavaliers",
-        "away_id": "27",
-        "away_team": "Washington Wizards",
-        "home_id": "5",
-        "home_team": "Cleveland Cavaliers",
-        "away_rating": "36.3",
-        "home_rating": "51.3",
-        "rating_diff": "15.0",
-        "favored_id": "5",
-        "favored_team": "Cleveland Cavaliers",
-        "confidence": "大幅優勢",
-        "model_version": "v2.0",
-        "predicted_at_tw": "2026-12-27 22:20:33",
-        "status": "Final",
-        "away_score": "104",
-        "home_score": "123",
-        "actual_winner_id": "5",
-        "actual_winner": "Cleveland Cavaliers",
-        "is_correct": "1"
-      },
-      {
-        "game_id": "401910202",
-        "target_date_us": "20261227",
-        "date_tw": "2026-12-28 08:00",
-        "matchup": "Atlanta Hawks @ San Antonio Spurs",
-        "away_id": "1",
-        "away_team": "Atlanta Hawks",
-        "home_id": "24",
-        "home_team": "San Antonio Spurs",
-        "away_rating": "52.7",
-        "home_rating": "85.0",
-        "rating_diff": "32.3",
-        "favored_id": "24",
-        "favored_team": "San Antonio Spurs",
-        "confidence": "大幅優勢",
-        "model_version": "v2.0",
-        "predicted_at_tw": "2026-12-27 22:20:33",
-        "status": "Final",
-        "away_score": "96",
-        "home_score": "132",
-        "actual_winner_id": "24",
-        "actual_winner": "San Antonio Spurs",
-        "is_correct": "1"
-      },
-      {
-        "game_id": "401910201",
-        "target_date_us": "20261227",
-        "date_tw": "2026-12-28 08:00",
-        "matchup": "Portland Trail Blazers @ Detroit Pistons",
-        "away_id": "22",
-        "away_team": "Portland Trail Blazers",
-        "home_id": "8",
-        "home_team": "Detroit Pistons",
-        "away_rating": "42.4",
-        "home_rating": "50.8",
-        "rating_diff": "8.4",
-        "favored_id": "8",
-        "favored_team": "Detroit Pistons",
-        "confidence": "大幅優勢",
-        "model_version": "v2.0",
-        "predicted_at_tw": "2026-12-27 22:20:33",
-        "status": "Final",
-        "away_score": "97",
-        "home_score": "104",
-        "actual_winner_id": "8",
-        "actual_winner": "Detroit Pistons",
-        "is_correct": "1"
-      },
-      {
-        "game_id": "401910203",
-        "target_date_us": "20261227",
-        "date_tw": "2026-12-28 09:00",
-        "matchup": "Indiana Pacers @ Denver Nuggets",
-        "away_id": "11",
-        "away_team": "Indiana Pacers",
+        "game_id": "401910210",
+        "target_date_us": "20261228",
+        "date_tw": "2026-12-29 11:30",
+        "matchup": "Minnesota Timberwolves @ Denver Nuggets",
+        "away_id": "16",
+        "away_team": "Minnesota Timberwolves",
         "home_id": "7",
         "home_team": "Denver Nuggets",
-        "away_rating": "51.7",
-        "home_rating": "59.0",
-        "rating_diff": "7.3",
+        "away_rating": "53.8",
+        "home_rating": "61.0",
+        "rating_diff": "7.2",
         "favored_id": "7",
         "favored_team": "Denver Nuggets",
         "confidence": "小幅優勢",
         "model_version": "v2.0",
-        "predicted_at_tw": "2026-12-27 22:20:33",
+        "predicted_at_tw": "2026-12-29 01:36:50",
         "status": "Final",
-        "away_score": "102",
-        "home_score": "125",
-        "actual_winner_id": "7",
-        "actual_winner": "Denver Nuggets",
-        "is_correct": "1"
-      },
-      {
-        "game_id": "401910204",
-        "target_date_us": "20261227",
-        "date_tw": "2026-12-28 09:30",
-        "matchup": "Minnesota Timberwolves @ Golden State Warriors",
-        "away_id": "16",
-        "away_team": "Minnesota Timberwolves",
-        "home_id": "9",
-        "home_team": "Golden State Warriors",
-        "away_rating": "62.8",
-        "home_rating": "50.1",
-        "rating_diff": "-12.7",
-        "favored_id": "16",
-        "favored_team": "Minnesota Timberwolves",
-        "confidence": "大幅優勢",
-        "model_version": "v2.0",
-        "predicted_at_tw": "2026-12-27 22:20:33",
-        "status": "Final",
-        "away_score": "104",
-        "home_score": "105",
-        "actual_winner_id": "9",
-        "actual_winner": "Golden State Warriors",
+        "away_score": "113",
+        "home_score": "101",
+        "actual_winner_id": "16",
+        "actual_winner": "Minnesota Timberwolves",
         "is_correct": "0"
-      },
-      {
-        "game_id": "401910206",
-        "target_date_us": "20261227",
-        "date_tw": "2026-12-28 10:00",
-        "matchup": "Memphis Grizzlies @ Los Angeles Lakers",
-        "away_id": "29",
-        "away_team": "Memphis Grizzlies",
-        "home_id": "13",
-        "home_team": "Los Angeles Lakers",
-        "away_rating": "67.4",
-        "home_rating": "69.4",
-        "rating_diff": "2.0",
-        "favored_id": "13",
-        "favored_team": "Los Angeles Lakers",
-        "confidence": "五五波",
-        "model_version": "v2.0",
-        "predicted_at_tw": "2026-12-27 22:20:33",
-        "status": "Final",
-        "away_score": "98",
-        "home_score": "110",
-        "actual_winner_id": "13",
-        "actual_winner": "Los Angeles Lakers",
-        "is_correct": "1"
-      },
-      {
-        "game_id": "401910205",
-        "target_date_us": "20261227",
-        "date_tw": "2026-12-28 10:00",
-        "matchup": "Philadelphia 76ers @ LA Clippers",
-        "away_id": "20",
-        "away_team": "Philadelphia 76ers",
-        "home_id": "12",
-        "home_team": "LA Clippers",
-        "away_rating": "53.1",
-        "home_rating": "20.1",
-        "rating_diff": "-33.0",
-        "favored_id": "20",
-        "favored_team": "Philadelphia 76ers",
-        "confidence": "大幅優勢",
-        "model_version": "v2.0",
-        "predicted_at_tw": "2026-12-27 22:20:33",
-        "status": "Final",
-        "away_score": "119",
-        "home_score": "117",
-        "actual_winner_id": "20",
-        "actual_winner": "Philadelphia 76ers",
-        "is_correct": "1"
       }
     ],
-    "newly_graded_count": 12
+    "newly_graded_count": 4
   },
   "games": [
     {
-      "game_id": "401910207",
-      "date_tw": "2026-12-29 08:30",
-      "matchup": "New Orleans Pelicans @ Toronto Raptors",
-      "away_id": "3",
-      "away_team": "New Orleans Pelicans",
-      "away_record": "8-25",
-      "away_win_pct": "24.2%",
-      "away_last10": "1-9",
-      "away_last10_pct": "10.0%",
-      "away_streak": "L7",
-      "away_road": "4-10",
-      "away_road_pct": "28.6%",
-      "away_avg_pf": 112.3,
-      "away_avg_pa": 118.5,
-      "away_net_ppg": -6.2,
-      "away_rest": "休 1 天",
-      "away_rest_adj": 0.0,
-      "away_rating": 21.2,
-      "away_injuries": "無傷兵通報",
-      "home_id": "28",
-      "home_team": "Toronto Raptors",
-      "home_record": "12-19",
-      "home_win_pct": "38.7%",
-      "home_last10": "4-6",
-      "home_last10_pct": "40.0%",
-      "home_streak": "L3",
-      "home_home": "7-8",
-      "home_home_pct": "46.7%",
-      "home_avg_pf": 110.4,
-      "home_avg_pa": 111.8,
-      "home_net_ppg": -1.4,
-      "home_rest": "休 1 天",
-      "home_rest_adj": 0.0,
-      "home_rating": 43.0,
-      "home_injuries": "Kawhi Leonard(F) [Out]：Knee - Surgery；Scottie Barnes(F) [Out]：Knee；Trayce Jackson-Davis(F) [Out]：Ankle - Sprain；Jamison Battle(F) [Day-To-Day]：Ankle；Nate Bittle(C) [Day-To-Day]：Lower Leg - Inflammation",
-      "rating_diff": 21.8,
-      "favored_id": "28",
-      "favored_team": "Toronto Raptors",
-      "confidence": "大幅優勢",
-      "key_comparison": "整體戰績Toronto Raptors佔優(38.7% vs 24.2%)；近況Toronto Raptors更佳(近10場 4-6 vs 1-9)；淨勝分Toronto Raptors明顯領先(-1.4 vs -6.2)；含主場保底 +2.0",
-      "analysis_result": "看好主隊【Toronto Raptors】（大幅優勢，評分差 +21.8）",
-      "related_news": [
-        {
-          "title": "Anthony Davis trade guide: 76ers, Warriors, Hawks, Blazers, Raptors proposals",
-          "link": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks"
-        }
-      ],
-      "status_state": "pre",
-      "status": "12/28 - 7:30 PM EST"
-    },
-    {
-      "game_id": "401910208",
-      "date_tw": "2026-12-29 09:00",
-      "matchup": "Cleveland Cavaliers @ Boston Celtics",
-      "away_id": "5",
-      "away_team": "Cleveland Cavaliers",
-      "away_record": "15-17",
-      "away_win_pct": "46.9%",
+      "game_id": "401910211",
+      "date_tw": "2026-12-30 08:00",
+      "matchup": "Chicago Bulls @ Atlanta Hawks",
+      "away_id": "4",
+      "away_team": "Chicago Bulls",
+      "away_record": "13-18",
+      "away_win_pct": "41.9%",
       "away_last10": "5-5",
       "away_last10_pct": "50.0%",
-      "away_streak": "W4",
-      "away_road": "5-9",
-      "away_road_pct": "35.7%",
-      "away_avg_pf": 115.6,
-      "away_avg_pa": 116.4,
-      "away_net_ppg": -0.9,
-      "away_rest": "客場 B2B",
-      "away_rest_adj": -4.0,
-      "away_rating": 44.0,
-      "away_injuries": "Jaylon Tyson(G) [Out]：Ankle；Nae'Qwan Tomlin(F) [Out]：Back",
-      "home_id": "2",
-      "home_team": "Boston Celtics",
-      "home_record": "23-8",
-      "home_win_pct": "74.2%",
-      "home_last10": "10-0",
-      "home_last10_pct": "100.0%",
-      "home_streak": "W11",
-      "home_home": "13-2",
-      "home_home_pct": "86.7%",
-      "home_avg_pf": 114.2,
-      "home_avg_pa": 103.9,
-      "home_net_ppg": 10.3,
-      "home_rest": "休 2+ 天",
-      "home_rest_adj": 0.0,
-      "home_rating": 88.2,
-      "home_injuries": "無傷兵通報",
-      "rating_diff": 44.2,
-      "favored_id": "2",
-      "favored_team": "Boston Celtics",
-      "confidence": "大幅優勢",
-      "key_comparison": "整體戰績Boston Celtics佔優(74.2% vs 46.9%)；近況Boston Celtics更佳(近10場 10-0 vs 5-5)；淨勝分Boston Celtics明顯領先(+10.3 vs -0.9)；主客場差距明顯(Boston Celtics主場 13-2、Cleveland Cavaliers客場 5-9)；Cleveland Cavaliers體力吃虧（客場 B2B，-4.0）；含主場保底 +2.0",
-      "analysis_result": "看好主隊【Boston Celtics】（大幅優勢，評分差 +44.2）",
-      "related_news": [
-        {
-          "title": "Anthony Davis trade guide: 76ers, Warriors, Hawks, Blazers, Raptors proposals",
-          "link": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks"
-        }
-      ],
-      "status_state": "pre",
-      "status": "12/28 - 8:00 PM EST"
-    },
-    {
-      "game_id": "401910209",
-      "date_tw": "2026-12-29 10:00",
-      "matchup": "Golden State Warriors @ Phoenix Suns",
-      "away_id": "9",
-      "away_team": "Golden State Warriors",
-      "away_record": "16-16",
-      "away_win_pct": "50.0%",
-      "away_last10": "4-6",
-      "away_last10_pct": "40.0%",
-      "away_streak": "W1",
-      "away_road": "5-12",
-      "away_road_pct": "29.4%",
-      "away_avg_pf": 112.8,
-      "away_avg_pa": 113.5,
-      "away_net_ppg": -0.7,
-      "away_rest": "客場 B2B",
-      "away_rest_adj": -4.0,
-      "away_rating": 39.9,
-      "away_injuries": "Al Horford(C) [Out]：Rest；De'Anthony Melton(G) [Out]：Knee - Soreness；Draymond Green(F) [Out]：Rest；Jimmy Butler III(F) [Out]：Knee - Surgery；Kristaps Porzingis(C) [Out]：Illness；Moses Moody(G) [Out]：Knee - Surgery；另 1 名傷兵",
-      "home_id": "21",
-      "home_team": "Phoenix Suns",
-      "home_record": "15-16",
-      "home_win_pct": "48.4%",
+      "away_streak": "L1",
+      "away_road": "7-8",
+      "away_road_pct": "46.7%",
+      "away_avg_pf": 115.5,
+      "away_avg_pa": 118.7,
+      "away_net_ppg": -3.2,
+      "away_rest": "休 2+ 天",
+      "away_rest_adj": 0.0,
+      "away_rating": 44.7,
+      "away_injuries": "Jalen Smith(F) [Out]：Calf - Strain；Nic Claxton(C) [Day-To-Day]：Foot",
+      "home_id": "1",
+      "home_team": "Atlanta Hawks",
+      "home_record": "18-13",
+      "home_win_pct": "58.1%",
       "home_last10": "5-5",
       "home_last10_pct": "50.0%",
       "home_streak": "L2",
-      "home_home": "7-9",
-      "home_home_pct": "43.8%",
-      "home_avg_pf": 111.9,
-      "home_avg_pa": 113.7,
-      "home_net_ppg": -1.8,
+      "home_home": "8-7",
+      "home_home_pct": "53.3%",
+      "home_avg_pf": 113.4,
+      "home_avg_pa": 112.1,
+      "home_net_ppg": 1.3,
       "home_rest": "休 1 天",
       "home_rest_adj": 0.0,
-      "home_rating": 48.7,
-      "home_injuries": "Dillon Brooks(F) [Out]：Knee - Strain；Koa Peat(F) [Out]：Ankle；Mark Williams(C) [Out]：Shoulder - Surgery",
-      "rating_diff": 8.8,
-      "favored_id": "21",
-      "favored_team": "Phoenix Suns",
+      "home_rating": 54.9,
+      "home_injuries": "Aaron Wiggins(G) [Out]：Achilles - Tendinitis；Asa Newell(F) [Out]：Toe；CJ McCollum(G) [Out]：Calf - Strain；Henri Veesaar(C) [Out]：Knee；Jalen Johnson(F) [Out]：Ankle - Sprain；Mouhamed Gueye(F) [Out]：Foot - Fracture；另 1 名傷兵",
+      "rating_diff": 10.2,
+      "favored_id": "1",
+      "favored_team": "Atlanta Hawks",
       "confidence": "大幅優勢",
-      "key_comparison": "Golden State Warriors體力吃虧（客場 B2B，-4.0）；含主場保底 +2.0",
-      "analysis_result": "看好主隊【Phoenix Suns】（大幅優勢，評分差 +8.8）",
+      "key_comparison": "整體戰績Atlanta Hawks佔優(58.1% vs 41.9%)；淨勝分Atlanta Hawks明顯領先(+1.3 vs -3.2)；含主場保底 +2.0",
+      "analysis_result": "看好主隊【Atlanta Hawks】（大幅優勢，評分差 +10.2）",
+      "related_news": [
+        {
+          "title": "2027 NBA draft lottery: Projections, odds for top picks, plus relegation chances",
+          "link": "https://www.espn.com/nba/story/_/id/50685952/2027-draft-lottery-projections-odds-picks"
+        },
+        {
+          "title": "Anthony Davis trade guide: 76ers, Warriors, Hawks, Blazers, Raptors proposals",
+          "link": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks"
+        }
+      ],
+      "status_state": "pre",
+      "status": "12/29 - 7:00 PM EST"
+    },
+    {
+      "game_id": "401910212",
+      "date_tw": "2026-12-30 08:00",
+      "matchup": "Orlando Magic @ Charlotte Hornets",
+      "away_id": "19",
+      "away_team": "Orlando Magic",
+      "away_record": "17-14",
+      "away_win_pct": "54.8%",
+      "away_last10": "6-4",
+      "away_last10_pct": "60.0%",
+      "away_streak": "W2",
+      "away_road": "12-5",
+      "away_road_pct": "70.6%",
+      "away_avg_pf": 109.2,
+      "away_avg_pa": 107.9,
+      "away_net_ppg": 1.3,
+      "away_rest": "休 1 天",
+      "away_rest_adj": 0.0,
+      "away_rating": 59.1,
+      "away_injuries": "Franz Wagner(F) [Out]：Ankle - Sprain；Goga Bitadze(C) [Out]：Pectoral - Ruptured；Izaiyah Nelson(F) [Out]：Ankle - Surgery；Jase Richardson(G) [Out]：Concussion；Jonathan Isaac(F) [Out]：Knee - Not Specified；Noah Penda(F) [Out]：Hamstring - Strain；另 1 名傷兵",
+      "home_id": "30",
+      "home_team": "Charlotte Hornets",
+      "home_record": "13-18",
+      "home_win_pct": "41.9%",
+      "home_last10": "8-2",
+      "home_last10_pct": "80.0%",
+      "home_streak": "W4",
+      "home_home": "8-9",
+      "home_home_pct": "47.1%",
+      "home_avg_pf": 105.8,
+      "home_avg_pa": 109.1,
+      "home_net_ppg": -3.3,
+      "home_rest": "休 1 天",
+      "home_rest_adj": 0.0,
+      "home_rating": 57.7,
+      "home_injuries": "Coby White(G) [Out]：Groin - Strain；Kon Knueppel(G) [Out]：Hamstring - Strain；Moussa Diabate(F) [Out]：Concussion；Naz Reid(C) [Day-To-Day]：Knee - Tendinitis",
+      "rating_diff": -1.4,
+      "favored_id": "19",
+      "favored_team": "Orlando Magic",
+      "confidence": "五五波",
+      "key_comparison": "整體戰績Orlando Magic佔優(54.8% vs 41.9%)；近況Charlotte Hornets更佳(近10場 8-2 vs 6-4)；淨勝分Orlando Magic明顯領先(+1.3 vs -3.3)；含主場保底 +2.0",
+      "analysis_result": "看好客隊【Orlando Magic】（五五波，評分差 +1.4）",
+      "related_news": [
+        {
+          "title": "2027 NBA draft lottery: Projections, odds for top picks, plus relegation chances",
+          "link": "https://www.espn.com/nba/story/_/id/50685952/2027-draft-lottery-projections-odds-picks"
+        },
+        {
+          "title": "Orlando Magic's Desmond Bane says Nigerian influence on NBA deserves more recognition",
+          "link": "https://www.espn.com/espn/story/_/id/50898970/orlando-magic-desmond-bane-nigerian-influence-nba-recognition"
+        }
+      ],
+      "status_state": "pre",
+      "status": "12/29 - 7:00 PM EST"
+    },
+    {
+      "game_id": "401910213",
+      "date_tw": "2026-12-30 08:00",
+      "matchup": "LA Clippers @ Indiana Pacers",
+      "away_id": "12",
+      "away_team": "LA Clippers",
+      "away_record": "6-25",
+      "away_win_pct": "19.4%",
+      "away_last10": "1-9",
+      "away_last10_pct": "10.0%",
+      "away_streak": "L2",
+      "away_road": "1-14",
+      "away_road_pct": "6.7%",
+      "away_avg_pf": 108.4,
+      "away_avg_pa": 116.1,
+      "away_net_ppg": -7.8,
+      "away_rest": "休 1 天",
+      "away_rest_adj": 0.0,
+      "away_rating": 16.6,
+      "away_injuries": "Bradley Beal(G) [Out]：Knee - Inflammation；Isaiah Jackson(F) [Out]：Illness；Jordan Miller(G) [Out]：Shoulder - Surgery；Baba Miller(F) [Day-To-Day]：Foot - Soreness；Darius Garland(G) [Day-To-Day]：Ankle - Sprain",
+      "home_id": "11",
+      "home_team": "Indiana Pacers",
+      "home_record": "14-18",
+      "home_win_pct": "43.8%",
+      "home_last10": "6-4",
+      "home_last10_pct": "60.0%",
+      "home_streak": "L1",
+      "home_home": "6-7",
+      "home_home_pct": "46.2%",
+      "home_avg_pf": 113.5,
+      "home_avg_pa": 113.1,
+      "home_net_ppg": 0.4,
+      "home_rest": "休 1 天",
+      "home_rest_adj": 0.0,
+      "home_rating": 52.4,
+      "home_injuries": "Ben Sheppard(G) [Out]：Knee；Quenton Jackson(G) [Out]：Foot - Fracture；Tyrese Haliburton(G) [Out]：Hamstring - Strain；Jarace Walker(F) [Day-To-Day]：Illness；Pascal Siakam(F) [Day-To-Day]：Personal",
+      "rating_diff": 35.8,
+      "favored_id": "11",
+      "favored_team": "Indiana Pacers",
+      "confidence": "大幅優勢",
+      "key_comparison": "整體戰績Indiana Pacers佔優(43.8% vs 19.4%)；近況Indiana Pacers更佳(近10場 6-4 vs 1-9)；淨勝分Indiana Pacers明顯領先(+0.4 vs -7.8)；含主場保底 +2.0",
+      "analysis_result": "看好主隊【Indiana Pacers】（大幅優勢，評分差 +35.8）",
+      "related_news": [],
+      "status_state": "pre",
+      "status": "12/29 - 7:00 PM EST"
+    },
+    {
+      "game_id": "401910214",
+      "date_tw": "2026-12-30 09:00",
+      "matchup": "Miami Heat @ Dallas Mavericks",
+      "away_id": "14",
+      "away_team": "Miami Heat",
+      "away_record": "20-12",
+      "away_win_pct": "62.5%",
+      "away_last10": "6-4",
+      "away_last10_pct": "60.0%",
+      "away_streak": "L3",
+      "away_road": "7-7",
+      "away_road_pct": "50.0%",
+      "away_avg_pf": 117.6,
+      "away_avg_pa": 117.6,
+      "away_net_ppg": 0.0,
+      "away_rest": "休 1 天",
+      "away_rest_adj": 0.0,
+      "away_rating": 55.5,
+      "away_injuries": "無傷兵通報",
+      "home_id": "6",
+      "home_team": "Dallas Mavericks",
+      "home_record": "19-11",
+      "home_win_pct": "63.3%",
+      "home_last10": "7-3",
+      "home_last10_pct": "70.0%",
+      "home_streak": "W4",
+      "home_home": "11-5",
+      "home_home_pct": "68.8%",
+      "home_avg_pf": 114.4,
+      "home_avg_pa": 111.8,
+      "home_net_ppg": 2.7,
+      "home_rest": "休 2+ 天",
+      "home_rest_adj": 0.0,
+      "home_rating": 68.1,
+      "home_injuries": "Dereck Lively II(C) [Out]：Foot - Surgery；Jett Howard(G) [Out]：Knee - Sprain；Kyrie Irving(G) [Out]：Knee - Not Specified；P.J. Washington(F) [Out]：Finger - Sprain；Tobi Lawal(F) [Out]：Ankle - Pinched Nerve",
+      "rating_diff": 12.6,
+      "favored_id": "6",
+      "favored_team": "Dallas Mavericks",
+      "confidence": "大幅優勢",
+      "key_comparison": "淨勝分Dallas Mavericks明顯領先(+2.7 vs +0.0)；含主場保底 +2.0",
+      "analysis_result": "看好主隊【Dallas Mavericks】（大幅優勢，評分差 +12.6）",
+      "related_news": [
+        {
+          "title": "NBA MVP tiers: What coaches, execs say about eight players leading the race",
+          "link": "https://www.espn.com/nba/story/_/id/50900926/nba-mvp-race-tiers-luka-wemby-giannis"
+        }
+      ],
+      "status_state": "pre",
+      "status": "12/29 - 8:00 PM EST"
+    },
+    {
+      "game_id": "401910215",
+      "date_tw": "2026-12-30 09:00",
+      "matchup": "San Antonio Spurs @ Memphis Grizzlies",
+      "away_id": "24",
+      "away_team": "San Antonio Spurs",
+      "away_record": "28-6",
+      "away_win_pct": "82.4%",
+      "away_last10": "9-1",
+      "away_last10_pct": "90.0%",
+      "away_streak": "W5",
+      "away_road": "15-2",
+      "away_road_pct": "88.2%",
+      "away_avg_pf": 115.4,
+      "away_avg_pa": 104.9,
+      "away_net_ppg": 10.4,
+      "away_rest": "休 1 天",
+      "away_rest_adj": 0.0,
+      "away_rating": 86.0,
+      "away_injuries": "De'Aaron Fox(G) [Out]：Hamstring - Strain；Jayden Quaintance(F) [Out]：Knee - Surgery；Keldon Johnson(F) [Out]：Hamstring - Strain；Jordan McLaughlin(G) [Day-To-Day]：Illness；Maliq Brown(F) [Day-To-Day]：Lower Leg；Victor Wembanyama(F) [Day-To-Day]：Ankle - Sprain",
+      "home_id": "29",
+      "home_team": "Memphis Grizzlies",
+      "home_record": "22-12",
+      "home_win_pct": "64.7%",
+      "home_last10": "6-4",
+      "home_last10_pct": "60.0%",
+      "home_streak": "L1",
+      "home_home": "9-8",
+      "home_home_pct": "52.9%",
+      "home_avg_pf": 115.2,
+      "home_avg_pa": 108.5,
+      "home_net_ppg": 6.6,
+      "home_rest": "休 1 天",
+      "home_rest_adj": 0.0,
+      "home_rating": 63.6,
+      "home_injuries": "GG Jackson(F) [Out]：Foot - Surgery；Karim Lopez(F) [Out]：Hamstring - Strain；Quinten Post(C) [Out]：Ankle - Sprain；Richie Saunders(G) [Out]：Knee - Surgery；Ty Jerome(G) [Out]：Hamstring - Strain；Kris Murray(F) [Day-To-Day]：Back - Soreness；另 1 名傷兵",
+      "rating_diff": -22.4,
+      "favored_id": "24",
+      "favored_team": "San Antonio Spurs",
+      "confidence": "大幅優勢",
+      "key_comparison": "整體戰績San Antonio Spurs佔優(82.4% vs 64.7%)；近況San Antonio Spurs更佳(近10場 9-1 vs 6-4)；淨勝分San Antonio Spurs明顯領先(+10.4 vs +6.6)；含主場保底 +2.0",
+      "analysis_result": "看好客隊【San Antonio Spurs】（大幅優勢，評分差 +22.4）",
+      "related_news": [
+        {
+          "title": "NBA MVP tiers: What coaches, execs say about eight players leading the race",
+          "link": "https://www.espn.com/nba/story/_/id/50900926/nba-mvp-race-tiers-luka-wemby-giannis"
+        }
+      ],
+      "status_state": "pre",
+      "status": "12/29 - 8:00 PM EST"
+    },
+    {
+      "game_id": "401910216",
+      "date_tw": "2026-12-30 09:00",
+      "matchup": "Milwaukee Bucks @ Oklahoma City Thunder",
+      "away_id": "15",
+      "away_team": "Milwaukee Bucks",
+      "away_record": "5-28",
+      "away_win_pct": "15.2%",
+      "away_last10": "0-10",
+      "away_last10_pct": "0.0%",
+      "away_streak": "L10",
+      "away_road": "1-15",
+      "away_road_pct": "6.2%",
+      "away_avg_pf": 108.7,
+      "away_avg_pa": 119.7,
+      "away_net_ppg": -11.0,
+      "away_rest": "休 1 天",
+      "away_rest_adj": 0.0,
+      "away_rating": 9.1,
+      "away_injuries": "Jaime Jaquez Jr.(F) [Out]：Ankle - Inflammation；Kyle Kuzma(F) [Out]：Abdomen - Soreness；Myles Turner(C) [Out]：Knee - Sprain",
+      "home_id": "25",
+      "home_team": "Oklahoma City Thunder",
+      "home_record": "18-14",
+      "home_win_pct": "56.3%",
+      "home_last10": "7-3",
+      "home_last10_pct": "70.0%",
+      "home_streak": "W3",
+      "home_home": "8-5",
+      "home_home_pct": "61.5%",
+      "home_avg_pf": 113.4,
+      "home_avg_pa": 110.4,
+      "home_net_ppg": 3.0,
+      "home_rest": "休 1 天",
+      "home_rest_adj": 0.0,
+      "home_rating": 64.7,
+      "home_injuries": "Ajay Mitchell(G) [Out]：Knee；Cason Wallace(G) [Out]：Shoulder - Surgery；Chet Holmgren(C) [Out]：Knee；Jalen Williams(G) [Out]：Leg - Fracture；Jaylin Williams(F) [Out]：Illness；Thomas Sorber(C) [Out]：Knee",
+      "rating_diff": 55.6,
+      "favored_id": "25",
+      "favored_team": "Oklahoma City Thunder",
+      "confidence": "大幅優勢",
+      "key_comparison": "整體戰績Oklahoma City Thunder佔優(56.3% vs 15.2%)；近況Oklahoma City Thunder更佳(近10場 7-3 vs 0-10)；淨勝分Oklahoma City Thunder明顯領先(+3.0 vs -11.0)；主客場差距明顯(Oklahoma City Thunder主場 8-5、Milwaukee Bucks客場 1-15)；含主場保底 +2.0",
+      "analysis_result": "看好主隊【Oklahoma City Thunder】（大幅優勢，評分差 +55.6）",
+      "related_news": [
+        {
+          "title": "2027 NBA draft lottery: Projections, odds for top picks, plus relegation chances",
+          "link": "https://www.espn.com/nba/story/_/id/50685952/2027-draft-lottery-projections-odds-picks"
+        },
+        {
+          "title": "NBA MVP tiers: What coaches, execs say about eight players leading the race",
+          "link": "https://www.espn.com/nba/story/_/id/50900926/nba-mvp-race-tiers-luka-wemby-giannis"
+        }
+      ],
+      "status_state": "pre",
+      "status": "12/29 - 8:00 PM EST"
+    },
+    {
+      "game_id": "401910217",
+      "date_tw": "2026-12-30 11:00",
+      "matchup": "Brooklyn Nets @ Portland Trail Blazers",
+      "away_id": "17",
+      "away_team": "Brooklyn Nets",
+      "away_record": "12-20",
+      "away_win_pct": "37.5%",
+      "away_last10": "5-5",
+      "away_last10_pct": "50.0%",
+      "away_streak": "L1",
+      "away_road": "7-9",
+      "away_road_pct": "43.8%",
+      "away_avg_pf": 109.8,
+      "away_avg_pa": 114.1,
+      "away_net_ppg": -4.2,
+      "away_rest": "休 1 天",
+      "away_rest_adj": 0.0,
+      "away_rating": 42.3,
+      "away_injuries": "Nolan Traore(G) [Out]：Hamstring - Strain",
+      "home_id": "22",
+      "home_team": "Portland Trail Blazers",
+      "home_record": "17-15",
+      "home_win_pct": "53.1%",
+      "home_last10": "2-8",
+      "home_last10_pct": "20.0%",
+      "home_streak": "L4",
+      "home_home": "7-6",
+      "home_home_pct": "53.8%",
+      "home_avg_pf": 112.4,
+      "home_avg_pa": 110.6,
+      "home_net_ppg": 1.8,
+      "home_rest": "休 1 天",
+      "home_rest_adj": 0.0,
+      "home_rating": 44.0,
+      "home_injuries": "Damian Lillard(G) [Out]：Calf - Soreness；Shaedon Sharpe(G) [Out]：Knee - Surgery；Vit Krejci(G) [Out]：Ankle；Donovan Clingan(C) [Day-To-Day]：Ankle - Sprain",
+      "rating_diff": 1.7,
+      "favored_id": "22",
+      "favored_team": "Portland Trail Blazers",
+      "confidence": "五五波",
+      "key_comparison": "整體戰績Portland Trail Blazers佔優(53.1% vs 37.5%)；近況Brooklyn Nets更佳(近10場 5-5 vs 2-8)；淨勝分Portland Trail Blazers明顯領先(+1.8 vs -4.2)；含主場保底 +2.0",
+      "analysis_result": "看好主隊【Portland Trail Blazers】（五五波，評分差 +1.7）",
       "related_news": [
         {
           "title": "Anthony Davis trade guide: 76ers, Warriors, Hawks, Blazers, Raptors proposals",
           "link": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks"
-        },
-        {
-          "title": "Warriors' Draymond Green admits 'awful' play of late, vows to fix it",
-          "link": "https://www.espn.com/nba/story/_/id/50898395/warriors-draymond-green-admits-awful-play-urges-updated-discourse-fix-it"
-        },
-        {
-          "title": "Warriors' Stephen Curry to have MRI on hyperextended knee",
-          "link": "https://www.espn.com/nba/story/_/id/50898164/warriors-stephen-curry-mri-hyperextended-knee"
         }
       ],
       "status_state": "pre",
-      "status": "12/28 - 9:00 PM EST"
+      "status": "12/29 - 10:00 PM EST"
     },
     {
-      "game_id": "401910210",
-      "date_tw": "2026-12-29 11:30",
-      "matchup": "Minnesota Timberwolves @ Denver Nuggets",
-      "away_id": "16",
-      "away_team": "Minnesota Timberwolves",
-      "away_record": "21-12",
-      "away_win_pct": "63.6%",
+      "game_id": "401910218",
+      "date_tw": "2026-12-30 11:00",
+      "matchup": "Philadelphia 76ers @ Sacramento Kings",
+      "away_id": "20",
+      "away_team": "Philadelphia 76ers",
+      "away_record": "21-11",
+      "away_win_pct": "65.6%",
       "away_last10": "4-6",
       "away_last10_pct": "40.0%",
-      "away_streak": "L2",
-      "away_road": "11-4",
-      "away_road_pct": "73.3%",
-      "away_avg_pf": 114.9,
-      "away_avg_pa": 108.5,
-      "away_net_ppg": 6.4,
-      "away_rest": "客場 B2B",
-      "away_rest_adj": -4.0,
-      "away_rating": 53.8,
-      "away_injuries": "Anthony Edwards(G) [Out]：Knee - Surgery；Joan Beringer(F) [Out]：Knee - Sprain；Terrence Shannon Jr.(G) [Out]：Wrist - Bruise；Bones Hyland(G) [Day-To-Day]：Ankle - Sprain；Donte DiVincenzo(G) [Day-To-Day]：Achilles；Jaylen Clark(G) [Day-To-Day]：Hamstring - Strain；另 1 名傷兵",
-      "home_id": "7",
-      "home_team": "Denver Nuggets",
-      "home_record": "18-12",
-      "home_win_pct": "60.0%",
-      "home_last10": "7-3",
-      "home_last10_pct": "70.0%",
-      "home_streak": "W4",
-      "home_home": "6-6",
-      "home_home_pct": "50.0%",
-      "home_avg_pf": 116.4,
-      "home_avg_pa": 114.2,
-      "home_net_ppg": 2.2,
-      "home_rest": "主場 B2B",
-      "home_rest_adj": -3.0,
-      "home_rating": 61.0,
-      "home_injuries": "DeMar DeRozan(G) [Out]：Personal；Spencer Jones(F) [Out]：Thumb - Sprain；Trevon Brazile(F) [Out]：Thumb - Sprain；Rui Hachimura(F) [Day-To-Day]：Illness",
-      "rating_diff": 7.2,
-      "favored_id": "7",
-      "favored_team": "Denver Nuggets",
-      "confidence": "小幅優勢",
-      "key_comparison": "近況Denver Nuggets更佳(近10場 7-3 vs 4-6)；淨勝分Minnesota Timberwolves明顯領先(+6.4 vs +2.2)；Minnesota Timberwolves體力吃虧（客場 B2B，-4.0）；Denver Nuggets體力吃虧（主場 B2B，-3.0）；含主場保底 +2.0",
-      "analysis_result": "看好主隊【Denver Nuggets】（小幅優勢，評分差 +7.2）",
+      "away_streak": "W2",
+      "away_road": "10-5",
+      "away_road_pct": "66.7%",
+      "away_avg_pf": 111.0,
+      "away_avg_pa": 112.2,
+      "away_net_ppg": -1.2,
+      "away_rest": "休 1 天",
+      "away_rest_adj": 0.0,
+      "away_rating": 54.2,
+      "away_injuries": "Ariel Hukporti(C) [Out]：Achilles - Surgery；Joel Embiid(C) [Day-To-Day]：Ankle - Sprain；LeBron James(F) [Day-To-Day]：Back",
+      "home_id": "23",
+      "home_team": "Sacramento Kings",
+      "home_record": "4-26",
+      "home_win_pct": "13.3%",
+      "home_last10": "2-8",
+      "home_last10_pct": "20.0%",
+      "home_streak": "L4",
+      "home_home": "2-15",
+      "home_home_pct": "11.8%",
+      "home_avg_pf": 107.1,
+      "home_avg_pa": 118.8,
+      "home_net_ppg": -11.7,
+      "home_rest": "休 1 天",
+      "home_rest_adj": 0.0,
+      "home_rating": 17.3,
+      "home_injuries": "Ben Simmons(G) [Out]：Achilles - Surgery；Keegan Murray(F) [Out]：Ankle；Leaky Black(F) [Out]：Ankle - Soreness",
+      "rating_diff": -36.9,
+      "favored_id": "20",
+      "favored_team": "Philadelphia 76ers",
+      "confidence": "大幅優勢",
+      "key_comparison": "整體戰績Philadelphia 76ers佔優(65.6% vs 13.3%)；近況Philadelphia 76ers更佳(近10場 4-6 vs 2-8)；淨勝分Philadelphia 76ers明顯領先(-1.2 vs -11.7)；客隊踢館能力強(Philadelphia 76ers客場 10-5、Sacramento Kings主場 2-15)；含主場保底 +2.0",
+      "analysis_result": "看好客隊【Philadelphia 76ers】（大幅優勢，評分差 +36.9）",
       "related_news": [
         {
-          "title": "Jamal Murray scores 39, leads Nuggets' 3-point spree to down Lakers 132-110 in Christmas tune-up",
-          "link": "http://www.espn.com/nba/recap?gameId=401910184"
+          "title": "2027 NBA draft lottery: Projections, odds for top picks, plus relegation chances",
+          "link": "https://www.espn.com/nba/story/_/id/50685952/2027-draft-lottery-projections-odds-picks"
         },
         {
-          "title": "Lendeborg scores 28 points as Warriors beat T'Wolves 105-104; Curry to have MRI on injured knee",
-          "link": "http://www.espn.com/nba/recap?gameId=401910204"
+          "title": "Anthony Davis trade guide: 76ers, Warriors, Hawks, Blazers, Raptors proposals",
+          "link": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks"
         }
       ],
       "status_state": "pre",
-      "status": "12/28 - 10:30 PM EST"
+      "status": "12/29 - 10:00 PM EST"
+    },
+    {
+      "game_id": "401910219",
+      "date_tw": "2026-12-30 11:30",
+      "matchup": "Houston Rockets @ Los Angeles Lakers",
+      "away_id": "10",
+      "away_team": "Houston Rockets",
+      "away_record": "22-9",
+      "away_win_pct": "71.0%",
+      "away_last10": "6-4",
+      "away_last10_pct": "60.0%",
+      "away_streak": "L1",
+      "away_road": "8-6",
+      "away_road_pct": "57.1%",
+      "away_avg_pf": 117.7,
+      "away_avg_pa": 109.4,
+      "away_net_ppg": 8.4,
+      "away_rest": "休 1 天",
+      "away_rest_adj": 0.0,
+      "away_rating": 65.2,
+      "away_injuries": "無傷兵通報",
+      "home_id": "13",
+      "home_team": "Los Angeles Lakers",
+      "home_record": "24-8",
+      "home_win_pct": "75.0%",
+      "home_last10": "7-3",
+      "home_last10_pct": "70.0%",
+      "home_streak": "W1",
+      "home_home": "11-5",
+      "home_home_pct": "68.8%",
+      "home_avg_pf": 116.5,
+      "home_avg_pa": 112.4,
+      "home_net_ppg": 4.1,
+      "home_rest": "休 1 天",
+      "home_rest_adj": 0.0,
+      "home_rating": 71.3,
+      "home_injuries": "Cameron Carr(G) [Out]：Hip - Bruise；Luka Doncic(G) [Day-To-Day]：Quadriceps - Bruise",
+      "rating_diff": 6.1,
+      "favored_id": "13",
+      "favored_team": "Los Angeles Lakers",
+      "confidence": "小幅優勢",
+      "key_comparison": "淨勝分Houston Rockets明顯領先(+8.4 vs +4.1)；含主場保底 +2.0",
+      "analysis_result": "看好主隊【Los Angeles Lakers】（小幅優勢，評分差 +6.1）",
+      "related_news": [
+        {
+          "title": "2027 NBA draft lottery: Projections, odds for top picks, plus relegation chances",
+          "link": "https://www.espn.com/nba/story/_/id/50685952/2027-draft-lottery-projections-odds-picks"
+        },
+        {
+          "title": "NBA MVP tiers: What coaches, execs say about eight players leading the race",
+          "link": "https://www.espn.com/nba/story/_/id/50900926/nba-mvp-race-tiers-luka-wemby-giannis"
+        }
+      ],
+      "status_state": "pre",
+      "status": "12/29 - 10:30 PM EST"
     }
   ],
   "teams": [
@@ -543,25 +609,25 @@
       "short_name": "Celtics",
       "location": "Boston",
       "abbreviation": "BOS",
-      "wins": "23",
+      "wins": "24",
       "losses": "8",
-      "record": "23-8",
-      "win_pct": "74.2%",
-      "win_pct_num": 0.742,
+      "record": "24-8",
+      "win_pct": "75.0%",
+      "win_pct_num": 0.75,
       "last_10": "10-0",
       "last_10_win_pct": "100.0%",
       "last_10_win_pct_num": 1.0,
-      "streak": "W11",
-      "home": "13-2",
-      "home_win_pct": "86.7%",
-      "home_win_pct_num": 0.8666666666666667,
+      "streak": "W12",
+      "home": "14-2",
+      "home_win_pct": "87.5%",
+      "home_win_pct_num": 0.875,
       "road": "10-6",
       "road_win_pct": "62.5%",
       "road_win_pct_num": 0.625,
-      "avg_pf": 114.2,
-      "avg_pa": 103.9,
-      "net_ppg": 10.3,
-      "updated_at": "2026-12-29 01:36:50"
+      "avg_pf": 114.8,
+      "avg_pa": 104.4,
+      "net_ppg": 10.4,
+      "updated_at": "2026-12-29 23:41:48"
     },
     {
       "id": "24",
@@ -588,7 +654,7 @@
       "avg_pf": 115.4,
       "avg_pa": 104.9,
       "net_ppg": 10.4,
-      "updated_at": "2026-12-29 01:36:50"
+      "updated_at": "2026-12-29 23:41:48"
     },
     {
       "id": "30",
@@ -615,7 +681,7 @@
       "avg_pf": 105.8,
       "avg_pa": 109.1,
       "net_ppg": -3.3,
-      "updated_at": "2026-12-29 01:36:50"
+      "updated_at": "2026-12-29 23:41:48"
     },
     {
       "id": "13",
@@ -642,7 +708,7 @@
       "avg_pf": 116.5,
       "avg_pa": 112.4,
       "net_ppg": 4.1,
-      "updated_at": "2026-12-29 01:36:50"
+      "updated_at": "2026-12-29 23:41:48"
     },
     {
       "id": "6",
@@ -669,34 +735,7 @@
       "avg_pf": 114.4,
       "avg_pa": 111.8,
       "net_ppg": 2.7,
-      "updated_at": "2026-12-29 01:36:50"
-    },
-    {
-      "id": "7",
-      "conference": "Western Conference",
-      "name": "Denver Nuggets",
-      "short_name": "Nuggets",
-      "location": "Denver",
-      "abbreviation": "DEN",
-      "wins": "18",
-      "losses": "12",
-      "record": "18-12",
-      "win_pct": "60.0%",
-      "win_pct_num": 0.6,
-      "last_10": "7-3",
-      "last_10_win_pct": "70.0%",
-      "last_10_win_pct_num": 0.7,
-      "streak": "W4",
-      "home": "6-6",
-      "home_win_pct": "50.0%",
-      "home_win_pct_num": 0.5,
-      "road": "11-6",
-      "road_win_pct": "64.7%",
-      "road_win_pct_num": 0.6470588235294118,
-      "avg_pf": 116.4,
-      "avg_pa": 114.2,
-      "net_ppg": 2.2,
-      "updated_at": "2026-12-29 01:36:50"
+      "updated_at": "2026-12-29 23:41:48"
     },
     {
       "id": "25",
@@ -723,7 +762,7 @@
       "avg_pf": 113.4,
       "avg_pa": 110.4,
       "net_ppg": 3.0,
-      "updated_at": "2026-12-29 01:36:50"
+      "updated_at": "2026-12-29 23:41:48"
     },
     {
       "id": "10",
@@ -750,7 +789,7 @@
       "avg_pf": 117.7,
       "avg_pa": 109.4,
       "net_ppg": 8.4,
-      "updated_at": "2026-12-29 01:36:50"
+      "updated_at": "2026-12-29 23:41:48"
     },
     {
       "id": "29",
@@ -777,7 +816,7 @@
       "avg_pf": 115.2,
       "avg_pa": 108.5,
       "net_ppg": 6.6,
-      "updated_at": "2026-12-29 01:36:50"
+      "updated_at": "2026-12-29 23:41:48"
     },
     {
       "id": "14",
@@ -804,7 +843,34 @@
       "avg_pf": 117.6,
       "avg_pa": 117.6,
       "net_ppg": 0.0,
-      "updated_at": "2026-12-29 01:36:50"
+      "updated_at": "2026-12-29 23:41:48"
+    },
+    {
+      "id": "7",
+      "conference": "Western Conference",
+      "name": "Denver Nuggets",
+      "short_name": "Nuggets",
+      "location": "Denver",
+      "abbreviation": "DEN",
+      "wins": "18",
+      "losses": "13",
+      "record": "18-13",
+      "win_pct": "58.1%",
+      "win_pct_num": 0.581,
+      "last_10": "6-4",
+      "last_10_win_pct": "60.0%",
+      "last_10_win_pct_num": 0.6,
+      "streak": "L1",
+      "home": "6-7",
+      "home_win_pct": "46.2%",
+      "home_win_pct_num": 0.46153846153846156,
+      "road": "11-6",
+      "road_win_pct": "64.7%",
+      "road_win_pct_num": 0.6470588235294118,
+      "avg_pf": 115.9,
+      "avg_pa": 114.2,
+      "net_ppg": 1.7,
+      "updated_at": "2026-12-29 23:41:48"
     },
     {
       "id": "19",
@@ -831,7 +897,34 @@
       "avg_pf": 109.2,
       "avg_pa": 107.9,
       "net_ppg": 1.3,
-      "updated_at": "2026-12-29 01:36:50"
+      "updated_at": "2026-12-29 23:41:48"
+    },
+    {
+      "id": "21",
+      "conference": "Western Conference",
+      "name": "Phoenix Suns",
+      "short_name": "Suns",
+      "location": "Phoenix",
+      "abbreviation": "PHX",
+      "wins": "16",
+      "losses": "16",
+      "record": "16-16",
+      "win_pct": "50.0%",
+      "win_pct_num": 0.5,
+      "last_10": "6-4",
+      "last_10_win_pct": "60.0%",
+      "last_10_win_pct_num": 0.6,
+      "streak": "W1",
+      "home": "8-9",
+      "home_win_pct": "47.1%",
+      "home_win_pct_num": 0.47058823529411764,
+      "road": "8-7",
+      "road_win_pct": "53.3%",
+      "road_win_pct_num": 0.5333333333333333,
+      "avg_pf": 111.9,
+      "avg_pa": 113.5,
+      "net_ppg": -1.6,
+      "updated_at": "2026-12-29 23:41:48"
     },
     {
       "id": "11",
@@ -858,7 +951,7 @@
       "avg_pf": 113.5,
       "avg_pa": 113.1,
       "net_ppg": 0.4,
-      "updated_at": "2026-12-29 01:36:50"
+      "updated_at": "2026-12-29 23:41:48"
     },
     {
       "id": "8",
@@ -885,7 +978,7 @@
       "avg_pf": 111.2,
       "avg_pa": 107.9,
       "net_ppg": 3.2,
-      "updated_at": "2026-12-29 01:36:50"
+      "updated_at": "2026-12-29 23:41:48"
     },
     {
       "id": "1",
@@ -912,34 +1005,7 @@
       "avg_pf": 113.4,
       "avg_pa": 112.1,
       "net_ppg": 1.3,
-      "updated_at": "2026-12-29 01:36:50"
-    },
-    {
-      "id": "21",
-      "conference": "Western Conference",
-      "name": "Phoenix Suns",
-      "short_name": "Suns",
-      "location": "Phoenix",
-      "abbreviation": "PHX",
-      "wins": "15",
-      "losses": "16",
-      "record": "15-16",
-      "win_pct": "48.4%",
-      "win_pct_num": 0.484,
-      "last_10": "5-5",
-      "last_10_win_pct": "50.0%",
-      "last_10_win_pct_num": 0.5,
-      "streak": "L2",
-      "home": "7-9",
-      "home_win_pct": "43.8%",
-      "home_win_pct_num": 0.4375,
-      "road": "8-7",
-      "road_win_pct": "53.3%",
-      "road_win_pct_num": 0.5333333333333333,
-      "avg_pf": 111.9,
-      "avg_pa": 113.7,
-      "net_ppg": -1.8,
-      "updated_at": "2026-12-29 01:36:50"
+      "updated_at": "2026-12-29 23:41:48"
     },
     {
       "id": "5",
@@ -949,24 +1015,24 @@
       "location": "Cleveland",
       "abbreviation": "CLE",
       "wins": "15",
-      "losses": "17",
-      "record": "15-17",
-      "win_pct": "46.9%",
-      "win_pct_num": 0.469,
+      "losses": "18",
+      "record": "15-18",
+      "win_pct": "45.5%",
+      "win_pct_num": 0.455,
       "last_10": "5-5",
       "last_10_win_pct": "50.0%",
       "last_10_win_pct_num": 0.5,
-      "streak": "W4",
+      "streak": "L1",
       "home": "10-8",
       "home_win_pct": "55.6%",
       "home_win_pct_num": 0.5555555555555556,
-      "road": "5-9",
-      "road_win_pct": "35.7%",
-      "road_win_pct_num": 0.35714285714285715,
-      "avg_pf": 115.6,
-      "avg_pa": 116.4,
-      "net_ppg": -0.9,
-      "updated_at": "2026-12-29 01:36:50"
+      "road": "5-10",
+      "road_win_pct": "33.3%",
+      "road_win_pct_num": 0.3333333333333333,
+      "avg_pf": 115.7,
+      "avg_pa": 117.0,
+      "net_ppg": -1.3,
+      "updated_at": "2026-12-29 23:41:48"
     },
     {
       "id": "4",
@@ -993,7 +1059,7 @@
       "avg_pf": 115.5,
       "avg_pa": 118.7,
       "net_ppg": -3.2,
-      "updated_at": "2026-12-29 01:36:50"
+      "updated_at": "2026-12-29 23:41:48"
     },
     {
       "id": "17",
@@ -1020,7 +1086,7 @@
       "avg_pf": 109.8,
       "avg_pa": 114.1,
       "net_ppg": -4.2,
-      "updated_at": "2026-12-29 01:36:50"
+      "updated_at": "2026-12-29 23:41:48"
     },
     {
       "id": "20",
@@ -1047,7 +1113,7 @@
       "avg_pf": 111.0,
       "avg_pa": 112.2,
       "net_ppg": -1.2,
-      "updated_at": "2026-12-29 01:36:50"
+      "updated_at": "2026-12-29 23:41:48"
     },
     {
       "id": "16",
@@ -1056,25 +1122,25 @@
       "short_name": "Timberwolves",
       "location": "Minnesota",
       "abbreviation": "MIN",
-      "wins": "21",
+      "wins": "22",
       "losses": "12",
-      "record": "21-12",
-      "win_pct": "63.6%",
-      "win_pct_num": 0.636,
+      "record": "22-12",
+      "win_pct": "64.7%",
+      "win_pct_num": 0.647,
       "last_10": "4-6",
       "last_10_win_pct": "40.0%",
       "last_10_win_pct_num": 0.4,
-      "streak": "L2",
+      "streak": "W1",
       "home": "10-8",
       "home_win_pct": "55.6%",
       "home_win_pct_num": 0.5555555555555556,
-      "road": "11-4",
-      "road_win_pct": "73.3%",
-      "road_win_pct_num": 0.7333333333333333,
+      "road": "12-4",
+      "road_win_pct": "75.0%",
+      "road_win_pct_num": 0.75,
       "avg_pf": 114.9,
-      "avg_pa": 108.5,
-      "net_ppg": 6.4,
-      "updated_at": "2026-12-29 01:36:50"
+      "avg_pa": 108.3,
+      "net_ppg": 6.6,
+      "updated_at": "2026-12-29 23:41:48"
     },
     {
       "id": "18",
@@ -1101,34 +1167,7 @@
       "avg_pf": 108.8,
       "avg_pa": 106.8,
       "net_ppg": 2.0,
-      "updated_at": "2026-12-29 01:36:50"
-    },
-    {
-      "id": "9",
-      "conference": "Western Conference",
-      "name": "Golden State Warriors",
-      "short_name": "Warriors",
-      "location": "Golden State",
-      "abbreviation": "GS",
-      "wins": "16",
-      "losses": "16",
-      "record": "16-16",
-      "win_pct": "50.0%",
-      "win_pct_num": 0.5,
-      "last_10": "4-6",
-      "last_10_win_pct": "40.0%",
-      "last_10_win_pct_num": 0.4,
-      "streak": "W1",
-      "home": "11-4",
-      "home_win_pct": "73.3%",
-      "home_win_pct_num": 0.7333333333333333,
-      "road": "5-12",
-      "road_win_pct": "29.4%",
-      "road_win_pct_num": 0.29411764705882354,
-      "avg_pf": 112.8,
-      "avg_pa": 113.5,
-      "net_ppg": -0.7,
-      "updated_at": "2026-12-29 01:36:50"
+      "updated_at": "2026-12-29 23:41:48"
     },
     {
       "id": "28",
@@ -1137,25 +1176,25 @@
       "short_name": "Raptors",
       "location": "Toronto",
       "abbreviation": "TOR",
-      "wins": "12",
+      "wins": "13",
       "losses": "19",
-      "record": "12-19",
-      "win_pct": "38.7%",
-      "win_pct_num": 0.387,
+      "record": "13-19",
+      "win_pct": "40.6%",
+      "win_pct_num": 0.406,
       "last_10": "4-6",
       "last_10_win_pct": "40.0%",
       "last_10_win_pct_num": 0.4,
-      "streak": "L3",
-      "home": "7-8",
-      "home_win_pct": "46.7%",
-      "home_win_pct_num": 0.4666666666666667,
+      "streak": "W1",
+      "home": "8-8",
+      "home_win_pct": "50.0%",
+      "home_win_pct_num": 0.5,
       "road": "5-11",
       "road_win_pct": "31.2%",
       "road_win_pct_num": 0.3125,
-      "avg_pf": 110.4,
-      "avg_pa": 111.8,
-      "net_ppg": -1.4,
-      "updated_at": "2026-12-29 01:36:50"
+      "avg_pf": 110.3,
+      "avg_pa": 111.3,
+      "net_ppg": -0.9,
+      "updated_at": "2026-12-29 23:41:48"
     },
     {
       "id": "27",
@@ -1182,7 +1221,7 @@
       "avg_pf": 109.2,
       "avg_pa": 115.2,
       "net_ppg": -6.1,
-      "updated_at": "2026-12-29 01:36:50"
+      "updated_at": "2026-12-29 23:41:48"
     },
     {
       "id": "26",
@@ -1209,7 +1248,34 @@
       "avg_pf": 111.8,
       "avg_pa": 117.3,
       "net_ppg": -5.6,
-      "updated_at": "2026-12-29 01:36:50"
+      "updated_at": "2026-12-29 23:41:48"
+    },
+    {
+      "id": "9",
+      "conference": "Western Conference",
+      "name": "Golden State Warriors",
+      "short_name": "Warriors",
+      "location": "Golden State",
+      "abbreviation": "GS",
+      "wins": "16",
+      "losses": "17",
+      "record": "16-17",
+      "win_pct": "48.5%",
+      "win_pct_num": 0.485,
+      "last_10": "3-7",
+      "last_10_win_pct": "30.0%",
+      "last_10_win_pct_num": 0.3,
+      "streak": "L1",
+      "home": "11-4",
+      "home_win_pct": "73.3%",
+      "home_win_pct_num": 0.7333333333333333,
+      "road": "5-13",
+      "road_win_pct": "27.8%",
+      "road_win_pct_num": 0.2777777777777778,
+      "avg_pf": 112.6,
+      "avg_pa": 113.4,
+      "net_ppg": -0.8,
+      "updated_at": "2026-12-29 23:41:48"
     },
     {
       "id": "22",
@@ -1236,7 +1302,7 @@
       "avg_pf": 112.4,
       "avg_pa": 110.6,
       "net_ppg": 1.8,
-      "updated_at": "2026-12-29 01:36:50"
+      "updated_at": "2026-12-29 23:41:48"
     },
     {
       "id": "23",
@@ -1263,7 +1329,7 @@
       "avg_pf": 107.1,
       "avg_pa": 118.8,
       "net_ppg": -11.7,
-      "updated_at": "2026-12-29 01:36:50"
+      "updated_at": "2026-12-29 23:41:48"
     },
     {
       "id": "3",
@@ -1273,24 +1339,24 @@
       "location": "New Orleans",
       "abbreviation": "NO",
       "wins": "8",
-      "losses": "25",
-      "record": "8-25",
-      "win_pct": "24.2%",
-      "win_pct_num": 0.242,
+      "losses": "26",
+      "record": "8-26",
+      "win_pct": "23.5%",
+      "win_pct_num": 0.235,
       "last_10": "1-9",
       "last_10_win_pct": "10.0%",
       "last_10_win_pct_num": 0.1,
-      "streak": "L7",
+      "streak": "L8",
       "home": "4-15",
       "home_win_pct": "21.1%",
       "home_win_pct_num": 0.21052631578947367,
-      "road": "4-10",
-      "road_win_pct": "28.6%",
-      "road_win_pct_num": 0.2857142857142857,
-      "avg_pf": 112.3,
-      "avg_pa": 118.5,
-      "net_ppg": -6.2,
-      "updated_at": "2026-12-29 01:36:50"
+      "road": "4-11",
+      "road_win_pct": "26.7%",
+      "road_win_pct_num": 0.26666666666666666,
+      "avg_pf": 111.8,
+      "avg_pa": 118.1,
+      "net_ppg": -6.4,
+      "updated_at": "2026-12-29 23:41:48"
     },
     {
       "id": "12",
@@ -1317,7 +1383,7 @@
       "avg_pf": 108.4,
       "avg_pa": 116.1,
       "net_ppg": -7.8,
-      "updated_at": "2026-12-29 01:36:50"
+      "updated_at": "2026-12-29 23:41:48"
     },
     {
       "id": "15",
@@ -1344,15 +1410,231 @@
       "avg_pf": 108.7,
       "avg_pa": 119.7,
       "net_ppg": -11.0,
-      "updated_at": "2026-12-29 01:36:50"
+      "updated_at": "2026-12-29 23:41:48"
     }
   ],
   "latest_news": [
     {
+      "title": "2027 NBA draft lottery: Projections, odds for top picks, plus relegation chances",
+      "link": "https://www.espn.com/nba/story/_/id/50685952/2027-draft-lottery-projections-odds-picks",
+      "published": "2026-12-29T14:29:35Z",
+      "description": "The NBA's new 3-2-1 lottery will take place in May, with 16 teams in the running for the No. 1 pick. Here are the details.",
+      "team_ids": [
+        "23",
+        "3",
+        "27",
+        "30",
+        "4",
+        "25",
+        "10"
+      ]
+    },
+    {
+      "title": "Timberwolves' Rudy Gobert has 1st NBA 3-pointer wiped out by sneaker on the line",
+      "link": "https://www.espn.com/nba/story/_/id/50909063/wolves-gobert-1st-nba-3-pointer-wiped-toe-line",
+      "published": "2026-12-29T14:17:05Z",
+      "description": "Rudy Gobert was on the verge of his 1st career NBA 3-pointer, but his shot went in the books as a 2-pointer in the Timberwolves' 113-101 win over the Nuggets.",
+      "team_ids": [
+        "16"
+      ]
+    },
+    {
+      "title": "NBA MVP tiers: What coaches, execs say about eight players leading the race",
+      "link": "https://www.espn.com/nba/story/_/id/50900926/nba-mvp-race-tiers-luka-wemby-giannis",
+      "published": "2026-12-29T13:53:46Z",
+      "description": "Let's evaluate the NBA's MVP race, tiering eight stars based on where they stand heading into the new year. Are Luka and Wemby separating themselves?",
+      "team_ids": [
+        "14",
+        "2",
+        "24",
+        "13",
+        "6",
+        "25",
+        "7",
+        "10"
+      ]
+    },
+    {
+      "title": "What's wrong with the Knicks? Could they make a trade? Answering big questions",
+      "link": "https://www.espn.com/nba/story/_/id/50859868/knicks-biggest-questions-roster-trades",
+      "published": "2026-12-29T12:00:42Z",
+      "description": "The Knicks have started 16-16 and struggled on both ends of the court. Do they have any flexibility to improve before the trade deadline?",
+      "team_ids": [
+        "18"
+      ]
+    },
+    {
+      "title": "Nigeria's breakout stars of 2026 - Usor, Bassey, Ajayi bright lights in the gloom",
+      "link": "https://www.espn.com/espn/story/_/id/50907446/nigeria-breakout-stars-2026-usor-bassey-ajayi-bright-lights-gloom",
+      "published": "2026-12-29T07:31:10Z",
+      "description": "",
+      "team_ids": [
+        "657"
+      ]
+    },
+    {
+      "title": "Toronto takes home win streak into matchup with Washington",
+      "link": "http://www.espn.com/nba/preview?gameId=401910221",
+      "published": "2026-12-29T07:04:33Z",
+      "description": "Washington Wizards (12-21, 14th in the Eastern Conference) vs. Toronto Raptors (13-19, 12th in the Eastern Conference)",
+      "team_ids": [
+        "28",
+        "27"
+      ]
+    },
+    {
+      "title": "Utah faces New York on 3-game home slide",
+      "link": "http://www.espn.com/nba/preview?gameId=401910224",
+      "published": "2026-12-29T07:04:32Z",
+      "description": "New York Knicks (16-16, seventh in the Eastern Conference) vs. Utah Jazz (9-24, 12th in the Western Conference)",
+      "team_ids": [
+        "26",
+        "18"
+      ]
+    },
+    {
+      "title": "New Orleans takes on Detroit, seeks to stop 8-game skid",
+      "link": "http://www.espn.com/nba/preview?gameId=401910220",
+      "published": "2026-12-29T07:03:38Z",
+      "description": "New Orleans Pelicans (8-26, 13th in the Western Conference) vs. Detroit Pistons (19-13, fourth in the Eastern Conference)",
+      "team_ids": [
+        "8",
+        "3"
+      ]
+    },
+    {
+      "title": "WNBA legend Chiney Ogwumike helps open Nigeria's first girls' basketball facility",
+      "link": "https://www.espn.com/espn/story/_/id/50907322/wnba-legend-chiney-ogwumike-helps-open-nigeria-first-girls-basketball-facility",
+      "published": "2026-12-29T06:57:36Z",
+      "description": "Former WNBA star Chiney Ogwumike says she is continuing a family tradition of giving back to her community with the unveiling of Nigeria's first basketball facility dedicated to girls.",
+      "team_ids": []
+    },
+    {
+      "title": "Jaden McDaniels scores 25, Rudy Gobert grabs 20 rebounds as Timberwolves beat Nuggets 113-101",
+      "link": "http://www.espn.com/nba/recap?gameId=401910210",
+      "published": "2026-12-29T06:23:33Z",
+      "description": "— Jaden McDaniels scored 25 points, Rudy Gobert added 17 points and 20 rebounds and the banged-up Minnesota Timberwolves beat the Denver Nuggets 113-101 on Monday night.",
+      "team_ids": [
+        "7",
+        "16"
+      ]
+    },
+    {
+      "title": "Minnesota Timberwolves vs. Denver Nuggets: Game Highlights",
+      "link": "https://www.espn.com/video/clip/_/id/50907181/game-highlights",
+      "published": "2026-12-29T06:12:34Z",
+      "description": "Minnesota Timberwolves vs. Denver Nuggets: Game Highlights",
+      "team_ids": [
+        "16",
+        "7"
+      ]
+    },
+    {
+      "title": "Booker scores 32, Suns hold off Curry-less Warriors 110-107",
+      "link": "http://www.espn.com/nba/recap?gameId=401910209",
+      "published": "2026-12-29T04:56:32Z",
+      "description": "— Devin Booker scored 32 points and the Phoenix Suns held off the short-handed Golden State Warriors 110-107 Monday night.",
+      "team_ids": [
+        "21",
+        "9"
+      ]
+    },
+    {
+      "title": "Golden State Warriors vs. Phoenix Suns: Game Highlights",
+      "link": "https://www.espn.com/video/clip/_/id/50906759/game-highlights",
+      "published": "2026-12-29T04:59:45Z",
+      "description": "Golden State Warriors vs. Phoenix Suns: Game Highlights",
+      "team_ids": [
+        "21",
+        "9"
+      ]
+    },
+    {
+      "title": "Pritchard hits 7 3-pointers, Celtics extend win streak to 12 games with 134-120 win over Cavaliers",
+      "link": "http://www.espn.com/nba/recap?gameId=401910208",
+      "published": "2026-12-29T04:18:32Z",
+      "description": "— Payton Pritchard scored 28 points, including seven 3-pointers, and the Boston Celtics extended their NBA-best win streak to 12 games with an 134-120 victory over the Cleveland Cavaliers on Monday night.",
+      "team_ids": [
+        "2",
+        "5"
+      ]
+    },
+    {
+      "title": "Cleveland Cavaliers vs. Boston Celtics: Game Highlights",
+      "link": "https://www.espn.com/video/clip/_/id/50906364/game-highlights",
+      "published": "2026-12-29T04:06:46Z",
+      "description": "Cleveland Cavaliers vs. Boston Celtics: Game Highlights",
+      "team_ids": [
+        "2",
+        "5"
+      ]
+    },
+    {
+      "title": "Barrett scores 27 points as Raptors win 108-95, hand slumping Pelicans 11th loss in 12",
+      "link": "http://www.espn.com/nba/recap?gameId=401910207",
+      "published": "2026-12-29T03:13:36Z",
+      "description": "— RJ Barrett scored 27 points, Immanuel Quickley had 15 of his 23 in a decisive third quarter and the Toronto Raptors beat New Orleans 108-95 on Monday night, handing the slumping Pelicans their eighth straight loss and 11th in 12 games.",
+      "team_ids": [
+        "28",
+        "3"
+      ]
+    },
+    {
+      "title": "New Orleans Pelicans vs. Toronto Raptors: Game Highlights",
+      "link": "https://www.espn.com/video/clip/_/id/50906150/game-highlights",
+      "published": "2026-12-29T03:15:01Z",
+      "description": "New Orleans Pelicans vs. Toronto Raptors: Game Highlights",
+      "team_ids": [
+        "28",
+        "3"
+      ]
+    },
+    {
+      "title": "Warriors' Stephen Curry day-to-day with right knee bone bruise",
+      "link": "https://www.espn.com/nba/story/_/id/50905088/warriors-stephen-curry-day-day-right-knee-bone-bruise",
+      "published": "2026-12-29T01:13:51Z",
+      "description": "The Warriors say Stephen Curry will be listed as day-to-day because of a right knee bone bruise after an MRI on Monday revealed no structural damage.",
+      "team_ids": [
+        "9"
+      ]
+    },
+    {
+      "title": "Sources: Wolves expect Kuminga to miss 3 to 4 weeks with shoulder sprain",
+      "link": "https://www.espn.com/soccer/story/_/id/50903491/timberwolves-kuminga-weeks-shoulder-sprain",
+      "published": "2026-12-28T22:00:50Z",
+      "description": "Minnesota Timberwolves forward Jonathan Kuminga is expected to miss three to four weeks with an AC joint sprain in his right shoulder, league sources told ESPN's Shams Charania.",
+      "team_ids": [
+        "16"
+      ]
+    },
+    {
+      "title": "Nuggets grant veteran DeMar DeRozan his release",
+      "link": "https://www.espn.com/nba/story/_/id/50902680/sources-nuggets-granting-veteran-demar-derozan-release",
+      "published": "2026-12-29T02:45:00Z",
+      "description": "The Nuggets granted veteran wing DeMar DeRozan his release on Monday, ending the partnership less than halfway through DeRozan's lone season in Denver.",
+      "team_ids": [
+        "7"
+      ]
+    },
+    {
       "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
       "link": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-      "published": "2026-12-28T16:33:56Z",
+      "published": "2026-12-28T19:33:03Z",
       "description": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
+      "team_ids": []
+    },
+    {
+      "title": "Risers and fallers: Nikola Vucevic back on radar, Amen Thompson taking step back",
+      "link": "https://www.espn.com/fantasy/basketball/story/_/id/50902209/fantasy-basketball-risers-fallers-keep-cut-add-today",
+      "published": "2026-12-28T19:53:44Z",
+      "description": "Steve Alexander looks at three players on the rise and three who are slumping and how fantasy managers should react.",
+      "team_ids": []
+    },
+    {
+      "title": "Fantasy adds, NBA bets to make for Monday: Big night ahead for Yaxel Lendeborg?",
+      "link": "https://www.espn.com/fantasy/basketball/story/_/id/50901680/fantasy-basketball-tips-nba-betting-picks-today",
+      "published": "2026-12-28T18:58:19Z",
+      "description": "Andre Snellings breaks down Monday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
       "team_ids": []
     },
     {
@@ -1377,223 +1659,6 @@
       "description": "Orlando Magic guard Desmond Bane says the influence of Nigerians on the NBA deserves as much recognition as that of the league's European and Canadian players.",
       "team_ids": [
         "19"
-      ]
-    },
-    {
-      "title": "Tyrese Maxey nets season-high 39 with 7 3s in 76ers' win: 'He's back to himself'",
-      "link": "https://www.espn.com/nba/story/_/id/50898632/tyrese-maxey-scores-season-high-39-points-76ers-win-vs-clippers",
-      "published": "2026-12-28T08:30:00Z",
-      "description": "Tyrese Maxey, in a slump for most of December, scored a season-high 39 points and was 7-of-14 from 3-point range Sunday night against the Clippers, prompting Joel Embiid to say, \"He's back to himself.\"",
-      "team_ids": [
-        "20"
-      ]
-    },
-    {
-      "title": "Sacramento plays Philadelphia on home skid",
-      "link": "http://www.espn.com/nba/preview?gameId=401910218",
-      "published": "2026-12-28T07:04:54Z",
-      "description": "Philadelphia 76ers (21-11, second in the Eastern Conference) vs. Sacramento Kings (4-26, 15th in the Western Conference)",
-      "team_ids": [
-        "23",
-        "20"
-      ]
-    },
-    {
-      "title": "Milwaukee takes on Oklahoma City, looks to break 10-game slide",
-      "link": "http://www.espn.com/nba/preview?gameId=401910216",
-      "published": "2026-12-28T07:04:52Z",
-      "description": "Milwaukee Bucks (5-28, 15th in the Eastern Conference) vs. Oklahoma City Thunder (18-14, eighth in the Western Conference)",
-      "team_ids": [
-        "25",
-        "15"
-      ]
-    },
-    {
-      "title": "Portland plays Brooklyn, looks to end home skid",
-      "link": "http://www.espn.com/nba/preview?gameId=401910217",
-      "published": "2026-12-28T07:04:51Z",
-      "description": "Brooklyn Nets (12-20, 13th in the Eastern Conference) vs. Portland Trail Blazers (17-15, ninth in the Western Conference)",
-      "team_ids": [
-        "22",
-        "17"
-      ]
-    },
-    {
-      "title": "Charlotte takes on Orlando, looks for 5th straight victory",
-      "link": "http://www.espn.com/nba/preview?gameId=401910212",
-      "published": "2026-12-28T07:04:50Z",
-      "description": "Orlando Magic (17-14, sixth in the Eastern Conference) vs. Charlotte Hornets (13-18, 11th in the Eastern Conference)",
-      "team_ids": [
-        "30",
-        "19"
-      ]
-    },
-    {
-      "title": "Miami visits Dallas following Flagg's 41-point outing",
-      "link": "http://www.espn.com/nba/preview?gameId=401910214",
-      "published": "2026-12-28T07:04:49Z",
-      "description": "Miami Heat (20-12, third in the Eastern Conference) vs. Dallas Mavericks (19-11, sixth in the Western Conference)",
-      "team_ids": [
-        "6",
-        "14"
-      ]
-    },
-    {
-      "title": "Los Angeles faces Indiana on 4-game road skid",
-      "link": "http://www.espn.com/nba/preview?gameId=401910213",
-      "published": "2026-12-28T07:04:48Z",
-      "description": "Los Angeles Clippers (6-25, 14th in the Western Conference) vs. Indiana Pacers (14-18, ninth in the Eastern Conference)",
-      "team_ids": [
-        "11",
-        "12"
-      ]
-    },
-    {
-      "title": "Golden State plays Phoenix for conference showdown",
-      "link": "http://www.espn.com/nba/preview?gameId=401910209",
-      "published": "2026-12-28T07:04:46Z",
-      "description": "Golden State Warriors (16-16, 10th in the Western Conference) vs. Phoenix Suns (15-16, 11th in the Western Conference)",
-      "team_ids": [
-        "21",
-        "9"
-      ]
-    },
-    {
-      "title": "San Antonio faces Memphis on 5-game win streak",
-      "link": "http://www.espn.com/nba/preview?gameId=401910215",
-      "published": "2026-12-28T07:04:45Z",
-      "description": "San Antonio Spurs (28-6, first in the Western Conference) vs. Memphis Grizzlies (22-12, fourth in the Western Conference)",
-      "team_ids": [
-        "29",
-        "24"
-      ]
-    },
-    {
-      "title": "Atlanta and Chicago meet for conference showdown",
-      "link": "http://www.espn.com/nba/preview?gameId=401910211",
-      "published": "2026-12-28T07:04:44Z",
-      "description": "Chicago Bulls (13-18, 10th in the Eastern Conference) vs. Atlanta Hawks (18-13, fifth in the Eastern Conference)",
-      "team_ids": [
-        "1",
-        "4"
-      ]
-    },
-    {
-      "title": "Boston takes home win streak into matchup with Cleveland",
-      "link": "http://www.espn.com/nba/preview?gameId=401910208",
-      "published": "2026-12-28T07:04:42Z",
-      "description": "Cleveland Cavaliers (15-17, eighth in the Eastern Conference) vs. Boston Celtics (23-8, first in the Eastern Conference)",
-      "team_ids": [
-        "2",
-        "5"
-      ]
-    },
-    {
-      "title": "Reaves leads Los Angeles against Houston after 40-point game",
-      "link": "http://www.espn.com/nba/preview?gameId=401910219",
-      "published": "2026-12-28T07:04:41Z",
-      "description": "Houston Rockets (22-9, third in the Western Conference) vs. Los Angeles Lakers (24-8, second in the Western Conference)",
-      "team_ids": [
-        "13",
-        "10"
-      ]
-    },
-    {
-      "title": "Denver takes on Minnesota, looks for 5th straight win",
-      "link": "http://www.espn.com/nba/preview?gameId=401910210",
-      "published": "2026-12-28T07:04:40Z",
-      "description": "Minnesota Timberwolves (21-12, fifth in the Western Conference) vs. Denver Nuggets (18-12, seventh in the Western Conference)",
-      "team_ids": [
-        "7",
-        "16"
-      ]
-    },
-    {
-      "title": "Austin Reaves sheds fever, authors 'gutsy performance' in Lakers' victory",
-      "link": "https://www.espn.com/nba/story/_/id/50898420/austin-reaves-sheds-fever-sparks-lakers-win-grizzlies",
-      "published": "2026-12-28T07:09:03Z",
-      "description": "After the Los Angeles Lakers suffered their worst loss of the season on Christmas, Austin Reaves endured a sleepless night due to an illness, but he was able to shed it in time to help his club orchestrate Sunday's 110-98 win over the Memphis Grizzlies.",
-      "team_ids": [
-        "13",
-        "29"
-      ]
-    },
-    {
-      "title": "Warriors' Draymond Green admits 'awful' play of late, vows to fix it",
-      "link": "https://www.espn.com/nba/story/_/id/50898395/warriors-draymond-green-admits-awful-play-urges-updated-discourse-fix-it",
-      "published": "2026-12-28T07:42:59Z",
-      "description": "While admitting to what he has twice described as \"awful\" play recently, Warriors forward Draymond Green vowed to correct it in time to make a larger impact before his team's season flounders.",
-      "team_ids": [
-        "9"
-      ]
-    },
-    {
-      "title": "Jamal Murray scores 39, leads Nuggets' 3-point spree to down Lakers 132-110 in Christmas tune-up",
-      "link": "http://www.espn.com/nba/recap?gameId=401910184",
-      "published": "2026-12-28T06:01:21Z",
-      "description": "— Jamal Murray scored 39 points and made eight 3-pointers, Nikola Jokic had 14 points and 10 assists, and the Denver Nuggets used a season-high 22 3s to rout the Los Angeles Lakers 132-110 on Wednesday night.",
-      "team_ids": [
-        "13",
-        "7"
-      ]
-    },
-    {
-      "title": "Warriors' Stephen Curry to have MRI on hyperextended knee",
-      "link": "https://www.espn.com/nba/story/_/id/50898164/warriors-stephen-curry-mri-hyperextended-knee",
-      "published": "2026-12-28T15:52:40Z",
-      "description": "Warriors star Stephen Curry will get an MRI on his hyperextended right knee and sit out at least Monday's game in Phoenix.",
-      "team_ids": [
-        "9"
-      ]
-    },
-    {
-      "title": "Austin Reaves scores 40 points while playing through illness, leading Lakers past Grizzlies 110-98",
-      "link": "http://www.espn.com/nba/recap?gameId=401910206",
-      "published": "2026-12-28T04:37:48Z",
-      "description": "— Austin Reaves had 40 points and nine assists despite feeling seriously ill before the game, and the Los Angeles Lakers overcame Luka Doncic's latest absence for a 110-98 victory over the Memphis Grizzlies on Sunday night.",
-      "team_ids": [
-        "13",
-        "29"
-      ]
-    },
-    {
-      "title": "Memphis Grizzlies vs. Los Angeles Lakers: Game Highlights",
-      "link": "https://www.espn.com/video/clip/_/id/50897911/game-highlights",
-      "published": "2026-12-28T04:45:20Z",
-      "description": "Memphis Grizzlies vs. Los Angeles Lakers: Game Highlights",
-      "team_ids": [
-        "13",
-        "29"
-      ]
-    },
-    {
-      "title": "Maxey erupts for 39 points as the 76ers edge the scrappy Clippers 119-117",
-      "link": "http://www.espn.com/nba/recap?gameId=401910205",
-      "published": "2026-12-28T04:35:32Z",
-      "description": "— Tyrese Maxey scored a season-high 39 points, hitting a season-best seven 3-pointers, and the Philadelphia 76ers without LeBron James beat the short-handed yet scrappy Los Angeles Clippers 119-117 on Sunday night.",
-      "team_ids": [
-        "12",
-        "20"
-      ]
-    },
-    {
-      "title": "Philadelphia 76ers vs. LA Clippers: Game Highlights",
-      "link": "https://www.espn.com/video/clip/_/id/50897904/game-highlights",
-      "published": "2026-12-28T04:45:14Z",
-      "description": "Philadelphia 76ers vs. LA Clippers: Game Highlights",
-      "team_ids": [
-        "20",
-        "12"
-      ]
-    },
-    {
-      "title": "Lendeborg scores 28 points as Warriors beat T'Wolves 105-104; Curry to have MRI on injured knee",
-      "link": "http://www.espn.com/nba/recap?gameId=401910204",
-      "published": "2026-12-28T05:13:44Z",
-      "description": "— Yaxel Lendeborg scored 28 points, including the tying and go-ahead free throws with 26 seconds left, as the Golden State Warriors beat the Minnesota Timberwolves 105-104 on Sunday night.",
-      "team_ids": [
-        "9",
-        "16"
       ]
     }
   ]
