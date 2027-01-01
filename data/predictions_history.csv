@@ -1,13 +1,19 @@
 ﻿game_id,target_date_us,date_tw,matchup,away_id,away_team,home_id,home_team,away_rating,home_rating,rating_diff,favored_id,favored_team,confidence,model_version,predicted_at_tw,status,away_score,home_score,actual_winner_id,actual_winner,is_correct
-401910234,20261231,2027-01-01 10:00,New York Knicks @ Phoenix Suns,18,New York Knicks,21,Phoenix Suns,49.0,55.4,6.4,21,Phoenix Suns,小幅優勢,v2.0,2026-12-31 23:10:38,12/31 - 9:00 PM EST,,,,,
-401910233,20261231,2027-01-01 09:00,Miami Heat @ Oklahoma City Thunder,14,Miami Heat,25,Oklahoma City Thunder,50.8,69.1,18.3,25,Oklahoma City Thunder,大幅優勢,v2.0,2026-12-31 23:10:38,12/31 - 8:00 PM EST,,,,,
-401910232,20261231,2027-01-01 09:00,Los Angeles Lakers @ New Orleans Pelicans,13,Los Angeles Lakers,3,New Orleans Pelicans,72.0,18.3,-53.7,13,Los Angeles Lakers,大幅優勢,v2.0,2026-12-31 23:10:38,12/31 - 8:00 PM EST,,,,,
-401910231,20261231,2027-01-01 07:00,Brooklyn Nets @ Sacramento Kings,17,Brooklyn Nets,23,Sacramento Kings,38.0,16.5,-21.5,17,Brooklyn Nets,大幅優勢,v2.0,2026-12-31 23:10:38,12/31 - 6:00 PM EST,,,,,
-401910230,20261231,2027-01-01 05:00,Denver Nuggets @ Minnesota Timberwolves,7,Denver Nuggets,16,Minnesota Timberwolves,58.3,58.8,0.5,16,Minnesota Timberwolves,五五波,v2.0,2026-12-31 23:10:38,12/31 - 4:00 PM EST,,,,,
-401910229,20261231,2027-01-01 04:00,Orlando Magic @ Indiana Pacers,19,Orlando Magic,11,Indiana Pacers,56.4,54.4,-2.0,19,Orlando Magic,五五波,v2.0,2026-12-31 23:10:38,12/31 - 3:00 PM EST,,,,,
-401910228,20261231,2027-01-01 04:00,LA Clippers @ Cleveland Cavaliers,12,LA Clippers,5,Cleveland Cavaliers,16.1,50.3,34.2,5,Cleveland Cavaliers,大幅優勢,v2.0,2026-12-31 23:10:38,12/31 - 3:00 PM EST,,,,,
-401910227,20261231,2027-01-01 04:00,Milwaukee Bucks @ Atlanta Hawks,15,Milwaukee Bucks,1,Atlanta Hawks,8.9,57.0,48.1,1,Atlanta Hawks,大幅優勢,v2.0,2026-12-31 23:10:38,12/31 - 3:00 PM EST,,,,,
-401910226,20261231,2027-01-01 02:00,San Antonio Spurs @ Charlotte Hornets,24,San Antonio Spurs,30,Charlotte Hornets,86.4,62.6,-23.8,24,San Antonio Spurs,大幅優勢,v2.0,2026-12-31 23:10:38,12/31 - 1:00 PM EST,,,,,
+401910240,20270101,2027-01-02 10:30,Boston Celtics @ Utah Jazz,2,Boston Celtics,26,Utah Jazz,83.5,30.3,-53.2,2,Boston Celtics,大幅優勢,v2.0,2027-01-01 23:41:56,1/1 - 9:30 PM EST,,,,,
+401910239,20270101,2027-01-02 09:30,Dallas Mavericks @ Houston Rockets,6,Dallas Mavericks,10,Houston Rockets,68.4,62.2,-6.2,6,Dallas Mavericks,小幅優勢,v2.0,2027-01-01 23:41:56,1/1 - 8:30 PM EST,,,,,
+401910238,20270101,2027-01-02 09:00,Philadelphia 76ers @ Milwaukee Bucks,20,Philadelphia 76ers,15,Milwaukee Bucks,53.2,10.3,-42.9,20,Philadelphia 76ers,大幅優勢,v2.0,2027-01-01 23:41:56,1/1 - 8:00 PM EST,,,,,
+401910237,20270101,2027-01-02 08:30,LA Clippers @ Toronto Raptors,12,LA Clippers,28,Toronto Raptors,11.4,47.6,36.2,28,Toronto Raptors,大幅優勢,v2.0,2027-01-01 23:41:56,1/1 - 7:30 PM EST,,,,,
+401910236,20270101,2027-01-02 08:30,Orlando Magic @ Detroit Pistons,19,Orlando Magic,8,Detroit Pistons,54.3,59.6,5.3,8,Detroit Pistons,小幅優勢,v2.0,2027-01-01 23:41:56,1/1 - 7:30 PM EST,,,,,
+401910235,20270101,2027-01-02 06:00,San Antonio Spurs @ Washington Wizards,24,San Antonio Spurs,27,Washington Wizards,82.8,35.9,-46.9,24,San Antonio Spurs,大幅優勢,v2.0,2027-01-01 23:41:56,1/1 - 5:00 PM EST,,,,,
+401910234,20261231,2027-01-01 10:00,New York Knicks @ Phoenix Suns,18,New York Knicks,21,Phoenix Suns,49.0,55.4,6.4,21,Phoenix Suns,小幅優勢,v2.0,2026-12-31 23:10:38,Final,102,121,21,Phoenix Suns,1
+401910233,20261231,2027-01-01 09:00,Miami Heat @ Oklahoma City Thunder,14,Miami Heat,25,Oklahoma City Thunder,50.8,69.1,18.3,25,Oklahoma City Thunder,大幅優勢,v2.0,2026-12-31 23:10:38,Final,109,114,25,Oklahoma City Thunder,1
+401910232,20261231,2027-01-01 09:00,Los Angeles Lakers @ New Orleans Pelicans,13,Los Angeles Lakers,3,New Orleans Pelicans,72.0,18.3,-53.7,13,Los Angeles Lakers,大幅優勢,v2.0,2026-12-31 23:10:38,Final,116,111,13,Los Angeles Lakers,1
+401910231,20261231,2027-01-01 07:00,Brooklyn Nets @ Sacramento Kings,17,Brooklyn Nets,23,Sacramento Kings,38.0,16.5,-21.5,17,Brooklyn Nets,大幅優勢,v2.0,2026-12-31 23:10:38,Final,129,105,17,Brooklyn Nets,1
+401910230,20261231,2027-01-01 05:00,Denver Nuggets @ Minnesota Timberwolves,7,Denver Nuggets,16,Minnesota Timberwolves,58.3,58.8,0.5,16,Minnesota Timberwolves,五五波,v2.0,2026-12-31 23:10:38,Final,123,114,7,Denver Nuggets,0
+401910229,20261231,2027-01-01 04:00,Orlando Magic @ Indiana Pacers,19,Orlando Magic,11,Indiana Pacers,56.4,54.4,-2.0,19,Orlando Magic,五五波,v2.0,2026-12-31 23:10:38,Final,135,110,19,Orlando Magic,1
+401910228,20261231,2027-01-01 04:00,LA Clippers @ Cleveland Cavaliers,12,LA Clippers,5,Cleveland Cavaliers,16.1,50.3,34.2,5,Cleveland Cavaliers,大幅優勢,v2.0,2026-12-31 23:10:38,Final,123,135,5,Cleveland Cavaliers,1
+401910227,20261231,2027-01-01 04:00,Milwaukee Bucks @ Atlanta Hawks,15,Milwaukee Bucks,1,Atlanta Hawks,8.9,57.0,48.1,1,Atlanta Hawks,大幅優勢,v2.0,2026-12-31 23:10:38,Final,111,128,1,Atlanta Hawks,1
+401910226,20261231,2027-01-01 02:00,San Antonio Spurs @ Charlotte Hornets,24,San Antonio Spurs,30,Charlotte Hornets,86.4,62.6,-23.8,24,San Antonio Spurs,大幅優勢,v2.0,2026-12-31 23:10:38,Final,115,93,24,San Antonio Spurs,1
 401910225,20261230,2026-12-31 11:00,Houston Rockets @ Golden State Warriors,10,Houston Rockets,9,Golden State Warriors,56.0,48.1,-7.9,10,Houston Rockets,小幅優勢,v2.0,2026-12-30 22:57:07,Final,105,106,9,Golden State Warriors,0
 401910224,20261230,2026-12-31 10:00,New York Knicks @ Utah Jazz,18,New York Knicks,26,Utah Jazz,48.6,34.4,-14.2,18,New York Knicks,大幅優勢,v2.0,2026-12-30 22:57:07,Final,115,111,18,New York Knicks,1
 401910223,20261230,2026-12-31 10:00,Philadelphia 76ers @ Phoenix Suns,20,Philadelphia 76ers,21,Phoenix Suns,52.1,54.0,1.9,21,Phoenix Suns,五五波,v2.0,2026-12-30 22:57:07,Final,117,123,21,Phoenix Suns,1
